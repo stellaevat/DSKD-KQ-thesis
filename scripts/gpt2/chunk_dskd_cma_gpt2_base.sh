@@ -22,7 +22,7 @@
 #! Note that the job submission script will enforce no more than 32 cpus per GPU.
 #SBATCH --gres=gpu:1
 #! How much wallclock time will be required?
-#SBATCH --time=10:00:00
+#SBATCH --time=05:00:00
 #! What types of email messages do you wish to receive?
 #SBATCH --mail-type=NONE
 #! Uncomment this to prevent the job from being requeued (e.g. if
@@ -82,7 +82,7 @@ DATA_DIR="${BASE_PATH}/data/dolly/"
 TASK="chunk_level_dskd_with_cma"
 # hp
 BATCH_SIZE=4
-LR=0.00005
+LR=0.0005
 GRAD_ACC=2
 EVAL_BATCH_SIZE=32
 EPOCH=20
