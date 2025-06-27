@@ -4,9 +4,9 @@
 
 ## Fork Instructions
 
-- Models involved in cross-tokenizer KD are already saved in this fork (model_hub)
-- Training and evaluation datasets are already saved in this fork (data)
-- To install requirements:
+- The models involved in cross-tokenizer KD are already saved in this fork (model_hub)
+- The training and evaluation datasets are already saved in this fork (data)
+- To install dependencies:
 ```python
 pip install -r requirements.txt
 ```
@@ -18,7 +18,7 @@ bash scripts/tinyllama/dskd_cma_tinyllama.sh
 ```
 In line 2 of any script, the ordinals of available GPUs can be adjusted (e.g. (0) for 1 GPU, or (0 1 2 3) for 4 GPUs).
 
-Training log and results can be found in train.log in the outputs directory. If applicable, error log can be found in error.log in the same directory.
+The training log and results can be found in train.log in the outputs directory. If applicable, the error log can be found in error.log in the same directory.
 
 - To evaluate the trained model:
 ```bash
@@ -30,7 +30,7 @@ where in the paper EVAL_BATCH_SIZE=32, and CKPT_PATH is the directory where the 
 ```
 In line 2 of any script, the ordinals of available GPUs can be adjusted (e.g. (0) for 1 GPU, or (0 1 2 3) for 4 GPUs).
 
-Evaluation log and results can be found in log.txt in the outputs directory.
+The evaluation log and results can be found in log.txt in the outputs directory.
 
 
 | For more details, what follows is the original README file.       |
