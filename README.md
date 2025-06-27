@@ -1,6 +1,8 @@
-# Fork instructions
+# Current Fork
 
 <small>Stella Eva Tsiapali</small>
+
+## Fork Instructions
 
 - Models involved in cross-tokenizer KD are already saved in this fork (model_hub)
 - Training and evaluation datasets are already saved in this fork (data)
@@ -22,7 +24,6 @@ Training log and results can be found in train.log in the outputs directory. If 
 ```bash
 bash scripts/eval/run_eval.sh ${CKPT_PATH} ${EVAL_BATCH_SIZE}
 ```
-
 where in the paper EVAL_BATCH_SIZE=32, and CKPT_PATH is the directory where the model weights are stored, e.g.:
 ```bash
  outputs/tinyllama/tinyllama-1.1b-3T/dual_space_kd_with_cma/criterion=dual_space_kd_with_cma__forward_kl-lora-rank=256-alpha=8-dropout=0.1-bf16__teacher=mistral__kd^rate=0.5__kd^temp=2.0__tea^temp=__epoch=10__bsz=4x2x1=8__lr=0.001/epoch5_step7145_loss2.2138_rougel29.8090
@@ -30,6 +31,10 @@ where in the paper EVAL_BATCH_SIZE=32, and CKPT_PATH is the directory where the 
 In line 2 of any script, the ordinals of available GPUs can be adjusted (e.g. (0) for 1 GPU, or (0 1 2 3) for 4 GPUs).
 
 Evaluation log and results can be found in log.txt in the outputs directory.
+
+
+| For more details, what follows is the original README file.       |
+|-------------------------------------------------------------------|
 
 
 # Dual-Space Knowledge Distillation for Large Language Models (EMNLP 2024)
