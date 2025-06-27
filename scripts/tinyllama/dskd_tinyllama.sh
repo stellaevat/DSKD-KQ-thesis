@@ -1,6 +1,7 @@
 #! /bin/bash
 GPUS=(0 1 2 3)
 export CUDA_VISIBLE_DEVICES=$(IFS=,; echo "${GPUS[*]}")
+export CUDA_LAUNCH_BLOCKING=1
 
 MASTER_ADDR=localhost
 MASTER_PORT=66$(($RANDOM%90+10))
@@ -22,7 +23,7 @@ CKPT_PATH="${BASE_PATH}/model_hub/${CKPT_TYPE}/${CKPT_NAME}"
 TEACHER_MODEL_TYPE="llama2"
 TEACHER_MODEL_NAME="llama2-7b-hf"
 TEACHER_MODEL_PATH="${BASE_PATH}/model_hub/${TEACHER_MODEL_TYPE}/${TEACHER_MODEL_NAME}"
-TEACHER_PEFT_PATH="path_to_teacher_sft_lora_ckpt"
+# TEACHER_PEFT_PATH="path_to_teacher_sft_lora_ckpt"
 # data
 DATA_DIR="${BASE_PATH}/data/dolly/"
 # task
@@ -63,7 +64,7 @@ OPTS+=" --model-path ${CKPT_PATH}"
 OPTS+=" --n-gpu ${GPUS_PER_NODE}"
 OPTS+=" --teacher-model-type ${TEACHER_MODEL_TYPE}"
 OPTS+=" --teacher-model-path ${TEACHER_MODEL_PATH}"
-OPTS+=" --teacher-peft-path ${TEACHER_PEFT_PATH}"
+# OPTS+=" --teacher-peft-path ${TEACHER_PEFT_PATH}"
 OPTS+=" --teacher-model-fp16"
 OPTS+=" --gradient-checkpointing"
 # data
@@ -128,6 +129,7 @@ export NCCL_DEBUG=""
 export WANDB_DISABLED=True
 export TF_CPP_MIN_LOG_LEVEL=3
 export PYTHONPATH=${BASE_PATH}
+export TORCHELASTIC_ERROR_FILE=${SAVE_PATH}/error.log
 CMD="torchrun ${DISTRIBUTED_ARGS} ${BASE_PATH}/code/distillation.py ${OPTS}"
 
 ${CMD} \

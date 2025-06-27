@@ -5,6 +5,8 @@ MASTER_PORT=66$(($RANDOM%90+10))
 DEVICE=$(IFS=,; echo "${GPUS[*]}")
 # echo ${DEVICE}
 
+export CUDA_LAUNCH_BLOCKING=1
+
 MODEL_PATH=path_to_ori_model_ckpt
 CKPT_PATH=${1}
 BATCH_SIZE=${2-16}

@@ -48,7 +48,7 @@ source /home/${USER}/miniforge3/bin/activate
 mamba activate "/home/${USER}/miniforge3/envs/dskd"
 
 
-GPUS=(0 1 2 3)
+GPUS=(0)
 WORK_DIR=.
 MASTER_PORT=66$(($RANDOM%90+10))
 DEVICE=$(IFS=,; echo "${GPUS[*]}")
