@@ -22,7 +22,7 @@
 #! Note that the job submission script will enforce no more than 32 cpus per GPU.
 #SBATCH --gres=gpu:1
 #! How much wallclock time will be required?
-#SBATCH --time=05:00:00
+#SBATCH --time=12:00:00
 #! What types of email messages do you wish to receive?
 #SBATCH --mail-type=NONE
 #! Uncomment this to prevent the job from being requeued (e.g. if
@@ -47,9 +47,6 @@ source /home/${USER}/.bashrc
 source /home/${USER}/miniforge3/bin/activate
 mamba activate "/home/${USER}/miniforge3/envs/dskd"
 
-
-# GPUS=(0 1 2 3)
-# export CUDA_VISIBLE_DEVICES=$(IFS=,; echo "${GPUS[*]}")
 GPUS=(0)
 export CUDA_VISIBLE_DEVICES=0
 export CUDA_LAUNCH_BLOCKING=1
@@ -85,7 +82,7 @@ BATCH_SIZE=4
 LR=0.0005
 GRAD_ACC=2
 EVAL_BATCH_SIZE=32
-EPOCH=20
+EPOCH=30
 KD_RATE=0.5
 KD_TEMP=2.0
 # distiller

@@ -3,6 +3,7 @@ from .various_divergence import VariousDivergence
 from .dual_space_kd import DualSpaceKD
 from .dual_space_kd_with_cross_model_attention import DualSpaceKDWithCMA
 from .chunk_level_dskd_with_cma import ChunkLevelDSKDWithCMA
+from .chunk_level_dskd_with_alm_cma import ChunkLevelDSKDWithALMCMA
 from .universal_logit_distillation import UniversalLogitDistillation
 from .min_edit_dis_kld import MinEditDisForwardKLD
 
@@ -13,6 +14,7 @@ criterion_list = {
     "dual_space_kd": DualSpaceKD,
     "dual_space_kd_with_cma": DualSpaceKDWithCMA,
     "chunk_level_dskd_with_cma": ChunkLevelDSKDWithCMA,
+    "chunk_level_dskd_with_alm_cma": ChunkLevelDSKDWithALMCMA,
     "universal_logit_distillation": UniversalLogitDistillation,
     "min_edit_dis_kld": MinEditDisForwardKLD,
 }
