@@ -48,8 +48,6 @@ source /home/${USER}/miniforge3/bin/activate
 mamba activate "/home/${USER}/miniforge3/envs/dskd"
 
 
-# GPUS=(0 1 2 3)
-# export CUDA_VISIBLE_DEVICES=$(IFS=,; echo "${GPUS[*]}")
 GPUS=(0)
 export CUDA_VISIBLE_DEVICES=0
 export CUDA_LAUNCH_BLOCKING=1

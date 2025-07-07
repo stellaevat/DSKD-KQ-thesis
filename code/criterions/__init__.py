@@ -4,6 +4,9 @@ from .dual_space_kd import DualSpaceKD
 from .dual_space_kd_with_cross_model_attention import DualSpaceKDWithCMA
 from .chunk_level_dskd_with_cma import ChunkLevelDSKDWithCMA
 from .chunk_level_dskd_with_alm_cma import ChunkLevelDSKDWithALMCMA
+from .alm_loss import ApproximateLikelihoodMatchingKD
+from .dskd_with_cma_plus_alm import DSKDWithCMAPlusALM
+from .chunk_level_dskd_with_cma_plus_alm import ChunkLevelDSKDWithCMAPlusALM
 from .universal_logit_distillation import UniversalLogitDistillation
 from .min_edit_dis_kld import MinEditDisForwardKLD
 
@@ -15,6 +18,9 @@ criterion_list = {
     "dual_space_kd_with_cma": DualSpaceKDWithCMA,
     "chunk_level_dskd_with_cma": ChunkLevelDSKDWithCMA,
     "chunk_level_dskd_with_alm_cma": ChunkLevelDSKDWithALMCMA,
+    "alm": ApproximateLikelihoodMatchingKD,
+    "dskd_with_cma_plus_alm": DSKDWithCMAPlusALM,
+    "chunk_level_dskd_with_cma_plus_alm": ChunkLevelDSKDWithCMAPlusALM,
     "universal_logit_distillation": UniversalLogitDistillation,
     "min_edit_dis_kld": MinEditDisForwardKLD,
 }

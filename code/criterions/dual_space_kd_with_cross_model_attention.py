@@ -93,7 +93,7 @@ class DualSpaceKDWithCMA(VariousDivergence):
             raise NotImplementedError 
 
         formal_target = torch.where(pad_mask, target, torch.zeros_like(target))
-        formal_input = torch.where(pad_mask, input_data["input_ids"], torch.zeros_like(target)) # TODO: Why same mask as target??
+        formal_input = torch.where(pad_mask, input_data["input_ids"], torch.zeros_like(target))
         stu_input_embeds = stu_embed_tokens(formal_input).detach()
         stu_target_embeds = stu_embed_tokens(formal_target).detach()
 

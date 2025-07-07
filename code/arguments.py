@@ -135,6 +135,8 @@ def add_hp_args(parser: argparse.ArgumentParser):
                        help='weight-decay')
     group.add_argument('--loss-scale', type=float, default=65536,
                        help='loss scale')
+    group.add_argument("--alm-rate", type=float, default=0.5)
+    group.add_argument("--alm-temperature", type=float, default=100.0)
     group.add_argument("--kd-rate", type=float, default=0.5)
     group.add_argument("--kd-temperature", type=float, default=1.0)
     group.add_argument("--kd-objective", type=str, default="forward_kl")

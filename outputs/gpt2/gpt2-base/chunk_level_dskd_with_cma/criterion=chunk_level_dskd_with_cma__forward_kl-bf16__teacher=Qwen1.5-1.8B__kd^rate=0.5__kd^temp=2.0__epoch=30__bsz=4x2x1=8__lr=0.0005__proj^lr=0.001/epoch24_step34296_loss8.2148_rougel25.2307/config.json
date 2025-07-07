@@ -33,7 +33,7 @@
     }
   },
   "torch_dtype": "bfloat16",
-  "transformers_version": "4.52.4",
+  "transformers_version": "4.53.0",
   "use_cache": true,
   "vocab_size": 50257
 }
