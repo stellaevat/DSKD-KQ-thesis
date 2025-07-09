@@ -88,7 +88,7 @@ class VariousDivergence(CrossEntropyLoss):
             )
 
         logging_output = self.record_logging_output(logging_output, batch_denom, log)
-        return loss / batch_denom, logging_output
+        return {"loss":loss / batch_denom, "logits":logits, "log":logging_output}
     
     
     def get_chunk_alignment_mask(self, s_offsets, t_offsets, chunk_mask):

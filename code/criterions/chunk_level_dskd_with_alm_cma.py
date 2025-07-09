@@ -160,5 +160,5 @@ class ChunkLevelDSKDWithALMCMA(DualSpaceKDWithCMA):
             kd_loss = t2s_ce_loss
 
         log["kd_loss"] = kd_loss
-        return kd_loss, log
+        return kd_loss, log, t2s_weight
     

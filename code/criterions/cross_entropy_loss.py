@@ -28,7 +28,7 @@ class CrossEntropyLoss(nn.Module):
                 "accuracy": accuracy
             }
         )
-        return loss / batch_denom, logging_output
+        return {"loss":loss / batch_denom, "logits":logits, "log":logging_output}
 
     def compute_cross_entropy_loss(self, logits, target, log=None):
         pad_mask = target.ne(self.padding_id)

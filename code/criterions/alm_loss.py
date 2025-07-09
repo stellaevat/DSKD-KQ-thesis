@@ -36,7 +36,7 @@ class ApproximateLikelihoodMatchingKD(DualSpaceKDWithCMA):
                 output_hidden_states=True)
             teacher_logits = teacher_outputs.logits
         
-        loss, log = self.compute_alm_loss(
+        loss, chunk_mask, log = self.compute_alm_loss(
             logits, teacher_logits, input_data, output_data, distiller, log
         )
         log["loss"] = loss
@@ -49,7 +49,7 @@ class ApproximateLikelihoodMatchingKD(DualSpaceKDWithCMA):
         logging_output = self.record_logging_output(
             logging_output, batch_denom, log
         )
-        return loss / batch_denom, logging_output
+        return {"loss":loss / batch_denom, "logits":logits, "alignment":chunk_mask, "log":logging_output}
 
     def compute_alm_loss(
         self, s_logits, t_logits, input_data, output_data, distiller, log

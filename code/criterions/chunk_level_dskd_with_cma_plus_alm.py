@@ -43,7 +43,7 @@ class ChunkLevelDSKDWithCMAPlusALM(ApproximateLikelihoodMatchingKDForChunks):
             logits, teacher_logits, input_data, output_data, distiller, log
         )
 
-        kd_loss, log = self.compute_dual_space_kd_loss_with_cma(
+        kd_loss, log, cma = self.compute_dual_space_kd_loss_with_cma(
             outputs, teacher_outputs, input_data, output_data, distiller, log, chunk_mask=chunk_mask
         )
         dskd_loss = (1.0 - self.kd_rate) * ce_loss + self.kd_rate * kd_loss
@@ -59,5 +59,5 @@ class ChunkLevelDSKDWithCMAPlusALM(ApproximateLikelihoodMatchingKDForChunks):
         logging_output = self.record_logging_output(
             logging_output, batch_denom, log
         )
-        return loss / batch_denom, logging_output
+        return {"loss":loss / batch_denom, "logits":logits, "alignment":cma, "log":logging_output}
     

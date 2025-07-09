@@ -38,7 +38,7 @@ class DualSpaceKDWithCMA(VariousDivergence):
                 position_ids=input_data.get(f"teacher_{distiller.teacher_model_type}_position_ids", None), 
                 output_hidden_states=True)
         
-        kd_loss, log = self.compute_dual_space_kd_loss_with_cma(
+        kd_loss, log, cma = self.compute_dual_space_kd_loss_with_cma(
             outputs, teacher_outputs, input_data, output_data, distiller, log
         )
         loss = (1.0 - self.kd_rate) * loss + self.kd_rate * kd_loss
@@ -52,7 +52,7 @@ class DualSpaceKDWithCMA(VariousDivergence):
         logging_output = self.record_logging_output(
             logging_output, batch_denom, log
         )
-        return loss / batch_denom, logging_output
+        return {"loss":loss / batch_denom, "logits":logits, "alignment":cma, "log":logging_output}
     
     def compute_dual_space_kd_loss_with_cma(
         self, outputs, teacher_outputs, input_data, output_data, distiller, log
@@ -161,5 +161,5 @@ class DualSpaceKDWithCMA(VariousDivergence):
             kd_loss = t2s_ce_loss
 
         log["kd_loss"] = kd_loss
-        return kd_loss, log
+        return kd_loss, log, t2s_weight
     
