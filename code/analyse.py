@@ -143,8 +143,9 @@ def main():
     initialize(args)
     
     device = torch.cuda.current_device()
-    cur_time = time.strftime("%Y-%m-%d %H:%M:%S", time.localtime())
-    save_rank("\n\n" + "="*30 + f" EXP at {cur_time} " + "="*30, os.path.join(args.save_dir, "log.txt"))
+    
+    with open(args.deepspeed_config, "r") as f:
+        ds_config = json.load(f)
 
     ds_config["gradient_accumulation_steps"] = args.gradient_accumulation_steps
     ds_config["train_micro_batch_size_per_gpu"] = args.batch_size
