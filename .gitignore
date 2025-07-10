@@ -180,4 +180,5 @@ model_hub/
 *.bin.index.json
 *.safetensors
 *.safetensors.index.json
-
+align.jsonl
+align.txt
