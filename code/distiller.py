@@ -282,11 +282,11 @@ class Distiller(nn.Module):
     def forward(self, criterion, batch, logging_output, loss_denom):
         input_data = batch["input_batch"]
         output_data = batch["output_batch"]
-        loss, logging_output = criterion(
+        out_distill = criterion(
             self,
             input_data, 
             output_data,
             logging_output,
             loss_denom,
         )
-        return loss, logging_output
+        return out_distill
