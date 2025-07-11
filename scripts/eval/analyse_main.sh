@@ -38,7 +38,7 @@ PROJECTOR_CONFIG_PATH="${BASE_PATH}/configs/projector_config.json"
 MAX_LENGTH=512
 # runtime
 PRECISION="bf16"
-CRITERION="dual_space_kd_with_cma"
+CRITERION=$(echo ${CKPT_PATH} | awk -F'/' '{print $(NF-2)}')
 KD_OBJ="forward_kl"
 SAVE_PATH=$(dirname ${CKPT_PATH})
 # seed

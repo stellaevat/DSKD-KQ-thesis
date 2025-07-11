@@ -113,26 +113,22 @@ def analyse_main(args, distiller, dataset: DistillDataset, device):
 
     print_rank("############### Example ###############")
     print_rank(student_tokenizer.decode(student_ids[0], skip_special_tokens=True))
-    print_rank(f"Student tokens: {len(student_tokens[0])}")
-    print_rank(f"Teacher tokens: {len(teacher_tokens[0])}")
-    print_rank("############### End ###############")
+    print_rank("############### End ###############\n")
 
-    print_rank("Writing alignments to file...")
     json_fname = os.path.join(args.save_dir, "align.jsonl")
     txt_fname = os.path.join(args.save_dir, "align.txt")
     with open(json_fname, "w") as f1, open(txt_fname, "w") as f2:
-        for s, t, align in tqdm(zip(student_tokens, teacher_tokens, alignment_matrices)):
+        for s, t, align in tqdm(zip(student_tokens, teacher_tokens, alignment_matrices), desc=f"Saving "):
             json.dump({
                 "student" : s,
                 "teacher" : t,
                 "alignment" : align.tolist()
             }, f1, indent=2)
             
-            f2.write(f"student: [{', '.join(s)}]\n")
-            f2.write(f"teacher: [{', '.join(t)}]\n")
-            f2.write("alignment:\n")
-            f2.write(str(align))
-            f2.write("\n")
+            f2.write(" " * 16 + " [" + ", ".join([f"{x:>12}" for x in t]) + "]\n")
+            for i, row in enumerate(align):
+                f2.write(f"{s[i]:>16} {str(row)[7:-16]}\n")
+            f2.write("\n\n\n")
 
 
 @record
@@ -143,7 +139,7 @@ def main():
     initialize(args)
     
     device = torch.cuda.current_device()
-    
+
     with open(args.deepspeed_config, "r") as f:
         ds_config = json.load(f)
 
