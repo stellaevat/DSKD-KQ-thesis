@@ -30,6 +30,7 @@ DATA_DIR="${BASE_PATH}/data/${DATA_NAME}"
 DATA_NUM=${9--1}
 # hp
 EVAL_BATCH_SIZE=${7}
+EVAL_NUM_SAMPLES=${8}
 KD_RATE=0.5
 KD_TEMP=2.0
 # distiller
@@ -64,6 +65,7 @@ OPTS+=" --data-process-workers -1"
 OPTS+=" --json-data"
 # hp
 OPTS+=" --eval-batch-size ${EVAL_BATCH_SIZE}"
+OPTS+=" --eval-num-samples ${EVAL_NUM_SAMPLES}"
 OPTS+=" --max-length ${MAX_LENGTH}"
 OPTS+=" --max-prompt-length 256"
 OPTS+=" --kd-rate ${KD_RATE}"

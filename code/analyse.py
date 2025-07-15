@@ -2,6 +2,8 @@ import time
 import os
 import sys
 
+import matplotlib.pyplot as plt
+
 import torch
 from torch.utils.data import DataLoader, DistributedSampler
 import torch.distributed as dist
@@ -31,10 +33,20 @@ torch.set_printoptions(
 )
 
 
+def heatmap(data, x_labels, y_labels, fname):
+    plt.clf()
+    plt.xlabel("Student")
+    plt.ylabel("Teacher")
+    im = plt.imshow(data.cpu(), cmap='hot', interpolation='nearest')
+    plt.colorbar(im)
+    plt.xticks(ticks=range(len(x_labels)), labels=x_labels, rotation="vertical")
+    plt.yticks(ticks=range(len(y_labels)), labels=y_labels)
+    plt.savefig(fname=fname)
+
+
 def run_model(args, distiller, dataset: DistillDataset, device):
     dp_world_size = dist.get_world_size()
     dp_rank = dist.get_rank()
-    dp_group = None
     criterion = build_criterion(args)
     
     sampler = DistributedSampler(
@@ -64,13 +76,20 @@ def run_model(args, distiller, dataset: DistillDataset, device):
     
     all_student_ids = []
     all_teacher_ids = []
+    all_student_masks = []
+    all_teacher_masks = []
     all_alignment_matrices = []
 
     distiller.eval()
-    tokenizer = distiller.student_tokenizer
+
+    data_iter = iter(dataloader)
+    num_samples = args.eval_num_samples if args.eval_num_samples else len(dataloader)
+    num_batches = num_samples // args.eval_batch_size
+    num_batches = num_batches + 1 if num_batches * args.eval_batch_size < num_samples else num_batches
 
     with torch.no_grad():
-        for (input_batch, output_batch, _) in tqdm(dataloader, desc=f"Analysing {args.data_names} ", disable=(dist.get_rank() != 0)):
+        for _ in tqdm(range(num_batches), desc=f"Analysing {args.data_names} ", disable=(dist.get_rank() != 0)):
+            input_batch, output_batch, _ = next(data_iter)
             dataset.move_to_device([input_batch, output_batch], device)
             
             batch = {}
@@ -79,32 +98,37 @@ def run_model(args, distiller, dataset: DistillDataset, device):
             
             out_distill = distiller(criterion, batch, logging_output, 1)
             alignment_matrix = out_distill.get("alignment", None)
+            all_alignment_matrices.append(alignment_matrix)
 
             student_ids = input_batch["input_ids"]
             teacher_ids = input_batch[f"teacher_{distiller.teacher_model_type}_input_ids"]
-
             all_student_ids.append(student_ids)
             all_teacher_ids.append(teacher_ids)
-            if alignment_matrix is not None:
-                all_alignment_matrices.append(alignment_matrix)
+            
+            student_target = output_batch["label"]
+            teacher_target = output_batch[f"teacher_{distiller.teacher_model_type}_label"]
+            student_mask = student_target.ne(criterion.padding_id)
+            teacher_mask = teacher_target.ne(criterion.padding_id)
+            all_student_masks.append(student_mask)
+            all_teacher_masks.append(teacher_mask)
         
     all_student_ids = torch.cat(all_student_ids)
     all_teacher_ids = torch.cat(all_teacher_ids)
-
-    if all_alignment_matrices:
-        all_alignment_matrices = torch.cat(all_alignment_matrices)
-    else:
-        all_alignment_matrices = torch.zeros(len(all_student_ids))
+    all_student_masks = torch.cat(all_student_masks)
+    all_teacher_masks = torch.cat(all_teacher_masks)
+    all_alignment_matrices = torch.cat(all_alignment_matrices)
         
     return (
         all_student_ids,
         all_teacher_ids,
+        all_student_masks,
+        all_teacher_masks,
         all_alignment_matrices
         )
 
 
 def analyse_main(args, distiller, dataset: DistillDataset, device):
-    student_ids, teacher_ids, alignment_matrices = run_model(args, distiller, dataset, device)
+    student_ids, teacher_ids, student_masks, teacher_masks, alignment_matrices = run_model(args, distiller, dataset, device)
     
     student_tokenizer = distiller.student_tokenizer
     teacher_tokenizer = distiller.teacher_tokenizers[distiller.teacher_model_type]
@@ -115,20 +139,25 @@ def analyse_main(args, distiller, dataset: DistillDataset, device):
     print_rank(student_tokenizer.decode(student_ids[0], skip_special_tokens=True))
     print_rank("############### End ###############\n")
 
-    json_fname = os.path.join(args.save_dir, "align.jsonl")
-    txt_fname = os.path.join(args.save_dir, "align.txt")
-    with open(json_fname, "w") as f1, open(txt_fname, "w") as f2:
-        for s, t, align in tqdm(zip(student_tokens, teacher_tokens, alignment_matrices), desc=f"Saving "):
-            json.dump({
-                "student" : s,
-                "teacher" : t,
-                "alignment" : align.tolist()
-            }, f1, indent=2)
+    jsonl_fname = os.path.join(args.save_dir, "align.jsonl")
+    heatmap_dir = os.path.join(args.save_dir, "heatmaps")
+    with open(jsonl_fname, "w") as f:
+        for i, (s, t, s_mask, t_mask, align) in tqdm(enumerate(zip(student_tokens, teacher_tokens, student_masks, teacher_masks, alignment_matrices)), desc=f"Saving "):
+            s_index = s_mask.nonzero().squeeze()
+            t_index = t_mask.nonzero().squeeze()
             
-            f2.write(" " * 16 + " [" + ", ".join([f"{x:>12}" for x in t]) + "]\n")
-            for i, row in enumerate(align):
-                f2.write(f"{s[i]:>16} {str(row)[7:-16]}\n")
-            f2.write("\n\n\n")
+            align_masked = align[s_index][:, t_index]
+            s_masked = [s[idx] for idx in s_index]
+            t_masked = [t[idx] for idx in t_index]
+
+            jsonl_str = json.dumps({
+                "student" : s_masked,
+                "teacher" : t_masked,
+                "alignment" : align_masked.tolist()
+            })
+            f.write(jsonl_str + "\n")
+
+            heatmap(data=align_masked, x_labels=t_masked, y_labels=s_masked, fname=os.path.join(heatmap_dir, f"align_{i}.jpg"))
 
 
 @record

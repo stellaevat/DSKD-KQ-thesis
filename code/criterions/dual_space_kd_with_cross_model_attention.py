@@ -60,7 +60,7 @@ class DualSpaceKDWithCMA(VariousDivergence):
         target = output_data["label"]
         teacher_target = output_data[f"teacher_{distiller.teacher_model_type}_label"]
         
-        pad_mask = target.ne(self.padding_id)
+        pad_mask = target.ne(self.padding_id) # padding in the target indicates either padding or masked input
         teacher_pad_mask = teacher_target.ne(self.padding_id)
 
         hiddens = outputs.hidden_states[-1]

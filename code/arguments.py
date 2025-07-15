@@ -108,6 +108,8 @@ def add_hp_args(parser: argparse.ArgumentParser):
                        help='Data Loader batch size')
     group.add_argument('--eval-batch-size', type=int, default=32,
                        help='Data Loader batch size')
+    group.add_argument('--eval-num-samples', type=int,
+                       help='Number of samples from the dataset to evaluate/analyse')
     group.add_argument('--clip-grad', type=float, default=1.0,
                        help='gradient clipping')
     group.add_argument('--total-iters', type=int, default=None,
