@@ -182,3 +182,4 @@ model_hub/
 *.safetensors.index.json
 align.jsonl
 align.txt
+error.log
