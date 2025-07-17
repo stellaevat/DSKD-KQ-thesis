@@ -59,6 +59,47 @@ class Distiller(nn.Module):
             self.stu2tea_id_mapping_tea = torch.LongTensor(list(self.stu2tea_id_mapping.values())).to(device)
             self.stu2tea_id_mapping_stu = torch.LongTensor(list(self.stu2tea_id_mapping.keys())).to(device)
 
+
+        # ==========================================================================================================
+        # For KQ Matching
+        # ==========================================================================================================
+        
+        self.kq_adver_type = args.kq_adver_type
+        self.kq_hidden_size = args.kq_hidden_size
+        self.kq_attention_size = 2 * self.teacher_hidden_size
+
+        if self.kq_adver_type is not None:
+            self.kq_dropout = nn.Dropout(0.1)
+            self.kq_highway1 = nn.Linear(self.kq_attention_size, self.kq_attention_size)
+            self.kq_linear1 = nn.Linear(self.kq_attention_size, self.kq_hidden_size)
+            self.kq_linear2 = nn.Linear(self.kq_hidden_size, 1)
+            self.kq_nonlinear = nn.LeakyReLU(0.1)
+
+        if self.kq_adver_type == 'gan':
+            self.kq_criterion = nn.BCEWithLogitsLoss()
+
+        if self.kq_adver_type == 'ct':
+            self.kq_highway2 = nn.Linear(self.kq_attention_size, self.kq_attention_size)
+
+            self.kq_linear3 = nn.Linear(self.kq_attention_size, self.kq_hidden_size)
+            self.kq_linear4 = nn.Linear(self.kq_hidden_size, self.kq_hidden_size)
+
+            self.kq_linear5 = nn.Linear(self.kq_attention_size, self.kq_hidden_size)
+            self.kq_linear6 = nn.Linear(self.kq_hidden_size, self.kq_hidden_size)
+
+            self.kq_linear7 = nn.Linear(self.kq_attention_size, self.kq_hidden_size)
+            self.kq_linear8 = nn.Linear(self.kq_hidden_size, self.kq_hidden_size)
+
+            self.kq_linear9 = nn.Linear(self.kq_attention_size, self.kq_hidden_size)
+            self.kq_linear10 = nn.Linear(self.kq_hidden_size, self.kq_hidden_size)
+
+            self.kq_nonlinear2 = nn.LeakyReLU(0.1)
+            self.kq_nonlinear3 = nn.LeakyReLU(0.1)
+            self.kq_nonlinear4 = nn.LeakyReLU(0.1)
+        
+        # ==========================================================================================================
+
+
     @staticmethod
     def add_distiller_args(parser):
         group = parser.add_argument_group("distiller", "distiller configurations")

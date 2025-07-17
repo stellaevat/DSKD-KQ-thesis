@@ -38,7 +38,7 @@ class DualSpaceKDWithCMA(VariousDivergence):
                 position_ids=input_data.get(f"teacher_{distiller.teacher_model_type}_position_ids", None), 
                 output_hidden_states=True)
         
-        kd_loss, log, cma = self.compute_dual_space_kd_loss_with_cma(
+        kd_loss, log, cma, _, _ = self.compute_dual_space_kd_loss_with_cma(
             outputs, teacher_outputs, input_data, output_data, distiller, log
         )
         loss = (1.0 - self.kd_rate) * loss + self.kd_rate * kd_loss
@@ -109,8 +109,11 @@ class DualSpaceKDWithCMA(VariousDivergence):
         norm_tea_target_embeds = tea_target_embeds / tea_target_embeds.std()
         norm_teacher_hiddens = teacher_hiddens / teacher_hiddens.std()
 
-        stu_q_hiddens = distiller.projectors["query"](stu_index_embeds).float()
-        tea_k_hiddens = norm_tea_index_embeds.float()
+        queries = distiller.projectors["query"](stu_index_embeds)
+        stu_q_hiddens = queries.float()
+        
+        keys = norm_tea_index_embeds
+        tea_k_hiddens = keys.float()
 
         stu_v_hiddens = distiller.projectors["s2t"](hiddens).float()
         tea_v_hiddens = distiller.projectors["t2s"](
@@ -161,5 +164,5 @@ class DualSpaceKDWithCMA(VariousDivergence):
             kd_loss = t2s_ce_loss
 
         log["kd_loss"] = kd_loss
-        return kd_loss, log, t2s_weight
+        return kd_loss, log, t2s_weight, queries, keys
     
