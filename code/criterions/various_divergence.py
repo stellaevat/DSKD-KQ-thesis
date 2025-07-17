@@ -110,13 +110,13 @@ class VariousDivergence(CrossEntropyLoss):
                     if s_token_end < t_token_end:
                         # Moving from prompt to response
                         # # TODO: consider changing to token starts rather than ends, to be able to check for 0
-                        if (s_chunk_end == len(s_offsets[i]) - 1) or (s_offsets[i, s_chunk_end] < s_token_end):
+                        if (s_chunk_end == len(s_offsets[i]) - 1) or (s_offsets[i, s_chunk_end + 1] < s_token_end):
                             break
                         s_chunk_end += 1 
                         s_token_end = s_offsets[i, s_chunk_end]
                     else:
                         # Moving from prompt to response
-                        if (t_chunk_end == len(t_offsets[i]) - 1) or (t_offsets[i, t_chunk_end] < t_token_end):
+                        if (t_chunk_end == len(t_offsets[i]) - 1) or (t_offsets[i, t_chunk_end + 1] < t_token_end):
                             break
                         t_chunk_end += 1
                         t_token_end = t_offsets[i, t_chunk_end]
