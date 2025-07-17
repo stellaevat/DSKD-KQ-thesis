@@ -174,12 +174,14 @@ cython_debug/
 
 # Models and SLURM outputs
 model_hub/
+data/
 *.out
 *.pt
 *.bin
 *.bin.index.json
 *.safetensors
 *.safetensors.index.json
+*copy.*
 align.jsonl
 align.txt
 error.log
