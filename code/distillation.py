@@ -166,7 +166,7 @@ def finetune(
             for batch in global_batch:
                 st_time = time.time()
                 out_distill = model(criterion, batch, logging_output, loss_denom)
-                loss, logging_output = out_distill["loss"], out_distill["logging_output"]
+                loss, logging_output = out_distill["loss"], out_distill["log"]
                 model.backward(loss)
                 model.step()
 
