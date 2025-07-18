@@ -23,7 +23,6 @@ CKPT_PATH="${BASE_PATH}/model_hub/${CKPT_TYPE}/${CKPT_NAME}"
 TEACHER_MODEL_TYPE="mistral"
 TEACHER_MODEL_NAME="mistral-7b-v0.1"
 TEACHER_MODEL_PATH="${BASE_PATH}/model_hub/${TEACHER_MODEL_TYPE}/${TEACHER_MODEL_NAME}"
-# TEACHER_PEFT_PATH="${BASE_PATH}/model_hub/${TEACHER_MODEL_TYPE}/${TEACHER_MODEL_NAME}"
 # data
 DATA_DIR="${BASE_PATH}/data/dolly/"
 # task
@@ -64,7 +63,6 @@ OPTS+=" --model-path ${CKPT_PATH}"
 OPTS+=" --n-gpu ${GPUS_PER_NODE}"
 OPTS+=" --teacher-model-type ${TEACHER_MODEL_TYPE}"
 OPTS+=" --teacher-model-path ${TEACHER_MODEL_PATH}"
-# OPTS+=" --teacher-peft-path ${TEACHER_PEFT_PATH}"
 OPTS+=" --teacher-model-fp16"
 OPTS+=" --gradient-checkpointing"
 # data
@@ -93,7 +91,6 @@ OPTS+=" --peft-lora-dropout ${LORA_DROPOUT}"
 # distiller
 OPTS+=" --projector-lr ${PROJECTOR_LR}"
 OPTS+=" --projector-config-path ${PROJECTOR_CONFIG_PATH}"
-# OPTS+=" --projector-path ${PROJECTOR_PATH}"
 # length
 OPTS+=" --max-length ${MAX_LENGTH}"
 OPTS+=" --max-prompt-length 256"
