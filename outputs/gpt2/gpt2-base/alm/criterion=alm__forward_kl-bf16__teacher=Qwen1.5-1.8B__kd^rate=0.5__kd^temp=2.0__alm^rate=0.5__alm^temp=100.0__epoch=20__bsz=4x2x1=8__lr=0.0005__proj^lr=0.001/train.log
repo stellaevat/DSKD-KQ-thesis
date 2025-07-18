@@ -26,11 +26,103 @@ Warning: The cache directory for DeepSpeed Triton autotune, /home/set56/.triton/
   )
 )
 [2025-07-03 22:11:23] [INFO]  Processing dataset for student model (and all teacher models)...
-  0%|          | 0/11435 [00:00<?, ?it/s]  1%|          | 123/11435 [00:00<00:09, 1219.81it/s]  2%|▏         | 264/11435 [00:00<00:08, 1330.19it/s]Token indices sequence length is longer than the specified maximum sequence length for this model (1092 > 1024). Running this sequence through the model will result in indexing errors
-  3%|▎         | 398/11435 [00:00<00:08, 1290.68it/s]  5%|▍         | 544/11435 [00:00<00:08, 1354.31it/s]  6%|▌         | 698/11435 [00:00<00:07, 1416.79it/s]  7%|▋         | 845/11435 [00:00<00:07, 1433.81it/s]  9%|▊         | 995/11435 [00:00<00:07, 1453.54it/s] 10%|▉         | 1141/11435 [00:00<00:07, 1436.98it/s] 11%|█▏        | 1293/11435 [00:00<00:06, 1461.26it/s] 13%|█▎        | 1440/11435 [00:01<00:06, 1455.16it/s] 14%|█▍        | 1586/11435 [00:01<00:07, 1395.99it/s] 15%|█▌        | 1727/11435 [00:01<00:07, 1382.33it/s] 16%|█▋        | 1866/11435 [00:01<00:06, 1380.20it/s] 18%|█▊        | 2008/11435 [00:01<00:06, 1390.99it/s] 19%|█▉        | 2155/11435 [00:01<00:06, 1413.00it/s] 20%|██        | 2305/11435 [00:01<00:06, 1437.05it/s] 21%|██▏       | 2455/11435 [00:01<00:06, 1454.99it/s] 23%|██▎       | 2601/11435 [00:01<00:06, 1448.24it/s] 24%|██▍       | 2746/11435 [00:01<00:06, 1397.61it/s] 25%|██▌       | 2887/11435 [00:02<00:06, 1381.55it/s] 26%|██▋       | 3030/11435 [00:02<00:06, 1395.44it/s] 28%|██▊       | 3186/11435 [00:02<00:05, 1431.02it/s] 29%|██▉       | 3330/11435 [00:02<00:05, 1403.47it/s] 30%|███       | 3477/11435 [00:02<00:05, 1416.76it/s] 32%|███▏      | 3630/11435 [00:02<00:05, 1446.64it/s] 33%|███▎      | 3775/11435 [00:02<00:05, 1434.53it/s] 34%|███▍      | 3919/11435 [00:02<00:05, 1432.95it/s] 36%|███▌      | 4063/11435 [00:02<00:05, 1412.89it/s] 37%|███▋      | 4205/11435 [00:02<00:05, 1387.32it/s] 38%|███▊      | 4344/11435 [00:03<00:05, 1385.92it/s] 39%|███▉      | 4483/11435 [00:03<00:05, 1352.89it/s] 40%|████      | 4626/11435 [00:03<00:04, 1373.50it/s] 42%|████▏     | 4764/11435 [00:03<00:04, 1373.73it/s] 43%|████▎     | 4902/11435 [00:03<00:04, 1375.19it/s] 44%|████▍     | 5040/11435 [00:03<00:04, 1333.40it/s] 45%|████▌     | 5177/11435 [00:03<00:04, 1342.67it/s] 46%|████▋     | 5315/11435 [00:03<00:04, 1350.15it/s] 48%|████▊     | 5451/11435 [00:03<00:04, 1350.89it/s] 49%|████▉     | 5593/11435 [00:04<00:04, 1368.52it/s] 50%|█████     | 5730/11435 [00:04<00:04, 1331.73it/s] 51%|█████▏    | 5873/11435 [00:04<00:04, 1357.61it/s] 53%|█████▎    | 6009/11435 [00:04<00:04, 1353.30it/s] 54%|█████▎    | 6145/11435 [00:04<00:03, 1341.28it/s] 55%|█████▌    | 6293/11435 [00:04<00:03, 1381.79it/s] 56%|█████▌    | 6432/11435 [00:04<00:03, 1372.70it/s] 57%|█████▋    | 6570/11435 [00:04<00:03, 1353.10it/s] 59%|█████▊    | 6707/11435 [00:04<00:03, 1357.75it/s] 60%|█████▉    | 6843/11435 [00:04<00:03, 1333.99it/s] 61%|██████    | 6981/11435 [00:05<00:03, 1346.42it/s] 62%|██████▏   | 7126/11435 [00:05<00:03, 1375.00it/s] 64%|██████▎   | 7264/11435 [00:05<00:03, 1349.01it/s] 65%|██████▍   | 7400/11435 [00:05<00:03, 1341.69it/s] 66%|██████▌   | 7535/11435 [00:05<00:02, 1341.21it/s] 67%|██████▋   | 7687/11435 [00:05<00:02, 1392.76it/s] 68%|██████▊   | 7827/11435 [00:05<00:02, 1368.17it/s] 70%|██████▉   | 7964/11435 [00:05<00:02, 1316.68it/s] 71%|███████   | 8099/11435 [00:05<00:02, 1318.56it/s] 72%|███████▏  | 8232/11435 [00:05<00:02, 1308.01it/s] 73%|███████▎  | 8364/11435 [00:06<00:02, 1292.77it/s] 74%|███████▍  | 8505/11435 [00:06<00:02, 1326.08it/s] 76%|███████▌  | 8638/11435 [00:06<00:02, 1324.24it/s] 77%|███████▋  | 8783/11435 [00:06<00:01, 1361.06it/s] 78%|███████▊  | 8920/11435 [00:06<00:01, 1326.35it/s] 79%|███████▉  | 9058/11435 [00:06<00:01, 1335.80it/s] 80%|████████  | 9196/11435 [00:06<00:01, 1348.08it/s] 82%|████████▏ | 9331/11435 [00:06<00:01, 1336.54it/s] 83%|████████▎ | 9466/11435 [00:06<00:01, 1339.87it/s] 84%|████████▍ | 9601/11435 [00:07<00:01, 1316.38it/s] 85%|████████▌ | 9733/11435 [00:07<00:01, 1310.06it/s] 86%|████████▋ | 9866/11435 [00:07<00:01, 1315.47it/s] 88%|████████▊ | 10013/11435 [00:07<00:01, 1359.60it/s] 89%|████████▉ | 10163/11435 [00:07<00:00, 1400.73it/s] 90%|█████████ | 10306/11435 [00:07<00:00, 1406.79it/s] 91%|█████████▏| 10447/11435 [00:07<00:00, 1373.45it/s] 93%|█████████▎| 10585/11435 [00:07<00:00, 1336.12it/s] 94%|█████████▎| 10719/11435 [00:07<00:00, 1305.18it/s] 95%|█████████▍| 10854/11435 [00:07<00:00, 1317.02it/s] 96%|█████████▌| 11002/11435 [00:08<00:00, 1362.13it/s] 97%|█████████▋| 11139/11435 [00:08<00:00, 1351.70it/s] 99%|█████████▊| 11276/11435 [00:08<00:00, 1354.34it/s]100%|█████████▉| 11415/11435 [00:08<00:00, 1363.17it/s]100%|██████████| 11435/11435 [00:08<00:00, 1368.72it/s]
+
+  0%|          | 0/11435 [00:00<?, ?it/s]
+  1%|          | 123/11435 [00:00<00:09, 1219.81it/s]
+  2%|▏         | 264/11435 [00:00<00:08, 1330.19it/s]Token indices sequence length is longer than the specified maximum sequence length for this model (1092 > 1024). Running this sequence through the model will result in indexing errors
+
+  3%|▎         | 398/11435 [00:00<00:08, 1290.68it/s]
+  5%|▍         | 544/11435 [00:00<00:08, 1354.31it/s]
+  6%|▌         | 698/11435 [00:00<00:07, 1416.79it/s]
+  7%|▋         | 845/11435 [00:00<00:07, 1433.81it/s]
+  9%|▊         | 995/11435 [00:00<00:07, 1453.54it/s]
+ 10%|▉         | 1141/11435 [00:00<00:07, 1436.98it/s]
+ 11%|█▏        | 1293/11435 [00:00<00:06, 1461.26it/s]
+ 13%|█▎        | 1440/11435 [00:01<00:06, 1455.16it/s]
+ 14%|█▍        | 1586/11435 [00:01<00:07, 1395.99it/s]
+ 15%|█▌        | 1727/11435 [00:01<00:07, 1382.33it/s]
+ 16%|█▋        | 1866/11435 [00:01<00:06, 1380.20it/s]
+ 18%|█▊        | 2008/11435 [00:01<00:06, 1390.99it/s]
+ 19%|█▉        | 2155/11435 [00:01<00:06, 1413.00it/s]
+ 20%|██        | 2305/11435 [00:01<00:06, 1437.05it/s]
+ 21%|██▏       | 2455/11435 [00:01<00:06, 1454.99it/s]
+ 23%|██▎       | 2601/11435 [00:01<00:06, 1448.24it/s]
+ 24%|██▍       | 2746/11435 [00:01<00:06, 1397.61it/s]
+ 25%|██▌       | 2887/11435 [00:02<00:06, 1381.55it/s]
+ 26%|██▋       | 3030/11435 [00:02<00:06, 1395.44it/s]
+ 28%|██▊       | 3186/11435 [00:02<00:05, 1431.02it/s]
+ 29%|██▉       | 3330/11435 [00:02<00:05, 1403.47it/s]
+ 30%|███       | 3477/11435 [00:02<00:05, 1416.76it/s]
+ 32%|███▏      | 3630/11435 [00:02<00:05, 1446.64it/s]
+ 33%|███▎      | 3775/11435 [00:02<00:05, 1434.53it/s]
+ 34%|███▍      | 3919/11435 [00:02<00:05, 1432.95it/s]
+ 36%|███▌      | 4063/11435 [00:02<00:05, 1412.89it/s]
+ 37%|███▋      | 4205/11435 [00:02<00:05, 1387.32it/s]
+ 38%|███▊      | 4344/11435 [00:03<00:05, 1385.92it/s]
+ 39%|███▉      | 4483/11435 [00:03<00:05, 1352.89it/s]
+ 40%|████      | 4626/11435 [00:03<00:04, 1373.50it/s]
+ 42%|████▏     | 4764/11435 [00:03<00:04, 1373.73it/s]
+ 43%|████▎     | 4902/11435 [00:03<00:04, 1375.19it/s]
+ 44%|████▍     | 5040/11435 [00:03<00:04, 1333.40it/s]
+ 45%|████▌     | 5177/11435 [00:03<00:04, 1342.67it/s]
+ 46%|████▋     | 5315/11435 [00:03<00:04, 1350.15it/s]
+ 48%|████▊     | 5451/11435 [00:03<00:04, 1350.89it/s]
+ 49%|████▉     | 5593/11435 [00:04<00:04, 1368.52it/s]
+ 50%|█████     | 5730/11435 [00:04<00:04, 1331.73it/s]
+ 51%|█████▏    | 5873/11435 [00:04<00:04, 1357.61it/s]
+ 53%|█████▎    | 6009/11435 [00:04<00:04, 1353.30it/s]
+ 54%|█████▎    | 6145/11435 [00:04<00:03, 1341.28it/s]
+ 55%|█████▌    | 6293/11435 [00:04<00:03, 1381.79it/s]
+ 56%|█████▌    | 6432/11435 [00:04<00:03, 1372.70it/s]
+ 57%|█████▋    | 6570/11435 [00:04<00:03, 1353.10it/s]
+ 59%|█████▊    | 6707/11435 [00:04<00:03, 1357.75it/s]
+ 60%|█████▉    | 6843/11435 [00:04<00:03, 1333.99it/s]
+ 61%|██████    | 6981/11435 [00:05<00:03, 1346.42it/s]
+ 62%|██████▏   | 7126/11435 [00:05<00:03, 1375.00it/s]
+ 64%|██████▎   | 7264/11435 [00:05<00:03, 1349.01it/s]
+ 65%|██████▍   | 7400/11435 [00:05<00:03, 1341.69it/s]
+ 66%|██████▌   | 7535/11435 [00:05<00:02, 1341.21it/s]
+ 67%|██████▋   | 7687/11435 [00:05<00:02, 1392.76it/s]
+ 68%|██████▊   | 7827/11435 [00:05<00:02, 1368.17it/s]
+ 70%|██████▉   | 7964/11435 [00:05<00:02, 1316.68it/s]
+ 71%|███████   | 8099/11435 [00:05<00:02, 1318.56it/s]
+ 72%|███████▏  | 8232/11435 [00:05<00:02, 1308.01it/s]
+ 73%|███████▎  | 8364/11435 [00:06<00:02, 1292.77it/s]
+ 74%|███████▍  | 8505/11435 [00:06<00:02, 1326.08it/s]
+ 76%|███████▌  | 8638/11435 [00:06<00:02, 1324.24it/s]
+ 77%|███████▋  | 8783/11435 [00:06<00:01, 1361.06it/s]
+ 78%|███████▊  | 8920/11435 [00:06<00:01, 1326.35it/s]
+ 79%|███████▉  | 9058/11435 [00:06<00:01, 1335.80it/s]
+ 80%|████████  | 9196/11435 [00:06<00:01, 1348.08it/s]
+ 82%|████████▏ | 9331/11435 [00:06<00:01, 1336.54it/s]
+ 83%|████████▎ | 9466/11435 [00:06<00:01, 1339.87it/s]
+ 84%|████████▍ | 9601/11435 [00:07<00:01, 1316.38it/s]
+ 85%|████████▌ | 9733/11435 [00:07<00:01, 1310.06it/s]
+ 86%|████████▋ | 9866/11435 [00:07<00:01, 1315.47it/s]
+ 88%|████████▊ | 10013/11435 [00:07<00:01, 1359.60it/s]
+ 89%|████████▉ | 10163/11435 [00:07<00:00, 1400.73it/s]
+ 90%|█████████ | 10306/11435 [00:07<00:00, 1406.79it/s]
+ 91%|█████████▏| 10447/11435 [00:07<00:00, 1373.45it/s]
+ 93%|█████████▎| 10585/11435 [00:07<00:00, 1336.12it/s]
+ 94%|█████████▎| 10719/11435 [00:07<00:00, 1305.18it/s]
+ 95%|█████████▍| 10854/11435 [00:07<00:00, 1317.02it/s]
+ 96%|█████████▌| 11002/11435 [00:08<00:00, 1362.13it/s]
+ 97%|█████████▋| 11139/11435 [00:08<00:00, 1351.70it/s]
+ 99%|█████████▊| 11276/11435 [00:08<00:00, 1354.34it/s]
+100%|█████████▉| 11415/11435 [00:08<00:00, 1363.17it/s]
+100%|██████████| 11435/11435 [00:08<00:00, 1368.72it/s]
 [2025-07-03 22:11:31] [INFO]  Num of train data: 11435
 [2025-07-03 22:11:31] [INFO]  Processing dataset for student model (and all teacher models)...
-  0%|          | 0/1000 [00:00<?, ?it/s] 12%|█▏        | 117/1000 [00:00<00:00, 1165.05it/s] 25%|██▌       | 253/1000 [00:00<00:00, 1273.90it/s] 39%|███▊      | 386/1000 [00:00<00:00, 1299.00it/s] 52%|█████▏    | 516/1000 [00:00<00:00, 1271.67it/s] 66%|██████▌   | 657/1000 [00:00<00:00, 1320.59it/s] 80%|███████▉  | 797/1000 [00:00<00:00, 1345.65it/s] 94%|█████████▍| 942/1000 [00:00<00:00, 1377.23it/s]100%|██████████| 1000/1000 [00:00<00:00, 1325.40it/s]
+
+  0%|          | 0/1000 [00:00<?, ?it/s]
+ 12%|█▏        | 117/1000 [00:00<00:00, 1165.05it/s]
+ 25%|██▌       | 253/1000 [00:00<00:00, 1273.90it/s]
+ 39%|███▊      | 386/1000 [00:00<00:00, 1299.00it/s]
+ 52%|█████▏    | 516/1000 [00:00<00:00, 1271.67it/s]
+ 66%|██████▌   | 657/1000 [00:00<00:00, 1320.59it/s]
+ 80%|███████▉  | 797/1000 [00:00<00:00, 1345.65it/s]
+ 94%|█████████▍| 942/1000 [00:00<00:00, 1377.23it/s]
+100%|██████████| 1000/1000 [00:00<00:00, 1325.40it/s]
 [2025-07-03 22:11:32] [INFO]  Num of dev data: 1000
 [2025-07-03 22:11:32] [INFO]  Train iters per epoch = 1429
 [2025-07-03 22:11:32] [INFO]  Total_iters = 28580
@@ -126,7 +218,7 @@ Warning: The cache directory for DeepSpeed Triton autotune, /home/set56/.triton/
 [2025-07-03 22:11:34,797] [INFO] [config.py:925:print]   eigenvalue_layer_name ........ bert.encoder.layer
 [2025-07-03 22:11:34,797] [INFO] [config.py:925:print]   eigenvalue_layer_num ......... 0
 [2025-07-03 22:11:34,797] [INFO] [config.py:925:print]   eigenvalue_max_iter .......... 100
-[2025-07-03 22:11:34,797] [INFO] [config.py:925:print]   eigenvalue_stability ......... 1e-06
+[2025-07-03 22:11:34,797] [INFO] [config.py:9dskdint]   eigenvalue_stability ......... 1e-06
 [2025-07-03 22:11:34,797] [INFO] [config.py:925:print]   eigenvalue_tol ............... 0.01
 [2025-07-03 22:11:34,797] [INFO] [config.py:925:print]   eigenvalue_verbose ........... False
 [2025-07-03 22:11:34,797] [INFO] [config.py:925:print]   elasticity_enabled ........... False
@@ -134,34 +226,34 @@ Warning: The cache directory for DeepSpeed Triton autotune, /home/set56/.triton/
 [2025-07-03 22:11:34,797] [INFO] [config.py:925:print]   flops_profiler_config ........ {
     "enabled": false, 
     "recompute_fwd_factor": 0.0, 
-    "profile_step": 1, 
+    "profile_step": 1, dskd
     "module_depth": -1, 
     "top_modules": 1, 
-    "detailed": true, 
+    "detailed": true, dskd
     "output_file": null
 }
-[2025-07-03 22:11:34,797] [INFO] [config.py:925:print]   global_rank .................. 0
+[2025-07-03 22:11:34,797] [INFO] [config.py:9dskdint]   global_rank .................. 0
 [2025-07-03 22:11:34,797] [INFO] [config.py:925:print]   grad_accum_dtype ............. None
 [2025-07-03 22:11:34,797] [INFO] [config.py:925:print]   gradient_accumulation_steps .. 2
-[2025-07-03 22:11:34,797] [INFO] [config.py:925:print]   gradient_clipping ............ 1.0
+[2025-07-03 22:11:34,797] [INFO] [config.py:9dskdint]   gradient_clipping ............ 1.0
 [2025-07-03 22:11:34,797] [INFO] [config.py:925:print]   gradient_predivide_factor .... 1.0
 [2025-07-03 22:11:34,797] [INFO] [config.py:925:print]   graph_harvesting ............. False
-[2025-07-03 22:11:34,797] [INFO] [config.py:925:print]   hybrid_engine ................ enabled=False max_out_tokens=512 inference_tp_size=1 release_inference_cache=False pin_parameters=True tp_gather_partition_size=8
+[2025-07-03 22:11:34,797] [INFO] [config.py:9dskdint]   hybrid_engine ................ enabled=False max_out_tokens=512 inference_tp_size=1 release_inference_cache=False pin_parameters=True tp_gather_partition_size=8
 [2025-07-03 22:11:34,798] [INFO] [config.py:925:print]   load_universal_checkpoint .... False
 [2025-07-03 22:11:34,798] [INFO] [config.py:925:print]   memory_breakdown ............. False
-[2025-07-03 22:11:34,798] [INFO] [config.py:925:print]   mics_hierarchial_params_gather  False
+[2025-07-03 22:11:34,798] [INFO] [config.py:9dskdint]   mics_hierarchial_params_gather  False
 [2025-07-03 22:11:34,798] [INFO] [config.py:925:print]   mics_shard_size .............. -1
 [2025-07-03 22:11:34,798] [INFO] [config.py:925:print]   monitor_config ............... tensorboard=TensorBoardConfig(enabled=False, output_path='', job_name='DeepSpeedJobName') comet=CometConfig(enabled=False, samples_log_interval=100, project=None, workspace=None, api_key=None, experiment_name=None, experiment_key=None, online=None, mode=None) wandb=WandbConfig(enabled=False, group=None, team=None, project='deepspeed') csv_monitor=CSVConfig(enabled=False, output_path='', job_name='DeepSpeedJobName')
-[2025-07-03 22:11:34,798] [INFO] [config.py:925:print]   nebula_config ................ {
+[2025-07-03 22:11:34,798] [INFO] [config.py:9dskdint]   nebula_config ................ {
     "enabled": false, 
     "persistent_storage_path": null, 
     "persistent_time_interval": 100, 
     "num_of_version_in_retention": 2, 
     "enable_nebula_load": true, 
-    "load_path": null
+    "load_path": nulldskd
 }
 [2025-07-03 22:11:34,798] [INFO] [config.py:925:print]   optimizer_legacy_fusion ...... False
-[2025-07-03 22:11:34,798] [INFO] [config.py:925:print]   optimizer_name ............... None
+[2025-07-03 22:11:34,798] [INFO] [config.py:9dskdint]   optimizer_name ............... None
 [2025-07-03 22:11:34,798] [INFO] [config.py:925:print]   optimizer_params ............. None
 [2025-07-03 22:11:34,798] [INFO] [config.py:925:print]   pipeline ..................... {'stages': 'auto', 'partition': 'best', 'seed_layers': False, 'activation_checkpoint_interval': 0, 'pipe_partitioned': True, 'grad_partitioned': True}
 [2025-07-03 22:11:34,798] [INFO] [config.py:925:print]   pld_enabled .................. False
@@ -173,77 +265,77 @@ Warning: The cache directory for DeepSpeed Triton autotune, /home/set56/.triton/
 [2025-07-03 22:11:34,798] [INFO] [config.py:925:print]   sparse_attention ............. None
 [2025-07-03 22:11:34,798] [INFO] [config.py:925:print]   sparse_gradients_enabled ..... False
 [2025-07-03 22:11:34,798] [INFO] [config.py:925:print]   steps_per_print .............. 10000000
-[2025-07-03 22:11:34,798] [INFO] [config.py:925:print]   tensor_parallel_config ....... dtype=torch.float16 autotp_size=0 tp_overlap_comm=False tensor_parallel=TPConfig(tp_size=1, tp_grain_size=1, mpu=None, tp_group=None) injection_policy_tuple=None keep_module_on_host=False replace_with_kernel_inject=False
+[2025-07-03 22:11:34,798] [INFO] [config.py:9dskdint]   tensor_parallel_config ....... dtype=torch.float16 autotp_size=0 tp_overlap_comm=False tensor_parallel=TPConfig(tp_size=1, tp_grain_size=1, mpu=None, tp_group=None) injection_policy_tuple=None keep_module_on_host=False replace_with_kernel_inject=False
 [2025-07-03 22:11:34,798] [INFO] [config.py:925:print]   timers_config ................ enabled=True synchronized=True
 [2025-07-03 22:11:34,798] [INFO] [config.py:925:print]   train_batch_size ............. 8
 [2025-07-03 22:11:34,798] [INFO] [config.py:925:print]   train_micro_batch_size_per_gpu  4
 [2025-07-03 22:11:34,798] [INFO] [config.py:925:print]   use_data_before_expert_parallel_  False
 [2025-07-03 22:11:34,798] [INFO] [config.py:925:print]   use_node_local_storage ....... False
-[2025-07-03 22:11:34,799] [INFO] [config.py:925:print]   wall_clock_breakdown ......... False
+[2025-07-03 22:11:34,799] [INFO] [codskdpy:925:print]   wall_clock_breakdown ......... False
 [2025-07-03 22:11:34,799] [INFO] [config.py:925:print]   weight_quantization_config ... None
 [2025-07-03 22:11:34,799] [INFO] [config.py:925:print]   world_size ................... 1
-[2025-07-03 22:11:34,799] [INFO] [config.py:925:print]   zero_allow_untested_optimizer  True
+[2025-07-03 22:11:34,799] [INFO] [codskdpy:925:print]   zero_allow_untested_optimizer  True
 [2025-07-03 22:11:34,799] [INFO] [config.py:925:print]   zero_config .................. stage=1 contiguous_gradients=True reduce_scatter=True reduce_bucket_size=500000000 use_multi_rank_bucket_allreduce=True allgather_partitions=True allgather_bucket_size=500000000 overlap_comm=False load_from_fp32_weights=True elastic_checkpoint=False offload_param=None offload_optimizer=None sub_group_size=1000000000 cpu_offload_param=None cpu_offload_use_pin_memory=None cpu_offload=None prefetch_bucket_size=50000000 param_persistence_threshold=100000 model_persistence_threshold=9223372036854775807 max_live_parameters=1000000000 max_reuse_distance=1000000000 gather_16bit_weights_on_model_save=False module_granularity_threshold=0 use_all_reduce_for_fetch_params=False stage3_gather_fp16_weights_on_model_save=False ignore_unused_parameters=True legacy_stage1=False round_robin_gradients=False zero_hpz_partition_size=1 zero_quantized_weights=False zero_quantized_nontrainable_weights=False zero_quantized_gradients=False zeropp_loco_param=None mics_shard_size=-1 mics_hierarchical_params_gather=False memory_efficient_linear=True pipeline_loading_checkpoint=False override_module_apply=True log_trace_cache_warnings=False
-[2025-07-03 22:11:34,799] [INFO] [config.py:925:print]   zero_enabled ................. True
+[2025-07-03 22:11:34,799] [INFO] [codskdpy:925:print]   zero_enabled ................. True
 [2025-07-03 22:11:34,799] [INFO] [config.py:925:print]   zero_force_ds_cpu_optimizer .. True
 [2025-07-03 22:11:34,799] [INFO] [config.py:925:print]   zero_optimization_stage ...... 1
 [2025-07-03 22:11:34,799] [INFO] [config.py:911:print_user_config]   json = {
     "train_micro_batch_size_per_gpu": 4, 
     "gradient_accumulation_steps": 2, 
     "zero_optimization": {
-        "stage": 1
+        "stage": 1dskd
     }, 
-    "zero_allow_untested_optimizer": true, 
+    "zero_allow_untested_optimizer":dskd, 
     "bf16": {
-        "enabled": true, 
+        "enabled": true, dskd
         "loss_scale": 0, 
-        "initial_scale_power": 11, 
+        "initial_scale_power": 11, dskd
         "loss_scale_window": 2.000000e+03, 
-        "hysteresis": 4
+        "hysteresis": 4dskd
     }, 
     "fp16": {
-        "enabled": false
+        "enabled": falsedskd
     }, 
-    "wall_clock_breakdown": false, 
+    "wall_clock_breakdown": false, dskd
     "gradient_clipping": 1.0, 
     "steps_per_print": 1.000000e+07
 }
 [2025-07-03 22:11:34] [INFO]  Start Fine-tuning
 [2025-07-03 22:11:34] [INFO]  Start iterations of epoch 1
 `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`...
-[2025-07-03 22:12:08] [INFO]  train | epoch 001:      50 /  1429  global_step=50, loss=0.0009, accuracy=0.4049, micro_step_time=0.3331, step_time=0.6700, alm_loss=0.0009, lr=5.0000e-04, projector_lr=9.9999e-04, scale=1.0000
+[2025-07-03 22:12:08] [INFO]  train dskdch 001:      50 /  1429  global_step=50, loss=0.0009, accuracy=0.4049, micro_step_time=0.3331, step_time=0.6700, alm_loss=0.0009, lr=5.0000e-04, projector_lr=9.9999e-04, scale=1.0000
 [2025-07-03 22:12:41] [INFO]  train | epoch 001:     100 /  1429  global_step=100, loss=0.0011, accuracy=0.4175, micro_step_time=0.3314, step_time=0.6656, alm_loss=0.0011, lr=4.9998e-04, projector_lr=9.9997e-04, scale=1.0000
 W0703 22:12:48.414000 1281818 site-packages/torch/distributed/elastic/agent/server/api.py:704] Received 2 death signal, shutting down workers
-W0703 22:12:48.417000 1281818 site-packages/torch/distributed/elastic/multiprocessing/api.py:897] Sending process 1281820 closing signal SIGINT
+W0703 22:12:48.417000 1281818 site-pdskdes/torch/distributed/elastic/multiprocessing/api.py:897] Sending process 1281820 closing signal SIGINT
 [rank0]: Traceback (most recent call last):
 [rank0]:   File "/home/set56/rds/hpc-work/DSKD/code/distillation.py", line 601, in <module>
-[rank0]:     main()
+[rank0]:     main()dskd
 [rank0]:   File "/home/set56/miniforge3/envs/dskd2/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 355, in wrapper
-[rank0]:     return f(*args, **kwargs)
+[rank0]:     return f(*args, **kwargdskd
 [rank0]:            ^^^^^^^^^^^^^^^^^^
-[rank0]:   File "/home/set56/rds/hpc-work/DSKD/code/distillation.py", line 586, in main
+[rank0]:   File "/home/set56/rds/hpcdskd/DSKD/code/distillation.py", line 586, in main
 [rank0]:     finetune(args, distiller.student_tokenizer, model, optimizer, lr_scheduler, dataset, device)
 [rank0]:   File "/home/set56/rds/hpc-work/DSKD/code/distillation.py", line 168, in finetune
-[rank0]:     loss, logging_output = model(
+[rank0]:     loss, logging_output = dskd(
 [rank0]:                            ^^^^^^
 [rank0]:   File "/home/set56/miniforge3/envs/dskd2/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
-[rank0]:     return self._call_impl(*args, **kwargs)
+[rank0]:     return self._call_impl(dskd, **kwargs)
 [rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 [rank0]:   File "/home/set56/miniforge3/envs/dskd2/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
-[rank0]:     return forward_call(*args, **kwargs)
+[rank0]:     return forward_call(*ardskd*kwargs)
 [rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-[rank0]:   File "/home/set56/miniforge3/envs/dskd2/lib/python3.12/site-packages/deepspeed/utils/nvtx.py", line 20, in wrapped_fn
+[rank0]:   File "/home/set56/minifordskdnvs/dskd2/lib/python3.12/site-packages/deepspeed/utils/nvtx.py", line 20, in wrapped_fn
 [rank0]:     ret_val = func(*args, **kwargs)
-[rank0]:               ^^^^^^^^^^^^^^^^^^^^^
+[rank0]:               ^^^^^^^^^^^^^dskd^^^
 [rank0]:   File "/home/set56/miniforge3/envs/dskd2/lib/python3.12/site-packages/deepspeed/runtime/engine.py", line 2087, in forward
-[rank0]:     loss = self.module(*inputs, **kwargs)
+[rank0]:     loss = self.module(*inpdskd**kwargs)
 [rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-[rank0]:   File "/home/set56/miniforge3/envs/dskd2/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+[rank0]:   File "/home/set56/minifordskdnvs/dskd2/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
 [rank0]:     return self._call_impl(*args, **kwargs)
 [rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-[rank0]:   File "/home/set56/miniforge3/envs/dskd2/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1844, in _call_impl
+[rank0]:   File "/home/set56/minifordskdnvs/dskd2/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1844, in _call_impl
 [rank0]:     return inner()
-[rank0]:            ^^^^^^^
+[rank0]:            ^^^^^^^dskd
 [rank0]:   File "/home/set56/miniforge3/envs/dskd2/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1790, in inner
 [rank0]:     result = forward_call(*args, **kwargs)
 [rank0]:              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^

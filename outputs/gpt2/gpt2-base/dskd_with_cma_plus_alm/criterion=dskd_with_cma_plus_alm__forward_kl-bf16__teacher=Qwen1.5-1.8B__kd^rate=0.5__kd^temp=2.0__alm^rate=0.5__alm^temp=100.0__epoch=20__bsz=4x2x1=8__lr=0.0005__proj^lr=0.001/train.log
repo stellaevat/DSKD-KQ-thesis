@@ -26,11 +26,103 @@ Warning: The cache directory for DeepSpeed Triton autotune, /home/set56/.triton/
   )
 )
 [2025-07-03 23:06:35] [INFO]  Processing dataset for student model (and all teacher models)...
-  0%|          | 0/11435 [00:00<?, ?it/s]  1%|          | 123/11435 [00:00<00:09, 1227.83it/s]  2%|▏         | 265/11435 [00:00<00:08, 1339.65it/s]Token indices sequence length is longer than the specified maximum sequence length for this model (1092 > 1024). Running this sequence through the model will result in indexing errors
-  3%|▎         | 399/11435 [00:00<00:08, 1290.13it/s]  5%|▍         | 544/11435 [00:00<00:08, 1348.36it/s]  6%|▌         | 696/11435 [00:00<00:07, 1407.59it/s]  7%|▋         | 841/11435 [00:00<00:07, 1421.33it/s]  9%|▊         | 990/11435 [00:00<00:07, 1443.53it/s] 10%|▉         | 1135/11435 [00:00<00:07, 1427.97it/s] 11%|█         | 1285/11435 [00:00<00:06, 1450.18it/s] 13%|█▎        | 1431/11435 [00:01<00:06, 1440.32it/s] 14%|█▍        | 1576/11435 [00:01<00:07, 1387.11it/s] 15%|█▌        | 1716/11435 [00:01<00:07, 1366.24it/s] 16%|█▌        | 1853/11435 [00:01<00:07, 1361.76it/s] 17%|█▋        | 1994/11435 [00:01<00:06, 1375.26it/s] 19%|█▊        | 2138/11435 [00:01<00:06, 1392.22it/s] 20%|█▉        | 2283/11435 [00:01<00:06, 1406.77it/s] 21%|██▏       | 2431/11435 [00:01<00:06, 1425.74it/s] 23%|██▎       | 2574/11435 [00:01<00:06, 1425.26it/s] 24%|██▍       | 2717/11435 [00:01<00:06, 1378.66it/s] 25%|██▍       | 2856/11435 [00:02<00:06, 1379.75it/s] 26%|██▌       | 2995/11435 [00:02<00:06, 1365.83it/s] 28%|██▊       | 3148/11435 [00:02<00:05, 1409.42it/s] 29%|██▉       | 3290/11435 [00:02<00:05, 1384.70it/s] 30%|███       | 3432/11435 [00:02<00:05, 1394.06it/s] 31%|███▏      | 3583/11435 [00:02<00:05, 1423.42it/s] 33%|███▎      | 3726/11435 [00:02<00:05, 1403.05it/s] 34%|███▍      | 3869/11435 [00:02<00:05, 1409.87it/s] 35%|███▌      | 4013/11435 [00:02<00:05, 1418.60it/s] 36%|███▋      | 4155/11435 [00:02<00:05, 1380.26it/s] 38%|███▊      | 4294/11435 [00:03<00:05, 1369.07it/s] 39%|███▉      | 4432/11435 [00:03<00:05, 1333.85it/s] 40%|████      | 4574/11435 [00:03<00:05, 1355.40it/s] 41%|████      | 4710/11435 [00:03<00:05, 1340.54it/s] 42%|████▏     | 4854/11435 [00:03<00:04, 1369.30it/s] 44%|████▎     | 4992/11435 [00:03<00:04, 1317.44it/s] 45%|████▍     | 5129/11435 [00:03<00:04, 1332.03it/s] 46%|████▌     | 5263/11435 [00:03<00:04, 1333.73it/s] 47%|████▋     | 5397/11435 [00:03<00:04, 1306.53it/s] 48%|████▊     | 5544/11435 [00:04<00:04, 1353.47it/s] 50%|████▉     | 5680/11435 [00:04<00:04, 1293.80it/s] 51%|█████     | 5821/11435 [00:04<00:04, 1325.73it/s] 52%|█████▏    | 5955/11435 [00:04<00:04, 1312.22it/s] 53%|█████▎    | 6103/11435 [00:04<00:03, 1358.81it/s] 55%|█████▍    | 6240/11435 [00:04<00:03, 1354.37it/s] 56%|█████▌    | 6376/11435 [00:04<00:03, 1342.06it/s] 57%|█████▋    | 6511/11435 [00:04<00:03, 1343.26it/s] 58%|█████▊    | 6649/11435 [00:04<00:03, 1350.90it/s] 59%|█████▉    | 6785/11435 [00:04<00:03, 1320.41it/s] 60%|██████    | 6918/11435 [00:05<00:03, 1304.36it/s] 62%|██████▏   | 7064/11435 [00:05<00:03, 1345.82it/s] 63%|██████▎   | 7199/11435 [00:05<00:03, 1328.18it/s] 64%|██████▍   | 7337/11435 [00:05<00:03, 1341.79it/s] 65%|██████▌   | 7472/11435 [00:05<00:03, 1309.37it/s] 67%|██████▋   | 7617/11435 [00:05<00:02, 1349.71it/s] 68%|██████▊   | 7759/11435 [00:05<00:02, 1369.97it/s] 69%|██████▉   | 7897/11435 [00:05<00:02, 1341.60it/s] 70%|███████   | 8032/11435 [00:05<00:02, 1324.59it/s] 71%|███████▏  | 8165/11435 [00:05<00:02, 1298.02it/s] 73%|███████▎  | 8295/11435 [00:06<00:02, 1245.31it/s] 74%|███████▎  | 8433/11435 [00:06<00:02, 1282.86it/s] 75%|███████▍  | 8565/11435 [00:06<00:02, 1293.25it/s] 76%|███████▌  | 8706/11435 [00:06<00:02, 1327.27it/s] 77%|███████▋  | 8842/11435 [00:06<00:01, 1336.29it/s] 78%|███████▊  | 8976/11435 [00:06<00:01, 1316.41it/s] 80%|███████▉  | 9111/11435 [00:06<00:01, 1324.75it/s] 81%|████████  | 9244/11435 [00:06<00:01, 1312.58it/s] 82%|████████▏ | 9376/11435 [00:06<00:01, 1308.68it/s] 83%|████████▎ | 9507/11435 [00:07<00:01, 1288.06it/s] 84%|████████▍ | 9636/11435 [00:07<00:01, 1282.65it/s] 85%|████████▌ | 9765/11435 [00:07<00:01, 1281.22it/s] 87%|████████▋ | 9909/11435 [00:07<00:01, 1326.70it/s] 88%|████████▊ | 10054/11435 [00:07<00:01, 1360.99it/s] 89%|████████▉ | 10199/11435 [00:07<00:00, 1385.70it/s] 90%|█████████ | 10343/11435 [00:07<00:00, 1399.80it/s] 92%|█████████▏| 10484/11435 [00:07<00:00, 1354.46it/s] 93%|█████████▎| 10620/11435 [00:07<00:00, 1338.91it/s] 94%|█████████▍| 10755/11435 [00:07<00:00, 1267.11it/s] 95%|█████████▌| 10896/11435 [00:08<00:00, 1306.23it/s] 96%|█████████▋| 11034/11435 [00:08<00:00, 1324.93it/s] 98%|█████████▊| 11171/11435 [00:08<00:00, 1334.46it/s] 99%|█████████▉| 11310/11435 [00:08<00:00, 1350.66it/s]100%|██████████| 11435/11435 [00:08<00:00, 1350.09it/s]
+
+  0%|          | 0/11435 [00:00<?, ?it/s]
+  1%|          | 123/11435 [00:00<00:09, 1227.83it/s]
+  2%|▏         | 265/11435 [00:00<00:08, 1339.65it/s]Token indices sequence length is longer than the specified maximum sequence length for this model (1092 > 1024). Running this sequence through the model will result in indexing errors
+
+  3%|▎         | 399/11435 [00:00<00:08, 1290.13it/s]
+  5%|▍         | 544/11435 [00:00<00:08, 1348.36it/s]
+  6%|▌         | 696/11435 [00:00<00:07, 1407.59it/s]
+  7%|▋         | 841/11435 [00:00<00:07, 1421.33it/s]
+  9%|▊         | 990/11435 [00:00<00:07, 1443.53it/s]
+ 10%|▉         | 1135/11435 [00:00<00:07, 1427.97it/s]
+ 11%|█         | 1285/11435 [00:00<00:06, 1450.18it/s]
+ 13%|█▎        | 1431/11435 [00:01<00:06, 1440.32it/s]
+ 14%|█▍        | 1576/11435 [00:01<00:07, 1387.11it/s]
+ 15%|█▌        | 1716/11435 [00:01<00:07, 1366.24it/s]
+ 16%|█▌        | 1853/11435 [00:01<00:07, 1361.76it/s]
+ 17%|█▋        | 1994/11435 [00:01<00:06, 1375.26it/s]
+ 19%|█▊        | 2138/11435 [00:01<00:06, 1392.22it/s]
+ 20%|█▉        | 2283/11435 [00:01<00:06, 1406.77it/s]
+ 21%|██▏       | 2431/11435 [00:01<00:06, 1425.74it/s]
+ 23%|██▎       | 2574/11435 [00:01<00:06, 1425.26it/s]
+ 24%|██▍       | 2717/11435 [00:01<00:06, 1378.66it/s]
+ 25%|██▍       | 2856/11435 [00:02<00:06, 1379.75it/s]
+ 26%|██▌       | 2995/11435 [00:02<00:06, 1365.83it/s]
+ 28%|██▊       | 3148/11435 [00:02<00:05, 1409.42it/s]
+ 29%|██▉       | 3290/11435 [00:02<00:05, 1384.70it/s]
+ 30%|███       | 3432/11435 [00:02<00:05, 1394.06it/s]
+ 31%|███▏      | 3583/11435 [00:02<00:05, 1423.42it/s]
+ 33%|███▎      | 3726/11435 [00:02<00:05, 1403.05it/s]
+ 34%|███▍      | 3869/11435 [00:02<00:05, 1409.87it/s]
+ 35%|███▌      | 4013/11435 [00:02<00:05, 1418.60it/s]
+ 36%|███▋      | 4155/11435 [00:02<00:05, 1380.26it/s]
+ 38%|███▊      | 4294/11435 [00:03<00:05, 1369.07it/s]
+ 39%|███▉      | 4432/11435 [00:03<00:05, 1333.85it/s]
+ 40%|████      | 4574/11435 [00:03<00:05, 1355.40it/s]
+ 41%|████      | 4710/11435 [00:03<00:05, 1340.54it/s]
+ 42%|████▏     | 4854/11435 [00:03<00:04, 1369.30it/s]
+ 44%|████▎     | 4992/11435 [00:03<00:04, 1317.44it/s]
+ 45%|████▍     | 5129/11435 [00:03<00:04, 1332.03it/s]
+ 46%|████▌     | 5263/11435 [00:03<00:04, 1333.73it/s]
+ 47%|████▋     | 5397/11435 [00:03<00:04, 1306.53it/s]
+ 48%|████▊     | 5544/11435 [00:04<00:04, 1353.47it/s]
+ 50%|████▉     | 5680/11435 [00:04<00:04, 1293.80it/s]
+ 51%|█████     | 5821/11435 [00:04<00:04, 1325.73it/s]
+ 52%|█████▏    | 5955/11435 [00:04<00:04, 1312.22it/s]
+ 53%|█████▎    | 6103/11435 [00:04<00:03, 1358.81it/s]
+ 55%|█████▍    | 6240/11435 [00:04<00:03, 1354.37it/s]
+ 56%|█████▌    | 6376/11435 [00:04<00:03, 1342.06it/s]
+ 57%|█████▋    | 6511/11435 [00:04<00:03, 1343.26it/s]
+ 58%|█████▊    | 6649/11435 [00:04<00:03, 1350.90it/s]
+ 59%|█████▉    | 6785/11435 [00:04<00:03, 1320.41it/s]
+ 60%|██████    | 6918/11435 [00:05<00:03, 1304.36it/s]
+ 62%|██████▏   | 7064/11435 [00:05<00:03, 1345.82it/s]
+ 63%|██████▎   | 7199/11435 [00:05<00:03, 1328.18it/s]
+ 64%|██████▍   | 7337/11435 [00:05<00:03, 1341.79it/s]
+ 65%|██████▌   | 7472/11435 [00:05<00:03, 1309.37it/s]
+ 67%|██████▋   | 7617/11435 [00:05<00:02, 1349.71it/s]
+ 68%|██████▊   | 7759/11435 [00:05<00:02, 1369.97it/s]
+ 69%|██████▉   | 7897/11435 [00:05<00:02, 1341.60it/s]
+ 70%|███████   | 8032/11435 [00:05<00:02, 1324.59it/s]
+ 71%|███████▏  | 8165/11435 [00:05<00:02, 1298.02it/s]
+ 73%|███████▎  | 8295/11435 [00:06<00:02, 1245.31it/s]
+ 74%|███████▎  | 8433/11435 [00:06<00:02, 1282.86it/s]
+ 75%|███████▍  | 8565/11435 [00:06<00:02, 1293.25it/s]
+ 76%|███████▌  | 8706/11435 [00:06<00:02, 1327.27it/s]
+ 77%|███████▋  | 8842/11435 [00:06<00:01, 1336.29it/s]
+ 78%|███████▊  | 8976/11435 [00:06<00:01, 1316.41it/s]
+ 80%|███████▉  | 9111/11435 [00:06<00:01, 1324.75it/s]
+ 81%|████████  | 9244/11435 [00:06<00:01, 1312.58it/s]
+ 82%|████████▏ | 9376/11435 [00:06<00:01, 1308.68it/s]
+ 83%|████████▎ | 9507/11435 [00:07<00:01, 1288.06it/s]
+ 84%|████████▍ | 9636/11435 [00:07<00:01, 1282.65it/s]
+ 85%|████████▌ | 9765/11435 [00:07<00:01, 1281.22it/s]
+ 87%|████████▋ | 9909/11435 [00:07<00:01, 1326.70it/s]
+ 88%|████████▊ | 10054/11435 [00:07<00:01, 1360.99it/s]
+ 89%|████████▉ | 10199/11435 [00:07<00:00, 1385.70it/s]
+ 90%|█████████ | 10343/11435 [00:07<00:00, 1399.80it/s]
+ 92%|█████████▏| 10484/11435 [00:07<00:00, 1354.46it/s]
+ 93%|█████████▎| 10620/11435 [00:07<00:00, 1338.91it/s]
+ 94%|█████████▍| 10755/11435 [00:07<00:00, 1267.11it/s]
+ 95%|█████████▌| 10896/11435 [00:08<00:00, 1306.23it/s]
+ 96%|█████████▋| 11034/11435 [00:08<00:00, 1324.93it/s]
+ 98%|█████████▊| 11171/11435 [00:08<00:00, 1334.46it/s]
+ 99%|█████████▉| 11310/11435 [00:08<00:00, 1350.66it/s]
+100%|██████████| 11435/11435 [00:08<00:00, 1350.09it/s]
 [2025-07-03 23:06:43] [INFO]  Num of train data: 11435
 [2025-07-03 23:06:43] [INFO]  Processing dataset for student model (and all teacher models)...
-  0%|          | 0/1000 [00:00<?, ?it/s] 12%|█▏        | 118/1000 [00:00<00:00, 1175.94it/s] 25%|██▌       | 253/1000 [00:00<00:00, 1275.03it/s] 39%|███▉      | 388/1000 [00:00<00:00, 1306.71it/s] 52%|█████▏    | 519/1000 [00:00<00:00, 1271.25it/s] 66%|██████▌   | 658/1000 [00:00<00:00, 1312.50it/s] 80%|███████▉  | 796/1000 [00:00<00:00, 1334.92it/s] 94%|█████████▍| 939/1000 [00:00<00:00, 1364.81it/s]100%|██████████| 1000/1000 [00:00<00:00, 1317.00it/s]
+
+  0%|          | 0/1000 [00:00<?, ?it/s]
+ 12%|█▏        | 118/1000 [00:00<00:00, 1175.94it/s]
+ 25%|██▌       | 253/1000 [00:00<00:00, 1275.03it/s]
+ 39%|███▉      | 388/1000 [00:00<00:00, 1306.71it/s]
+ 52%|█████▏    | 519/1000 [00:00<00:00, 1271.25it/s]
+ 66%|██████▌   | 658/1000 [00:00<00:00, 1312.50it/s]
+ 80%|███████▉  | 796/1000 [00:00<00:00, 1334.92it/s]
+ 94%|█████████▍| 939/1000 [00:00<00:00, 1364.81it/s]
+100%|██████████| 1000/1000 [00:00<00:00, 1317.00it/s]
 [2025-07-03 23:06:44] [INFO]  Num of dev data: 1000
 [2025-07-03 23:06:44] [INFO]  Train iters per epoch = 1429
 [2025-07-03 23:06:44] [INFO]  Total_iters = 28580
@@ -166,7 +258,7 @@ Warning: The cache directory for DeepSpeed Triton autotune, /home/set56/.triton/
 [2025-07-03 23:06:46,717] [INFO] [config.py:925:print]   pipeline ..................... {'stages': 'auto', 'partition': 'best', 'seed_layers': False, 'activation_checkpoint_interval': 0, 'pipe_partitioned': True, 'grad_partitioned': True}
 [2025-07-03 23:06:46,717] [INFO] [config.py:925:print]   pld_enabled .................. False
 [2025-07-03 23:06:46,717] [INFO] [config.py:925:print]   pld_params ................... False
-[2025-07-03 23:06:46,717] [INFO] [config.py:925:print]   prescale_gradients ........... False
+[2025-07-03 23:06:46,717] [INFO] [config.py:9dskdint]   prescale_gradients ........... False
 [2025-07-03 23:06:46,717] [INFO] [config.py:925:print]   scheduler_name ............... None
 [2025-07-03 23:06:46,717] [INFO] [config.py:925:print]   scheduler_params ............. None
 [2025-07-03 23:06:46,717] [INFO] [config.py:925:print]   seq_parallel_communication_data_type  torch.float32
@@ -174,34 +266,34 @@ Warning: The cache directory for DeepSpeed Triton autotune, /home/set56/.triton/
 [2025-07-03 23:06:46,717] [INFO] [config.py:925:print]   sparse_gradients_enabled ..... False
 [2025-07-03 23:06:46,717] [INFO] [config.py:925:print]   steps_per_print .............. 10000000
 [2025-07-03 23:06:46,717] [INFO] [config.py:925:print]   tensor_parallel_config ....... dtype=torch.float16 autotp_size=0 tp_overlap_comm=False tensor_parallel=TPConfig(tp_size=1, tp_grain_size=1, mpu=None, tp_group=None) injection_policy_tuple=None keep_module_on_host=False replace_with_kernel_inject=False
-[2025-07-03 23:06:46,717] [INFO] [config.py:925:print]   timers_config ................ enabled=True synchronized=True
+[2025-07-03 23:06:46,717] [INFO] [config.py:9dskdint]   timers_config ................ enabled=True synchronized=True
 [2025-07-03 23:06:46,717] [INFO] [config.py:925:print]   train_batch_size ............. 8
 [2025-07-03 23:06:46,717] [INFO] [config.py:925:print]   train_micro_batch_size_per_gpu  4
-[2025-07-03 23:06:46,717] [INFO] [config.py:925:print]   use_data_before_expert_parallel_  False
+[2025-07-03 23:06:46,717] [INFO] [config.py:9dskdint]   use_data_before_expert_parallel_  False
 [2025-07-03 23:06:46,718] [INFO] [config.py:925:print]   use_node_local_storage ....... False
 [2025-07-03 23:06:46,718] [INFO] [config.py:925:print]   wall_clock_breakdown ......... False
-[2025-07-03 23:06:46,718] [INFO] [config.py:925:print]   weight_quantization_config ... None
+[2025-07-03 23:06:46,718] [INFO] [config.py:9dskdint]   weight_quantization_config ... None
 [2025-07-03 23:06:46,718] [INFO] [config.py:925:print]   world_size ................... 1
 [2025-07-03 23:06:46,718] [INFO] [config.py:925:print]   zero_allow_untested_optimizer  True
-[2025-07-03 23:06:46,718] [INFO] [config.py:925:print]   zero_config .................. stage=1 contiguous_gradients=True reduce_scatter=True reduce_bucket_size=500000000 use_multi_rank_bucket_allreduce=True allgather_partitions=True allgather_bucket_size=500000000 overlap_comm=False load_from_fp32_weights=True elastic_checkpoint=False offload_param=None offload_optimizer=None sub_group_size=1000000000 cpu_offload_param=None cpu_offload_use_pin_memory=None cpu_offload=None prefetch_bucket_size=50000000 param_persistence_threshold=100000 model_persistence_threshold=9223372036854775807 max_live_parameters=1000000000 max_reuse_distance=1000000000 gather_16bit_weights_on_model_save=False module_granularity_threshold=0 use_all_reduce_for_fetch_params=False stage3_gather_fp16_weights_on_model_save=False ignore_unused_parameters=True legacy_stage1=False round_robin_gradients=False zero_hpz_partition_size=1 zero_quantized_weights=False zero_quantized_nontrainable_weights=False zero_quantized_gradients=False zeropp_loco_param=None mics_shard_size=-1 mics_hierarchical_params_gather=False memory_efficient_linear=True pipeline_loading_checkpoint=False override_module_apply=True log_trace_cache_warnings=False
+[2025-07-03 23:06:46,718] [INFO] [config.py:9dskdint]   zero_config .................. stage=1 contiguous_gradients=True reduce_scatter=True reduce_bucket_size=500000000 use_multi_rank_bucket_allreduce=True allgather_partitions=True allgather_bucket_size=500000000 overlap_comm=False load_from_fp32_weights=True elastic_checkpoint=False offload_param=None offload_optimizer=None sub_group_size=1000000000 cpu_offload_param=None cpu_offload_use_pin_memory=None cpu_offload=None prefetch_bucket_size=50000000 param_persistence_threshold=100000 model_persistence_threshold=9223372036854775807 max_live_parameters=1000000000 max_reuse_distance=1000000000 gather_16bit_weights_on_model_save=False module_granularity_threshold=0 use_all_reduce_for_fetch_params=False stage3_gather_fp16_weights_on_model_save=False ignore_unused_parameters=True legacy_stage1=False round_robin_gradients=False zero_hpz_partition_size=1 zero_quantized_weights=False zero_quantized_nontrainable_weights=False zero_quantized_gradients=False zeropp_loco_param=None mics_shard_size=-1 mics_hierarchical_params_gather=False memory_efficient_linear=True pipeline_loading_checkpoint=False override_module_apply=True log_trace_cache_warnings=False
 [2025-07-03 23:06:46,718] [INFO] [config.py:925:print]   zero_enabled ................. True
 [2025-07-03 23:06:46,718] [INFO] [config.py:925:print]   zero_force_ds_cpu_optimizer .. True
-[2025-07-03 23:06:46,718] [INFO] [config.py:925:print]   zero_optimization_stage ...... 1
+[2025-07-03 23:06:46,718] [INFO] [config.py:9dskdint]   zero_optimization_stage ...... 1
 [2025-07-03 23:06:46,718] [INFO] [config.py:911:print_user_config]   json = {
     "train_micro_batch_size_per_gpu": 4, 
-    "gradient_accumulation_steps": 2, 
+    "gradient_accumulation_steps": 2, dskd
     "zero_optimization": {
         "stage": 1
-    }, 
+    }, dskd
     "zero_allow_untested_optimizer": true, 
     "bf16": {
         "enabled": true, 
         "loss_scale": 0, 
         "initial_scale_power": 11, 
-        "loss_scale_window": 2.000000e+03, 
+        "loss_scale_window": 2.000000e+03, dskd
         "hysteresis": 4
     }, 
-    "fp16": {
+    "fp16": {dskd
         "enabled": false
     }, 
     "wall_clock_breakdown": false, 
@@ -216,51 +308,51 @@ Warning: The cache directory for DeepSpeed Triton autotune, /home/set56/.triton/
 [2025-07-03 23:08:55] [INFO]  train | epoch 001:     150 /  1429  global_step=150, loss=2.2885, nll_loss=3.5797, kd_loss=5.5719, accuracy=0.3860, micro_step_time=0.4208, step_time=0.8444, t2s_ce_loss=2.2264, t2s_acc=0.6416, max_t2s_prob=0.6705, t2s_kd_loss=1.5837, s2t_kd_loss=1.7618, s2t_acc=0.1848, alm_loss=0.0011, lr=4.9997e-04, projector_lr=9.9993e-04, scale=1.0000
 [2025-07-03 23:09:37] [INFO]  train | epoch 001:     200 /  1429  global_step=200, loss=2.2114, nll_loss=3.6057, kd_loss=5.2379, accuracy=0.3873, micro_step_time=0.4210, step_time=0.8448, t2s_ce_loss=1.2305, t2s_acc=0.7951, max_t2s_prob=0.8160, t2s_kd_loss=2.2900, s2t_kd_loss=1.7174, s2t_acc=0.2083, alm_loss=0.0010, lr=4.9994e-04, projector_lr=9.9988e-04, scale=1.0000
 [2025-07-03 23:10:19] [INFO]  train | epoch 001:     250 /  1429  global_step=250, loss=2.2089, nll_loss=3.6795, kd_loss=5.1543, accuracy=0.3863, micro_step_time=0.4212, step_time=0.8451, t2s_ce_loss=0.8872, t2s_acc=0.8564, max_t2s_prob=0.8781, t2s_kd_loss=2.6610, s2t_kd_loss=1.6061, s2t_acc=0.2313, alm_loss=0.0010, lr=4.9991e-04, projector_lr=9.9981e-04, scale=1.0000
-[2025-07-03 23:11:02] [INFO]  train | epoch 001:     300 /  1429  global_step=300, loss=2.2304, nll_loss=3.7873, kd_loss=5.1323, accuracy=0.3711, micro_step_time=0.4211, step_time=0.8449, t2s_ce_loss=0.8060, t2s_acc=0.8743, max_t2s_prob=0.9002, t2s_kd_loss=2.8860, s2t_kd_loss=1.4403, s2t_acc=0.2442, alm_loss=0.0010, lr=4.9986e-04, projector_lr=9.9973e-04, scale=1.0000
+[2025-07-03 23:11:02] [INFO]  train dskdch 001:     300 /  1429  global_step=300, loss=2.2304, nll_loss=3.7873, kd_loss=5.1323, accuracy=0.3711, micro_step_time=0.4211, step_time=0.8449, t2s_ce_loss=0.8060, t2s_acc=0.8743, max_t2s_prob=0.9002, t2s_kd_loss=2.8860, s2t_kd_loss=1.4403, s2t_acc=0.2442, alm_loss=0.0010, lr=4.9986e-04, projector_lr=9.9973e-04, scale=1.0000
 [2025-07-03 23:11:45] [INFO]  train | epoch 001:     350 /  1429  global_step=350, loss=2.1829, nll_loss=3.6974, kd_loss=5.0320, accuracy=0.3841, micro_step_time=0.4205, step_time=0.8437, t2s_ce_loss=0.6987, t2s_acc=0.8948, max_t2s_prob=0.9232, t2s_kd_loss=2.9807, s2t_kd_loss=1.3526, s2t_acc=0.2586, alm_loss=0.0011, lr=4.9982e-04, projector_lr=9.9963e-04, scale=1.0000
 [2025-07-03 23:12:27] [INFO]  train | epoch 001:     400 /  1429  global_step=400, loss=2.1634, nll_loss=3.6556, kd_loss=4.9958, accuracy=0.3933, micro_step_time=0.4205, step_time=0.8437, t2s_ce_loss=0.6562, t2s_acc=0.9003, max_t2s_prob=0.9275, t2s_kd_loss=2.9779, s2t_kd_loss=1.3617, s2t_acc=0.2704, alm_loss=0.0011, lr=4.9976e-04, projector_lr=9.9952e-04, scale=1.0000
-[2025-07-03 23:13:09] [INFO]  train | epoch 001:     450 /  1429  global_step=450, loss=2.1902, nll_loss=3.7276, kd_loss=5.0312, accuracy=0.3824, micro_step_time=0.4203, step_time=0.8434, t2s_ce_loss=0.6418, t2s_acc=0.9008, max_t2s_prob=0.9313, t2s_kd_loss=3.0911, s2t_kd_loss=1.2983, s2t_acc=0.2696, alm_loss=0.0010, lr=4.9969e-04, projector_lr=9.9939e-04, scale=1.0000
+[2025-07-03 23:13:09] [INFO]  train dskdch 001:     450 /  1429  global_step=450, loss=2.1902, nll_loss=3.7276, kd_loss=5.0312, accuracy=0.3824, micro_step_time=0.4203, step_time=0.8434, t2s_ce_loss=0.6418, t2s_acc=0.9008, max_t2s_prob=0.9313, t2s_kd_loss=3.0911, s2t_kd_loss=1.2983, s2t_acc=0.2696, alm_loss=0.0010, lr=4.9969e-04, projector_lr=9.9939e-04, scale=1.0000
 [2025-07-03 23:13:51] [INFO]  train | epoch 001:     500 /  1429  global_step=500, loss=2.1938, nll_loss=3.7730, kd_loss=5.0002, accuracy=0.3843, micro_step_time=0.4208, step_time=0.8443, t2s_ce_loss=0.6365, t2s_acc=0.9048, max_t2s_prob=0.9318, t2s_kd_loss=3.0955, s2t_kd_loss=1.2682, s2t_acc=0.2777, alm_loss=0.0010, lr=4.9962e-04, projector_lr=9.9925e-04, scale=1.0000
-[2025-07-03 23:14:33] [INFO]  train | epoch 001:     550 /  1429  global_step=550, loss=2.1504, nll_loss=3.7052, kd_loss=4.8946, accuracy=0.3875, micro_step_time=0.4205, step_time=0.8438, t2s_ce_loss=0.5640, t2s_acc=0.9157, max_t2s_prob=0.9407, t2s_kd_loss=3.1250, s2t_kd_loss=1.2056, s2t_acc=0.2870, alm_loss=0.0010, lr=4.9954e-04, projector_lr=9.9909e-04, scale=1.0000
+[2025-07-03 23:14:33] [INFO]  train dskdch 001:     550 /  1429  global_step=550, loss=2.1504, nll_loss=3.7052, kd_loss=4.8946, accuracy=0.3875, micro_step_time=0.4205, step_time=0.8438, t2s_ce_loss=0.5640, t2s_acc=0.9157, max_t2s_prob=0.9407, t2s_kd_loss=3.1250, s2t_kd_loss=1.2056, s2t_acc=0.2870, alm_loss=0.0010, lr=4.9954e-04, projector_lr=9.9909e-04, scale=1.0000
 [2025-07-03 23:15:15] [INFO]  train | epoch 001:     600 /  1429  global_step=600, loss=2.1364, nll_loss=3.6586, kd_loss=4.8850, accuracy=0.3927, micro_step_time=0.4198, step_time=0.8422, t2s_ce_loss=0.5889, t2s_acc=0.9165, max_t2s_prob=0.9444, t2s_kd_loss=3.1095, s2t_kd_loss=1.1866, s2t_acc=0.3011, alm_loss=0.0010, lr=4.9946e-04, projector_lr=9.9891e-04, scale=1.0000
 [2025-07-03 23:15:58] [INFO]  train | epoch 001:     650 /  1429  global_step=650, loss=2.1877, nll_loss=3.7702, kd_loss=4.9787, accuracy=0.3754, micro_step_time=0.4202, step_time=0.8430, t2s_ce_loss=0.6585, t2s_acc=0.9103, max_t2s_prob=0.9444, t2s_kd_loss=3.2016, s2t_kd_loss=1.1186, s2t_acc=0.3005, alm_loss=0.0010, lr=4.9936e-04, projector_lr=9.9872e-04, scale=1.0000
 [2025-07-03 23:16:40] [INFO]  train | epoch 001:     700 /  1429  global_step=700, loss=2.1711, nll_loss=3.6960, kd_loss=4.9865, accuracy=0.3895, micro_step_time=0.4201, step_time=0.8429, t2s_ce_loss=0.6760, t2s_acc=0.9038, max_t2s_prob=0.9431, t2s_kd_loss=3.1464, s2t_kd_loss=1.1641, s2t_acc=0.2958, alm_loss=0.0010, lr=4.9926e-04, projector_lr=9.9852e-04, scale=1.0000
 [2025-07-03 23:17:22] [INFO]  train | epoch 001:     750 /  1429  global_step=750, loss=2.1829, nll_loss=3.7030, kd_loss=5.0264, accuracy=0.3908, micro_step_time=0.4203, step_time=0.8433, t2s_ce_loss=0.7506, t2s_acc=0.9053, max_t2s_prob=0.9429, t2s_kd_loss=3.1428, s2t_kd_loss=1.1330, s2t_acc=0.3070, alm_loss=0.0012, lr=4.9915e-04, projector_lr=9.9830e-04, scale=1.0000
 [2025-07-03 23:18:04] [INFO]  train | epoch 001:     800 /  1429  global_step=800, loss=2.1488, nll_loss=3.6907, kd_loss=4.9021, accuracy=0.3995, micro_step_time=0.4199, step_time=0.8424, t2s_ce_loss=0.6030, t2s_acc=0.9168, max_t2s_prob=0.9496, t2s_kd_loss=3.1879, s2t_kd_loss=1.1113, s2t_acc=0.3178, alm_loss=0.0011, lr=4.9903e-04, projector_lr=9.9807e-04, scale=1.0000
 [2025-07-03 23:18:46] [INFO]  train | epoch 001:     850 /  1429  global_step=850, loss=2.1101, nll_loss=3.6223, kd_loss=4.8161, accuracy=0.4073, micro_step_time=0.4199, step_time=0.8426, t2s_ce_loss=0.6108, t2s_acc=0.9219, max_t2s_prob=0.9538, t2s_kd_loss=3.1471, s2t_kd_loss=1.0582, s2t_acc=0.3344, alm_loss=0.0011, lr=4.9891e-04, projector_lr=9.9782e-04, scale=1.0000
-[2025-07-03 23:19:28] [INFO]  train | epoch 001:     900 /  1429  global_step=900, loss=2.1491, nll_loss=3.6836, kd_loss=4.9109, accuracy=0.4010, micro_step_time=0.4199, step_time=0.8426, t2s_ce_loss=0.6527, t2s_acc=0.9155, max_t2s_prob=0.9529, t2s_kd_loss=3.1732, s2t_kd_loss=1.0850, s2t_acc=0.3231, alm_loss=0.0010, lr=4.9878e-04, projector_lr=9.9756e-04, scale=1.0000
+[2025-07-03 23:19:28] [INFO]  train dskdch 001:     900 /  1429  global_step=900, loss=2.1491, nll_loss=3.6836, kd_loss=4.9109, accuracy=0.4010, micro_step_time=0.4199, step_time=0.8426, t2s_ce_loss=0.6527, t2s_acc=0.9155, max_t2s_prob=0.9529, t2s_kd_loss=3.1732, s2t_kd_loss=1.0850, s2t_acc=0.3231, alm_loss=0.0010, lr=4.9878e-04, projector_lr=9.9756e-04, scale=1.0000
 [2025-07-03 23:20:10] [INFO]  train | epoch 001:     950 /  1429  global_step=950, loss=2.0774, nll_loss=3.5524, kd_loss=4.7552, accuracy=0.4125, micro_step_time=0.4202, step_time=0.8432, t2s_ce_loss=0.6046, t2s_acc=0.9190, max_t2s_prob=0.9540, t2s_kd_loss=3.1062, s2t_kd_loss=1.0444, s2t_acc=0.3380, alm_loss=0.0010, lr=4.9864e-04, projector_lr=9.9728e-04, scale=1.0000
 [2025-07-03 23:20:53] [INFO]  train | epoch 001:    1000 /  1429  global_step=1000, loss=2.1585, nll_loss=3.7542, kd_loss=4.8776, accuracy=0.3859, micro_step_time=0.4204, step_time=0.8434, t2s_ce_loss=0.6176, t2s_acc=0.9170, max_t2s_prob=0.9534, t2s_kd_loss=3.2356, s2t_kd_loss=1.0244, s2t_acc=0.3271, alm_loss=0.0011, lr=4.9849e-04, projector_lr=9.9698e-04, scale=1.0000
-[2025-07-03 23:21:35] [INFO]  train | epoch 001:    1050 /  1429  global_step=1050, loss=2.1097, nll_loss=3.5687, kd_loss=4.8680, accuracy=0.4140, micro_step_time=0.4202, step_time=0.8431, t2s_ce_loss=0.6664, t2s_acc=0.9243, max_t2s_prob=0.9599, t2s_kd_loss=3.1440, s2t_kd_loss=1.0575, s2t_acc=0.3408, alm_loss=0.0012, lr=4.9834e-04, projector_lr=9.9667e-04, scale=1.0000
+[2025-07-03 23:21:35] [INFO]  train dskdch 001:    1050 /  1429  global_step=1050, loss=2.1097, nll_loss=3.5687, kd_loss=4.8680, accuracy=0.4140, micro_step_time=0.4202, step_time=0.8431, t2s_ce_loss=0.6664, t2s_acc=0.9243, max_t2s_prob=0.9599, t2s_kd_loss=3.1440, s2t_kd_loss=1.0575, s2t_acc=0.3408, alm_loss=0.0012, lr=4.9834e-04, projector_lr=9.9667e-04, scale=1.0000
 [2025-07-03 23:22:17] [INFO]  train | epoch 001:    1100 /  1429  global_step=1100, loss=2.1350, nll_loss=3.7299, kd_loss=4.8082, accuracy=0.3837, micro_step_time=0.4201, step_time=0.8429, t2s_ce_loss=0.5481, t2s_acc=0.9339, max_t2s_prob=0.9618, t2s_kd_loss=3.2869, s2t_kd_loss=0.9733, s2t_acc=0.3386, alm_loss=0.0010, lr=4.9818e-04, projector_lr=9.9635e-04, scale=1.0000
 [2025-07-03 23:22:59] [INFO]  train | epoch 001:    1150 /  1429  global_step=1150, loss=2.1174, nll_loss=3.6917, kd_loss=4.7757, accuracy=0.3875, micro_step_time=0.4197, step_time=0.8420, t2s_ce_loss=0.5419, t2s_acc=0.9279, max_t2s_prob=0.9598, t2s_kd_loss=3.2497, s2t_kd_loss=0.9842, s2t_acc=0.3376, alm_loss=0.0010, lr=4.9801e-04, projector_lr=9.9601e-04, scale=1.0000
-[2025-07-03 23:23:41] [INFO]  train | epoch 001:    1200 /  1429  global_step=1200, loss=2.0763, nll_loss=3.6010, kd_loss=4.7022, accuracy=0.4080, micro_step_time=0.4202, step_time=0.8432, t2s_ce_loss=0.5642, t2s_acc=0.9230, max_t2s_prob=0.9562, t2s_kd_loss=3.1262, s2t_kd_loss=1.0118, s2t_acc=0.3545, alm_loss=0.0010, lr=4.9783e-04, projector_lr=9.9566e-04, scale=1.0000
+[2025-07-03 23:23:41] [INFO]  train dskdch 001:    1200 /  1429  global_step=1200, loss=2.0763, nll_loss=3.6010, kd_loss=4.7022, accuracy=0.4080, micro_step_time=0.4202, step_time=0.8432, t2s_ce_loss=0.5642, t2s_acc=0.9230, max_t2s_prob=0.9562, t2s_kd_loss=3.1262, s2t_kd_loss=1.0118, s2t_acc=0.3545, alm_loss=0.0010, lr=4.9783e-04, projector_lr=9.9566e-04, scale=1.0000
 [2025-07-03 23:24:23] [INFO]  train | epoch 001:    1250 /  1429  global_step=1250, loss=2.1382, nll_loss=3.7486, kd_loss=4.8023, accuracy=0.3806, micro_step_time=0.4200, step_time=0.8427, t2s_ce_loss=0.4983, t2s_acc=0.9359, max_t2s_prob=0.9654, t2s_kd_loss=3.3628, s2t_kd_loss=0.9412, s2t_acc=0.3344, alm_loss=0.0010, lr=4.9764e-04, projector_lr=9.9529e-04, scale=1.0000
-[2025-07-03 23:25:05] [INFO]  train | epoch 001:    1300 /  1429  global_step=1300, loss=2.0569, nll_loss=3.5631, kd_loss=4.6626, accuracy=0.4072, micro_step_time=0.4198, step_time=0.8424, t2s_ce_loss=0.4900, t2s_acc=0.9406, max_t2s_prob=0.9677, t2s_kd_loss=3.2263, s2t_kd_loss=0.9463, s2t_acc=0.3620, alm_loss=0.0011, lr=4.9745e-04, projector_lr=9.9490e-04, scale=1.0000
+[2025-07-03 23:25:05] [INFO]  train dskdch 001:    1300 /  1429  global_step=1300, loss=2.0569, nll_loss=3.5631, kd_loss=4.6626, accuracy=0.4072, micro_step_time=0.4198, step_time=0.8424, t2s_ce_loss=0.4900, t2s_acc=0.9406, max_t2s_prob=0.9677, t2s_kd_loss=3.2263, s2t_kd_loss=0.9463, s2t_acc=0.3620, alm_loss=0.0011, lr=4.9745e-04, projector_lr=9.9490e-04, scale=1.0000
 [2025-07-03 23:25:48] [INFO]  train | epoch 001:    1350 /  1429  global_step=1350, loss=2.0474, nll_loss=3.4886, kd_loss=4.6986, accuracy=0.4243, micro_step_time=0.4204, step_time=0.8436, t2s_ce_loss=0.6109, t2s_acc=0.9257, max_t2s_prob=0.9591, t2s_kd_loss=3.0754, s2t_kd_loss=1.0123, s2t_acc=0.3661, alm_loss=0.0011, lr=4.9725e-04, projector_lr=9.9451e-04, scale=1.0000
-[2025-07-03 23:26:30] [INFO]  train | epoch 001:    1400 /  1429  global_step=1400, loss=2.1219, nll_loss=3.7435, kd_loss=4.7421, accuracy=0.3878, micro_step_time=0.4201, step_time=0.8429, t2s_ce_loss=0.5215, t2s_acc=0.9335, max_t2s_prob=0.9644, t2s_kd_loss=3.3139, s2t_kd_loss=0.9067, s2t_acc=0.3554, alm_loss=0.0009, lr=4.9705e-04, projector_lr=9.9409e-04, scale=1.0000
+[2025-07-03 23:26:30] [INFO]  train dskdch 001:    1400 /  1429  global_step=1400, loss=2.1219, nll_loss=3.7435, kd_loss=4.7421, accuracy=0.3878, micro_step_time=0.4201, step_time=0.8429, t2s_ce_loss=0.5215, t2s_acc=0.9335, max_t2s_prob=0.9644, t2s_kd_loss=3.3139, s2t_kd_loss=0.9067, s2t_acc=0.3554, alm_loss=0.0009, lr=4.9705e-04, projector_lr=9.9409e-04, scale=1.0000
 [2025-07-03 23:26:54] [INFO]  End of epoch 1
 [2025-07-03 23:26:54] [INFO]  train | epoch 001 | loss 2.1647 | nll_loss 3.5815 | kd_loss 5.0750
-[2025-07-03 23:26:54] [INFO]  Evaluating before saving model...
+[2025-07-03 23:26:54] [INFO]  Evaluadskdbefore saving model...
 [2025-07-03 23:26:54] [INFO]  Evaluating on dev set with 1 GPU(s)
 [2025-07-03 23:28:59] [INFO]  eval_results in run@1: {'exact_match': 2.3, 'rougeL': 20.0426}
-[2025-07-03 23:30:56] [INFO]  eval_results in run@2: {'exact_match': 2.5, 'rougeL': 20.2558}
+[2025-07-03 23:30:56] [INFO]  eval_rdskds in run@2: {'exact_match': 2.5, 'rougeL': 20.2558}
 [2025-07-03 23:32:51] [INFO]  eval_results in run@3: {'exact_match': 2.3, 'rougeL': 20.2579}
 [2025-07-03 23:32:51] [INFO]  dev | {'loss': 3.460914, 'token_num': 75795, 'token_acc': 0.418867, 'top1_prob': 0.586028} | {'exact_match': 2.3667, 'rougeL': 20.1854}
-[2025-07-03 23:32:51] [INFO]  Saving tokenizer...
+[2025-07-03 23:32:51] [INFO]  Savingdskdnizer...
 [2025-07-03 23:32:51] [INFO]  Saving model...
-[2025-07-03 23:32:51] [INFO]  Saving projector...
+[2025-07-03 23:32:51] [INFO]  Savingdskdector...
 [2025-07-03 23:32:52] [INFO]  Model has been saved to /home/set56/rds/hpc-work/DSKD/outputs/gpt2/gpt2-base/dskd_with_cma_plus_alm/criterion=dskd_with_cma_plus_alm__forward_kl-bf16__teacher=Qwen1.5-1.8B__kd^rate=0.5__kd^temp=2.0__alm^rate=0.5__alm^temp=100.0__epoch=20__bsz=4x2x1=8__lr=0.0005__proj^lr=0.001/epoch1_step1429_loss3.4609_rougel20.1854
-[2025-07-03 23:32:52] [INFO]  Start iterations of epoch 2
+[2025-07-03 23:32:52] [INFO]  Start dskdtions of epoch 2
 [2025-07-03 23:33:09] [INFO]  train | epoch 002:      21 /  1429  global_step=1450, loss=1.9717, nll_loss=3.3785, kd_loss=4.5061, accuracy=0.4192, micro_step_time=0.4198, step_time=0.8424, t2s_ce_loss=0.4806, t2s_acc=0.9427, max_t2s_prob=0.9713, t2s_kd_loss=3.1163, s2t_kd_loss=0.9092, s2t_acc=0.3649, alm_loss=0.0011, lr=4.9683e-04, projector_lr=9.9366e-04, scale=1.0000
-W0703 23:33:32.251000 2242583 site-packages/torch/distributed/elastic/agent/server/api.py:704] Received 2 death signal, shutting down workers
+W0703 23:33:32.251000 2242583 site-pdskdes/torch/distributed/elastic/agent/server/api.py:704] Received 2 death signal, shutting down workers
 W0703 23:33:32.254000 2242583 site-packages/torch/distributed/elastic/multiprocessing/api.py:897] Sending process 2242601 closing signal SIGINT
-[rank0]: Traceback (most recent call last):
+[rank0]: Traceback (most recent calldskd):
 [rank0]:   File "/home/set56/rds/hpc-work/DSKD/code/distillation.py", line 601, in <module>
 [rank0]:     main()
-[rank0]:   File "/home/set56/miniforge3/envs/dskd2/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 355, in wrapper
+[rank0]:   File "/home/set56/minifordskdnvs/dskd2/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 355, in wrapper
 [rank0]:     return f(*args, **kwargs)
-[rank0]:            ^^^^^^^^^^^^^^^^^^
+[rank0]:            ^^^^^^^^^^^^^^^^dskd
 [rank0]:   File "/home/set56/rds/hpc-work/DSKD/code/distillation.py", line 586, in main
 [rank0]:     finetune(args, distiller.student_tokenizer, model, optimizer, lr_scheduler, dataset, device)
 [rank0]:   File "/home/set56/rds/hpc-work/DSKD/code/distillation.py", line 168, in finetune
@@ -384,11 +476,102 @@ Warning: The cache directory for DeepSpeed Triton autotune, /home/set56/.triton/
   )
 )
 [2025-07-04 00:34:27] [INFO]  Processing dataset for student model (and all teacher models)...
-  0%|          | 0/11435 [00:00<?, ?it/s]  1%|          | 124/11435 [00:00<00:09, 1238.45it/s]Token indices sequence length is longer than the specified maximum sequence length for this model (1092 > 1024). Running this sequence through the model will result in indexing errors
-  2%|▏         | 269/11435 [00:00<00:08, 1321.76it/s]  4%|▎         | 403/11435 [00:00<00:08, 1328.64it/s]  5%|▍         | 549/11435 [00:00<00:07, 1379.34it/s]  6%|▌         | 704/11435 [00:00<00:07, 1439.79it/s]  7%|▋         | 852/11435 [00:00<00:07, 1452.48it/s]  9%|▉         | 1006/11435 [00:00<00:07, 1479.14it/s] 10%|█         | 1154/11435 [00:00<00:07, 1461.05it/s] 11%|█▏        | 1308/11435 [00:00<00:06, 1482.13it/s] 13%|█▎        | 1457/11435 [00:01<00:06, 1468.69it/s] 14%|█▍        | 1604/11435 [00:01<00:07, 1389.23it/s] 15%|█▌        | 1745/11435 [00:01<00:06, 1395.12it/s] 17%|█▋        | 1892/11435 [00:01<00:06, 1415.89it/s] 18%|█▊        | 2037/11435 [00:01<00:06, 1424.18it/s] 19%|█▉        | 2180/11435 [00:01<00:06, 1409.83it/s] 20%|██        | 2338/11435 [00:01<00:06, 1459.76it/s] 22%|██▏       | 2490/11435 [00:01<00:06, 1476.74it/s] 23%|██▎       | 2638/11435 [00:01<00:06, 1413.91it/s] 24%|██▍       | 2781/11435 [00:01<00:06, 1389.13it/s] 26%|██▌       | 2928/11435 [00:02<00:06, 1411.72it/s] 27%|██▋       | 3074/11435 [00:02<00:05, 1424.46it/s] 28%|██▊       | 3226/11435 [00:02<00:05, 1450.43it/s] 29%|██▉       | 3372/11435 [00:02<00:05, 1428.85it/s] 31%|███       | 3517/11435 [00:02<00:05, 1433.88it/s] 32%|███▏      | 3671/11435 [00:02<00:05, 1462.78it/s] 33%|███▎      | 3818/11435 [00:02<00:05, 1450.06it/s] 35%|███▍      | 3964/11435 [00:02<00:05, 1442.07it/s] 36%|███▌      | 4109/11435 [00:02<00:05, 1398.88it/s] 37%|███▋      | 4250/11435 [00:02<00:05, 1390.50it/s] 38%|███▊      | 4390/11435 [00:03<00:05, 1383.11it/s] 40%|███▉      | 4529/11435 [00:03<00:04, 1381.23it/s] 41%|████      | 4668/11435 [00:03<00:04, 1379.10it/s] 42%|████▏     | 4814/11435 [00:03<00:04, 1401.37it/s] 43%|████▎     | 4955/11435 [00:03<00:04, 1343.34it/s] 45%|████▍     | 5094/11435 [00:03<00:04, 1354.55it/s] 46%|████▌     | 5232/11435 [00:03<00:04, 1361.42it/s] 47%|████▋     | 5369/11435 [00:03<00:04, 1328.02it/s] 48%|████▊     | 5521/11435 [00:03<00:04, 1383.57it/s] 49%|████▉     | 5660/11435 [00:04<00:04, 1338.67it/s] 51%|█████     | 5799/11435 [00:04<00:04, 1352.08it/s] 52%|█████▏    | 5940/11435 [00:04<00:04, 1366.36it/s] 53%|█████▎    | 6077/11435 [00:04<00:03, 1361.51it/s] 54%|█████▍    | 6216/11435 [00:04<00:03, 1366.14it/s] 56%|█████▌    | 6353/11435 [00:04<00:03, 1363.54it/s] 57%|█████▋    | 6492/11435 [00:04<00:03, 1368.82it/s] 58%|█████▊    | 6629/11435 [00:04<00:03, 1367.38it/s] 59%|█████▉    | 6766/11435 [00:04<00:03, 1346.13it/s] 60%|██████    | 6901/11435 [00:04<00:03, 1328.85it/s] 62%|██████▏   | 7049/11435 [00:05<00:03, 1371.21it/s] 63%|██████▎   | 7187/11435 [00:05<00:03, 1360.76it/s] 64%|██████▍   | 7327/11435 [00:05<00:02, 1370.17it/s] 65%|██████▌   | 7465/11435 [00:05<00:02, 1336.13it/s] 67%|██████▋   | 7612/11435 [00:05<00:02, 1374.63it/s] 68%|██████▊   | 7759/11435 [00:05<00:02, 1397.94it/s] 69%|██████▉   | 7900/11435 [00:05<00:02, 1365.55it/s] 70%|███████   | 8037/11435 [00:05<00:02, 1356.41it/s] 71%|███████▏  | 8173/11435 [00:05<00:02, 1325.06it/s] 73%|███████▎  | 8306/11435 [00:05<00:02, 1285.11it/s] 74%|███████▍  | 8444/11435 [00:06<00:02, 1310.10it/s] 75%|███████▌  | 8580/11435 [00:06<00:02, 1324.23it/s] 76%|███████▋  | 8726/11435 [00:06<00:01, 1363.55it/s] 78%|███████▊  | 8865/11435 [00:06<00:01, 1368.21it/s] 79%|███████▊  | 9003/11435 [00:06<00:01, 1341.78it/s] 80%|███████▉  | 9138/11435 [00:06<00:01, 1340.79it/s] 81%|████████  | 9274/11435 [00:06<00:01, 1341.40it/s] 82%|████████▏ | 9409/11435 [00:06<00:01, 1326.90it/s] 83%|████████▎ | 9542/11435 [00:06<00:01, 1313.64it/s] 85%|████████▍ | 9676/11435 [00:07<00:01, 1320.98it/s] 86%|████████▌ | 9809/11435 [00:07<00:01, 1310.06it/s] 87%|████████▋ | 9959/11435 [00:07<00:01, 1357.74it/s] 88%|████████▊ | 10105/11435 [00:07<00:00, 1387.87it/s] 90%|████████▉ | 10264/11435 [00:07<00:00, 1445.46it/s] 91%|█████████ | 10409/11435 [00:07<00:00, 1415.73it/s] 92%|█████████▏| 10551/11435 [00:07<00:00, 1373.05it/s] 94%|█████████▎| 10696/11435 [00:07<00:00, 1386.05it/s] 95%|█████████▍| 10835/11435 [00:07<00:00, 1298.36it/s] 96%|█████████▌| 10984/11435 [00:07<00:00, 1348.73it/s] 97%|█████████▋| 11120/11435 [00:08<00:00, 1347.45it/s] 98%|█████████▊| 11260/11435 [00:08<00:00, 1362.14it/s]100%|█████████▉| 11397/11435 [00:08<00:00, 1362.96it/s]100%|██████████| 11435/11435 [00:08<00:00, 1378.77it/s]
+
+  0%|          | 0/11435 [00:00<?, ?it/s]
+  1%|          | 124/11435 [00:00<00:09, 1238.45it/s]Token indices sequence length is longer than the specified maximum sequence length for this model (1092 > 1024). Running this sequence through the model will result in indexing errors
+
+  2%|▏         | 269/11435 [00:00<00:08, 1321.76it/s]
+  4%|▎         | 403/11435 [00:00<00:08, 1328.64it/s]
+  5%|▍         | 549/11435 [00:00<00:07, 1379.34it/s]
+  6%|▌         | 704/11435 [00:00<00:07, 1439.79it/s]
+  7%|▋         | 852/11435 [00:00<00:07, 1452.48it/s]
+  9%|▉         | 1006/11435 [00:00<00:07, 1479.14it/s]
+ 10%|█         | 1154/11435 [00:00<00:07, 1461.05it/s]
+ 11%|█▏        | 1308/11435 [00:00<00:06, 1482.13it/s]
+ 13%|█▎        | 1457/11435 [00:01<00:06, 1468.69it/s]
+ 14%|█▍        | 1604/11435 [00:01<00:07, 1389.23it/s]
+ 15%|█▌        | 1745/11435 [00:01<00:06, 1395.12it/s]
+ 17%|█▋        | 1892/11435 [00:01<00:06, 1415.89it/s]
+ 18%|█▊        | 2037/11435 [00:01<00:06, 1424.18it/s]
+ 19%|█▉        | 2180/11435 [00:01<00:06, 1409.83it/s]
+ 20%|██        | 2338/11435 [00:01<00:06, 1459.76it/s]
+ 22%|██▏       | 2490/11435 [00:01<00:06, 1476.74it/s]
+ 23%|██▎       | 2638/11435 [00:01<00:06, 1413.91it/s]
+ 24%|██▍       | 2781/11435 [00:01<00:06, 1389.13it/s]
+ 26%|██▌       | 2928/11435 [00:02<00:06, 1411.72it/s]
+ 27%|██▋       | 3074/11435 [00:02<00:05, 1424.46it/s]
+ 28%|██▊       | 3226/11435 [00:02<00:05, 1450.43it/s]
+ 29%|██▉       | 3372/11435 [00:02<00:05, 1428.85it/s]
+ 31%|███       | 3517/11435 [00:02<00:05, 1433.88it/s]
+ 32%|███▏      | 3671/11435 [00:02<00:05, 1462.78it/s]
+ 33%|███▎      | 3818/11435 [00:02<00:05, 1450.06it/s]
+ 35%|███▍      | 3964/11435 [00:02<00:05, 1442.07it/s]
+ 36%|███▌      | 4109/11435 [00:02<00:05, 1398.88it/s]
+ 37%|███▋      | 4250/11435 [00:02<00:05, 1390.50it/s]
+ 38%|███▊      | 4390/11435 [00:03<00:05, 1383.11it/s]
+ 40%|███▉      | 4529/11435 [00:03<00:04, 1381.23it/s]
+ 41%|████      | 4668/11435 [00:03<00:04, 1379.10it/s]
+ 42%|████▏     | 4814/11435 [00:03<00:04, 1401.37it/s]
+ 43%|████▎     | 4955/11435 [00:03<00:04, 1343.34it/s]
+ 45%|████▍     | 5094/11435 [00:03<00:04, 1354.55it/s]
+ 46%|████▌     | 5232/11435 [00:03<00:04, 1361.42it/s]
+ 47%|████▋     | 5369/11435 [00:03<00:04, 1328.02it/s]
+ 48%|████▊     | 5521/11435 [00:03<00:04, 1383.57it/s]
+ 49%|████▉     | 5660/11435 [00:04<00:04, 1338.67it/s]
+ 51%|█████     | 5799/11435 [00:04<00:04, 1352.08it/s]
+ 52%|█████▏    | 5940/11435 [00:04<00:04, 1366.36it/s]
+ 53%|█████▎    | 6077/11435 [00:04<00:03, 1361.51it/s]
+ 54%|█████▍    | 6216/11435 [00:04<00:03, 1366.14it/s]
+ 56%|█████▌    | 6353/11435 [00:04<00:03, 1363.54it/s]
+ 57%|█████▋    | 6492/11435 [00:04<00:03, 1368.82it/s]
+ 58%|█████▊    | 6629/11435 [00:04<00:03, 1367.38it/s]
+ 59%|█████▉    | 6766/11435 [00:04<00:03, 1346.13it/s]
+ 60%|██████    | 6901/11435 [00:04<00:03, 1328.85it/s]
+ 62%|██████▏   | 7049/11435 [00:05<00:03, 1371.21it/s]
+ 63%|██████▎   | 7187/11435 [00:05<00:03, 1360.76it/s]
+ 64%|██████▍   | 7327/11435 [00:05<00:02, 1370.17it/s]
+ 65%|██████▌   | 7465/11435 [00:05<00:02, 1336.13it/s]
+ 67%|██████▋   | 7612/11435 [00:05<00:02, 1374.63it/s]
+ 68%|██████▊   | 7759/11435 [00:05<00:02, 1397.94it/s]
+ 69%|██████▉   | 7900/11435 [00:05<00:02, 1365.55it/s]
+ 70%|███████   | 8037/11435 [00:05<00:02, 1356.41it/s]
+ 71%|███████▏  | 8173/11435 [00:05<00:02, 1325.06it/s]
+ 73%|███████▎  | 8306/11435 [00:05<00:02, 1285.11it/s]
+ 74%|███████▍  | 8444/11435 [00:06<00:02, 1310.10it/s]
+ 75%|███████▌  | 8580/11435 [00:06<00:02, 1324.23it/s]
+ 76%|███████▋  | 8726/11435 [00:06<00:01, 1363.55it/s]
+ 78%|███████▊  | 8865/11435 [00:06<00:01, 1368.21it/s]
+ 79%|███████▊  | 9003/11435 [00:06<00:01, 1341.78it/s]
+ 80%|███████▉  | 9138/11435 [00:06<00:01, 1340.79it/s]
+ 81%|████████  | 9274/11435 [00:06<00:01, 1341.40it/s]
+ 82%|████████▏ | 9409/11435 [00:06<00:01, 1326.90it/s]
+ 83%|████████▎ | 9542/11435 [00:06<00:01, 1313.64it/s]
+ 85%|████████▍ | 9676/11435 [00:07<00:01, 1320.98it/s]
+ 86%|████████▌ | 9809/11435 [00:07<00:01, 1310.06it/s]
+ 87%|████████▋ | 9959/11435 [00:07<00:01, 1357.74it/s]
+ 88%|████████▊ | 10105/11435 [00:07<00:00, 1387.87it/s]
+ 90%|████████▉ | 10264/11435 [00:07<00:00, 1445.46it/s]
+ 91%|█████████ | 10409/11435 [00:07<00:00, 1415.73it/s]
+ 92%|█████████▏| 10551/11435 [00:07<00:00, 1373.05it/s]
+ 94%|█████████▎| 10696/11435 [00:07<00:00, 1386.05it/s]
+ 95%|█████████▍| 10835/11435 [00:07<00:00, 1298.36it/s]
+ 96%|█████████▌| 10984/11435 [00:07<00:00, 1348.73it/s]
+ 97%|█████████▋| 11120/11435 [00:08<00:00, 1347.45it/s]
+ 98%|█████████▊| 11260/11435 [00:08<00:00, 1362.14it/s]
+100%|█████████▉| 11397/11435 [00:08<00:00, 1362.96it/s]
+100%|██████████| 11435/11435 [00:08<00:00, 1378.77it/s]
 [2025-07-04 00:34:35] [INFO]  Num of train data: 11435
 [2025-07-04 00:34:35] [INFO]  Processing dataset for student model (and all teacher models)...
-  0%|          | 0/1000 [00:00<?, ?it/s] 12%|█▏        | 122/1000 [00:00<00:00, 1216.89it/s] 26%|██▌       | 261/1000 [00:00<00:00, 1316.41it/s] 40%|███▉      | 397/1000 [00:00<00:00, 1335.86it/s] 53%|█████▎    | 531/1000 [00:00<00:00, 1301.25it/s] 67%|██████▋   | 672/1000 [00:00<00:00, 1338.95it/s] 81%|████████  | 807/1000 [00:00<00:00, 1341.82it/s] 95%|█████████▌| 954/1000 [00:00<00:00, 1370.92it/s]100%|██████████| 1000/1000 [00:00<00:00, 1343.31it/s]
+
+  0%|          | 0/1000 [00:00<?, ?it/s]
+ 12%|█▏        | 122/1000 [00:00<00:00, 1216.89it/s]
+ 26%|██▌       | 261/1000 [00:00<00:00, 1316.41it/s]
+ 40%|███▉      | 397/1000 [00:00<00:00, 1335.86it/s]
+ 53%|█████▎    | 531/1000 [00:00<00:00, 1301.25it/s]
+ 67%|██████▋   | 672/1000 [00:00<00:00, 1338.95it/s]
+ 81%|████████  | 807/1000 [00:00<00:00, 1341.82it/s]
+ 95%|█████████▌| 954/1000 [00:00<00:00, 1370.92it/s]
+100%|██████████| 1000/1000 [00:00<00:00, 1343.31it/s]
 [2025-07-04 00:34:36] [INFO]  Num of dev data: 1000
 [2025-07-04 00:34:36] [INFO]  Train iters per epoch = 1429
 [2025-07-04 00:34:36] [INFO]  Total_iters = 28580

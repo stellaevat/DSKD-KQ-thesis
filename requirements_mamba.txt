@@ -1,8 +1,8 @@
-mamba create -n venv python=3.12
+mamba create -n dskd python=3.12
 mamba install pytorch==2.4.1 pytorch-cuda=12.4 -c pytorch -c nvidia
 mamba install conda-forge::deepspeed
+mamba install conda-forge::editdistance
+mamba install conda-forge::numpy
 mamba install conda-forge::transformers
 mamba install conda-forge::peft
 mamba install conda-forge::rouge-score
-mamba install conda-forge::editdistance
-mamba install conda-forge::numpy

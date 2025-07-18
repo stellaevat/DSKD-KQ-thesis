@@ -45,7 +45,7 @@ module load rhel8/default-amp              # REQUIRED - loads the basic environm
 
 source /home/${USER}/.bashrc
 source /home/${USER}/miniforge3/bin/activate
-mamba activate "/home/${USER}/miniforge3/envs/dskd2"
+mamba activate "/home/${USER}/miniforge3/envs/dskd"
 
 GPUS=(0 1 2 3)
 export CUDA_VISIBLE_DEVICES=$(IFS=,; echo "${GPUS[*]}")
