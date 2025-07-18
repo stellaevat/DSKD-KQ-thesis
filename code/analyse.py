@@ -141,6 +141,7 @@ def analyse_main(args, distiller, dataset: DistillDataset, device):
 
     jsonl_fname = os.path.join(args.save_dir, "align.jsonl")
     heatmap_dir = os.path.join(args.save_dir, "heatmaps")
+    os.makedirs(heatmap_dir, exist_ok=True)
     with open(jsonl_fname, "w") as f:
         for i, (s, t, s_mask, t_mask, align) in tqdm(enumerate(zip(student_tokens, teacher_tokens, student_masks, teacher_masks, alignment_matrices)), desc=f"Saving "):
             s_index = s_mask.nonzero().squeeze()
