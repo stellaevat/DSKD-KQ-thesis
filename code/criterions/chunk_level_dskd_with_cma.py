@@ -62,8 +62,11 @@ class ChunkLevelDSKDWithCMA(DualSpaceKDWithCMA):
         norm_tea_target_embeds = tea_target_embeds / tea_target_embeds.std()
         norm_teacher_hiddens = teacher_hiddens / teacher_hiddens.std()
 
-        stu_q_hiddens = distiller.projectors["query"](stu_index_embeds).float()
-        tea_k_hiddens = norm_tea_index_embeds.float()
+        queries = distiller.projectors["query"](stu_index_embeds)
+        stu_q_hiddens = queries.float()
+        
+        keys = norm_tea_index_embeds
+        tea_k_hiddens = keys.float()
 
         stu_v_hiddens = distiller.projectors["s2t"](hiddens).float()
         tea_v_hiddens = distiller.projectors["t2s"](
@@ -122,5 +125,5 @@ class ChunkLevelDSKDWithCMA(DualSpaceKDWithCMA):
             kd_loss = t2s_ce_loss
 
         log["kd_loss"] = kd_loss
-        return kd_loss, log, t2s_weight, tea_k_hiddens, stu_q_hiddens
+        return kd_loss, log, t2s_weight, queries, keys
     
