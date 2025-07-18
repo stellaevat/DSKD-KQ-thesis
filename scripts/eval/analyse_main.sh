@@ -18,6 +18,7 @@ DISTRIBUTED_ARGS="--nproc_per_node $GPUS_PER_NODE \
 BASE_PATH=${4}
 CKPT_PATH=${5}
 CKPT_SETTING=$(echo ${CKPT_PATH} | awk -F'/' '{print $(NF-4)"/"$(NF-3)"/"$(NF-2)"/"$(NF-1)}')
+CKPT_CONFIG=$(echo ${CKPT_PATH} | awk -F'/' '{print $(NF-1)}')
 CKPT_TYPE=$(echo ${CKPT_PATH} | awk -F'/' '{print $(NF-4)}')
 TEACHER_MODEL_TYPE="qwen"
 TEACHER_MODEL_NAME="Qwen1.5-1.8B"
@@ -41,6 +42,16 @@ MAX_LENGTH=512
 PRECISION="bf16"
 CRITERION=$(echo ${CKPT_PATH} | awk -F'/' '{print $(NF-2)}')
 KD_OBJ="forward_kl"
+ALM_RATE=0.5
+ALM_TEMP=100.0
+KQ_RATE=1.0
+KQ_HIDDEN_SIZE=768
+KQ_ADVER_TYPE=null
+if [ "$CRITERION" = "dskd_with_cma_plus_kq_matching" ]; then
+    IFS='#' read -ra parts <<< "${CKPT_CONFIG//__/#}"
+    IFS='-' read -ra subparts <<< "${parts[1]}"
+    KQ_ADVER_TYPE="${subparts[0]}"
+fi
 SAVE_PATH=$(dirname ${CKPT_PATH})
 # seed
 SEED=${8}
@@ -71,6 +82,11 @@ OPTS+=" --max-prompt-length 256"
 OPTS+=" --kd-rate ${KD_RATE}"
 OPTS+=" --kd-temperature ${KD_TEMP}"
 OPTS+=" --kd-objective ${KD_OBJ}"
+OPTS+=" --alm-rate ${ALM_RATE}"
+OPTS+=" --alm-temperature ${ALM_TEMP}"
+OPTS+=" --kq-rate ${KQ_RATE}"
+OPTS+=" --kq-adver-type ${KQ_ADVER_TYPE}"
+OPTS+=" --kq-hidden-size ${KQ_HIDDEN_SIZE}"
 # distiller
 OPTS+=" --projector-config-path ${PROJECTOR_CONFIG_PATH}"
 # runtime
