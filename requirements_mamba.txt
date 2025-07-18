@@ -6,3 +6,4 @@ mamba install conda-forge::numpy
 mamba install conda-forge::transformers
 mamba install conda-forge::peft
 mamba install conda-forge::rouge-score
+/home/set56/miniforge3/envs/dskd/lib/python3.12/site-packages/deepspeed/runtime/config_utils.py > line 110: "forbid" -> "allow"
