@@ -35,7 +35,7 @@ EVAL_BATCH_SIZE=32
 EPOCH=20
 KD_RATE=0.5
 KD_TEMP=2.0
-KD_OBJ="forward_kl"   # [forward_kl, reverse_kl, js_divergence, skewed_forward_kl, skewed_reverse_kl, adaptive_kl]
+KD_OBJ="skewed_forward_kl"   # [forward_kl, reverse_kl, js_divergence, skewed_forward_kl, skewed_reverse_kl, adaptive_kl]
 # length
 MAX_LENGTH=512
 # runtime
