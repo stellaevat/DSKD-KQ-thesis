@@ -4,7 +4,6 @@ from .dual_space_kd import DualSpaceKD
 from .dual_space_kd_with_cross_model_attention import DualSpaceKDWithCMA
 from .chunk_level_dskd import ChunkLevelDSKD
 from .chunk_level_dskd_with_cma import ChunkLevelDSKDWithCMA
-from .chunk_level_dskd_with_alm_cma import ChunkLevelDSKDWithALMCMA
 from .alm_loss import ApproximateLikelihoodMatchingKD
 from .dskd_with_cma_plus_alm import DSKDWithCMAPlusALM
 from .dskd_with_cma_plus_kq_matching import DualSpaceKDWithCMAPlusKQMatching
@@ -20,7 +19,6 @@ criterion_list = {
     "dual_space_kd_with_cma": DualSpaceKDWithCMA,
     "chunk_level_dskd": ChunkLevelDSKD,
     "chunk_level_dskd_with_cma": ChunkLevelDSKDWithCMA,
-    "chunk_level_dskd_with_alm_cma": ChunkLevelDSKDWithALMCMA,
     "chunk_level_dskd_with_cma_plus_alm": ChunkLevelDSKDWithCMAPlusALM,
     "dskd_with_cma_plus_kq_matching" : DualSpaceKDWithCMAPlusKQMatching,
     "dskd_with_cma_plus_alm": DSKDWithCMAPlusALM,
