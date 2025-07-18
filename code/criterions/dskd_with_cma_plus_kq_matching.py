@@ -117,9 +117,9 @@ class DualSpaceKDWithCMAPlusKQMatching(DualSpaceKDWithCMA):
             m_backward_head = F.softmax(d_head, dim=-2)  # backward transport map key
             m_forward_head = F.softmax(d_head, dim=-1)  # forward transport map query
 
-            rho = self.args.rho # TODO: add rho arg
-            err = - ((1 - rho) * (cost * m_backward).sum(-2).mean() + rho * (cost * m_forward).sum(-1).mean())
-            err_head = - ((1 - rho) * (cost_head * m_backward_head).sum(-2).mean() + rho * (
+            fw_rate = 0.5
+            err = - ((1 - fw_rate) * (cost * m_backward).sum(-2).mean() + fw_rate * (cost * m_forward).sum(-1).mean())
+            err_head = - ((1 - fw_rate) * (cost_head * m_backward_head).sum(-2).mean() + fw_rate * (
                         cost_head * m_forward_head).sum(-1).mean())
             
             # Version 1
