@@ -2,6 +2,7 @@ from .cross_entropy_loss import CrossEntropyLoss
 from .various_divergence import VariousDivergence
 from .dual_space_kd import DualSpaceKD
 from .dual_space_kd_with_cross_model_attention import DualSpaceKDWithCMA
+from .chunk_level_dskd import ChunkLevelDSKD
 from .chunk_level_dskd_with_cma import ChunkLevelDSKDWithCMA
 from .chunk_level_dskd_with_alm_cma import ChunkLevelDSKDWithALMCMA
 from .alm_loss import ApproximateLikelihoodMatchingKD
@@ -17,12 +18,13 @@ criterion_list = {
     "various_divergence": VariousDivergence,
     "dual_space_kd": DualSpaceKD,
     "dual_space_kd_with_cma": DualSpaceKDWithCMA,
+    "chunk_level_dskd": ChunkLevelDSKD,
     "chunk_level_dskd_with_cma": ChunkLevelDSKDWithCMA,
     "chunk_level_dskd_with_alm_cma": ChunkLevelDSKDWithALMCMA,
-    "alm": ApproximateLikelihoodMatchingKD,
-    "dskd_with_cma_plus_alm": DSKDWithCMAPlusALM,
-    "dskd_with_cma_plus_kq_matching" : DualSpaceKDWithCMAPlusKQMatching,
     "chunk_level_dskd_with_cma_plus_alm": ChunkLevelDSKDWithCMAPlusALM,
+    "dskd_with_cma_plus_kq_matching" : DualSpaceKDWithCMAPlusKQMatching,
+    "dskd_with_cma_plus_alm": DSKDWithCMAPlusALM,
+    "alm": ApproximateLikelihoodMatchingKD,
     "universal_logit_distillation": UniversalLogitDistillation,
     "min_edit_dis_kld": MinEditDisForwardKLD,
 }
