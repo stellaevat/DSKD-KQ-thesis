@@ -12,12 +12,11 @@ class VariousDivergence(CrossEntropyLoss):
         self.kd_objective = args.kd_objective
         self.alm_rate = args.alm_rate
         self.alm_temp = args.alm_temperature
-        self.alm_func = None
+        self.alm_func = self.binarised_kl_divergence
         self.args = args
 
         if self.kd_objective == "forward_kl":
             self.dist_func = self.compute_forward_kl_divergence
-            self.alm_func = self.binarised_kl_divergence
         elif self.kd_objective == "reverse_kl":
             self.dist_func = self.compute_reverse_kl_divergence
             self.alm_func = self.reverse_binarised_kl_divergence
@@ -27,6 +26,7 @@ class VariousDivergence(CrossEntropyLoss):
             self.dist_func = self.compute_skewed_forward_kl_divergence
         elif self.kd_objective == "skewed_reverse_kl":
             self.dist_func = self.compute_skewed_reverse_kl_divergence
+            self.alm_func = self.reverse_binarised_kl_divergence
         elif self.kd_objective == "js_divergence":
             self.dist_func = self.compute_js_divergence
         else:
