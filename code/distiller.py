@@ -69,7 +69,7 @@ class Distiller(nn.Module):
         self.kq_attention_size = 2 * self.teacher_hidden_size
 
         if self.kq_adver_type is not None:
-            self.kq_dropout = nn.Dropout(0.1)
+            self.kq_dropout1 = nn.Dropout(0.1)
             self.kq_highway1 = nn.Linear(self.kq_attention_size, self.kq_attention_size)
             self.kq_linear1 = nn.Linear(self.kq_attention_size, self.kq_hidden_size)
             self.kq_linear2 = nn.Linear(self.kq_hidden_size, 1)
@@ -79,6 +79,8 @@ class Distiller(nn.Module):
             self.kq_criterion = nn.BCEWithLogitsLoss()
 
         if self.kq_adver_type == 'ct':
+            self.kq_dropout2 = nn.Dropout(0.1)
+
             self.kq_highway2 = nn.Linear(self.kq_attention_size, self.kq_attention_size)
 
             self.kq_linear3 = nn.Linear(self.kq_attention_size, self.kq_hidden_size)

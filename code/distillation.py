@@ -262,7 +262,7 @@ def finetune(
                         log_rank("Saving tokenizer...")
                         tokenizer.save_pretrained(save_dir_path)
                         log_rank("Saving model...")
-                        model.module.student_model.save_pretrained(save_dir_path, safe_serialization=False)
+                        model.module.student_model.save_pretrained(save_dir_path)
                     if hasattr(model.module, "projectors"):
                         log_rank("Saving projector...")
                         torch.save(
@@ -302,7 +302,7 @@ def finetune(
                         log_rank("Saving tokenizer...")
                         tokenizer.save_pretrained(save_dir_path)
                         log_rank("Saving model...")
-                        model.module.student_model.save_pretrained(save_dir_path, safe_serialization=False)
+                        model.module.student_model.save_pretrained(save_dir_path)
                     if hasattr(model.module, "projectors"):
                         log_rank("Saving projector...")
                         torch.save(

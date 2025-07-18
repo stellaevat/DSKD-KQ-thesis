@@ -93,8 +93,8 @@ class DualSpaceKDWithCMAPlusKQMatching(DualSpaceKDWithCMA):
             k_out_real_head = self.critic2(k_reverse, distiller)
             q_out_fake_head = self.critic2(q_reverse, distiller)
 
-            k_out_real_tran = k_out_real_head.permute(0, 2, 1, 3)  # transpose(1, 2).contiguous()
-            q_out_fake_tran = q_out_fake_head.permute(0, 2, 1, 3)  # transpose(1, 2).contiguous()
+            k_out_real_tran = k_out_real_head.transpose(1, 2).contiguous()
+            q_out_fake_tran = q_out_fake_head.transpose(1, 2).contiguous()
 
             cost_head = self.fast_cdist(k_out_real_tran, q_out_fake_tran)
 
@@ -135,30 +135,30 @@ class DualSpaceKDWithCMAPlusKQMatching(DualSpaceKDWithCMA):
     def discriminator(self, x, distiller):
         highway = distiller.kq_highway1(x)
         pred = torch.sigmoid(highway) *  F.relu(highway) + (1. - torch.sigmoid(highway)) * x
-        pred = distiller.kq_linear2(distiller.kq_nonlinear(distiller.kq_linear1(distiller.kq_dropout(pred))))
+        pred = distiller.kq_linear2(distiller.kq_nonlinear(distiller.kq_linear1(distiller.kq_dropout1(pred))))
         return pred
 
     def critic1(self, x, distiller, eps=1e-6):
         highway = distiller.kq_highway1(x)  # batch_size * num_filters_sum
         pred = torch.sigmoid(highway) *  F.relu(highway) + (1. - torch.sigmoid(highway)) * x
-        pred = distiller.kq_linear4(distiller.kq_nonlinear(distiller.kq_linear3(distiller.kq_dropout(pred))))
+        pred = distiller.kq_linear4(distiller.kq_nonlinear(distiller.kq_linear3(distiller.kq_dropout1(pred))))
         pred = pred / (pred.norm(p=2, dim=-1, keepdim=True) + eps)
         return pred
     
     def critic2(self, x, distiller, eps=1e-6):
         highway = distiller.kq_highway2(x)
         pred = torch.sigmoid(highway) *  F.relu(highway) + (1. - torch.sigmoid(highway)) * x
-        pred = distiller.kq_linear8(distiller.kq_nonlinear3(distiller.kq_linear7(distiller.dropout_two(pred))))
+        pred = distiller.kq_linear8(distiller.kq_nonlinear3(distiller.kq_linear7(distiller.kq_dropout2(pred))))
         pred = pred / (pred.norm(p=2, dim=-1, keepdim=True) + eps)
         return pred
     
     def navigator1(self, x, distiller, eps=1e-6):
-        pred = distiller.se_linear6(distiller.se_nonlinear2(distiller.se_linear5(x)))
+        pred = distiller.kq_linear6(distiller.kq_nonlinear2(distiller.kq_linear5(x)))
         pred = pred / (pred.norm(p=2, dim=-1, keepdim=True) + eps)
         return pred
 
     def navigator2(self, x, distiller, eps=1e-6):
-        pred = distiller.se_linear10(distiller.se_nonlinear4(distiller.se_linear9(x)))
+        pred = distiller.kq_linear10(distiller.kq_nonlinear4(distiller.kq_linear9(x)))
         pred = pred / (pred.norm(p=2, dim=-1, keepdim=True) + eps)
         return pred
     
