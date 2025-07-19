@@ -83,7 +83,7 @@ class ChunkLevelDSKDWithCMA(DualSpaceKDWithCMA):
             tea_offsets = input_data[f"teacher_{distiller.teacher_model_type}_offsets"]
             chunk_mask, _, _, _ = self.get_chunk_alignment_mask(stu_offsets, tea_offsets, torch.zeros_like(align))
         else:
-            chunk_mask = chunk_mask.to(align.device)
+            chunk_mask = chunk_mask.to(align)
         align_masked = torch.where(chunk_mask.bool(), align, torch.full_like(align, -100000.))
 
         t2s_weight = torch.softmax(align_masked, -1)      

@@ -46,11 +46,14 @@ class ChunkLevelDSKD(DualSpaceKDWithCMA):
         if chunk_mask is None:
             stu_offsets = input_data["offsets"]
             tea_offsets = input_data[f"teacher_{distiller.teacher_model_type}_offsets"]
-            chunk_mask, _, _, _ = self.get_chunk_alignment_mask(stu_offsets, tea_offsets, torch.zeros_like(align))
+            chunk_mask_shape = (hiddens.shape[0], hiddens.shape[1], teacher_hiddens.shape[1])
+            chunk_mask = torch.zeros(chunk_mask_shape, dtype=torch.float32, device=hiddens.device)
+            chunk_mask, _, _, _ = self.get_chunk_alignment_mask(stu_offsets, tea_offsets, chunk_mask)
         else:
-            chunk_mask = chunk_mask.to(align.device)
+            chunk_mask = chunk_mask.float()
 
-        t2s_weight = torch.softmax(chunk_mask, -1)      
+        chunk_mask = chunk_mask * pad_mask.float().unsqueeze(-1) * teacher_pad_mask.float().unsqueeze(1)
+        t2s_weight = chunk_mask / chunk_mask.sum(dim=2, keepdim=True).clamp(min=1e-10)    
         t2s_hiddens = t2s_weight.matmul(tea_v_hiddens).to(hiddens)
         t2s_logits = t2s_hiddens.matmul(
             distiller.student_model.lm_head.weight.detach().transpose(-1, -2)
@@ -69,7 +72,8 @@ class ChunkLevelDSKD(DualSpaceKDWithCMA):
             ) # Equation 6
             t2s_kd_loss = (t2s_kd_loss * pad_mask * t2s_acc_mask).sum() 
 
-            s2t_weight = torch.softmax(chunk_mask.transpose(-1, -2), -1)
+            teacher_chunk_mask = chunk_mask.transpose(-1, -2)
+            s2t_weight = teacher_chunk_mask / teacher_chunk_mask.sum(dim=2, keepdim=True).clamp(min=1e-10)
             s2t_hiddens = s2t_weight.matmul(stu_v_hiddens).to(hiddens)
             s2t_logits = s2t_hiddens.matmul(
                 distiller.teacher_model.lm_head.weight.detach().transpose(-1, -2)
