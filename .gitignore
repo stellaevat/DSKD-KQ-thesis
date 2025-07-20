@@ -182,6 +182,5 @@ data/
 *.safetensors
 *.safetensors.index.json
 *copy.*
-align.jsonl
 align.txt
 error.log
