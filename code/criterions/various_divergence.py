@@ -92,6 +92,7 @@ class VariousDivergence(CrossEntropyLoss):
     
     
     def get_chunk_alignment_mask(self, s_offsets, t_offsets, chunk_mask):
+        # Group (chunk number) assignment for each token
         s_groups = torch.zeros((chunk_mask.shape[0], chunk_mask.shape[1]), dtype=torch.int64, device=chunk_mask.device)
         t_groups = torch.zeros((chunk_mask.shape[0], chunk_mask.shape[2]), dtype=torch.int64, device=chunk_mask.device)
         max_group = 0
@@ -121,10 +122,14 @@ class VariousDivergence(CrossEntropyLoss):
                         t_chunk_end += 1
                         t_token_end = t_offsets[i, t_chunk_end]
 
-                # Update mask
+                # Update mask and group assignment
                 chunk_mask[i, s_chunk_start : s_chunk_end + 1, t_chunk_start : t_chunk_end + 1] = 1.
                 s_groups[i, s_chunk_start : s_chunk_end + 1] = group
                 t_groups[i, t_chunk_start : t_chunk_end + 1] = group
+
+                # First token of each chunk made negative (to mark chunk beginnings)
+                s_groups[i, s_chunk_start] = -group
+                t_groups[i, t_chunk_start] = -group
 
                 s_chunk_end, t_chunk_end = s_chunk_end + 1, t_chunk_end + 1
                 group += 1
@@ -352,9 +357,14 @@ class VariousDivergence(CrossEntropyLoss):
 
         return  reverse_kl + reverse_kl_complement
         
-    def log1mexp(self, x):
-        # Computes log(1 - exp(x)) in a numerically stable way for x < 0
-        # For x < log(0.5), use log1p(-exp(x)) directly
-        # For x >= log(0.5), use log(-expm1(x)) to avoid precision issues
+    def log1mexp(self, lprobs):
+        # Computes log(1 - exp(lprobs)) in a numerically stable way for lprobs < 0
+        # For lprobs < log(0.5), use log1p(-exp(lprobs)) directly
+        # For lprobs >= log(0.5), use log(-expm1(lprobs)) to avoid precision issues
         log_half = -math.log(2)
-        return torch.where(x < log_half, torch.log1p(-torch.exp(x)), torch.log(-torch.expm1(x)))
+        return torch.where(lprobs < log_half, torch.log1p(-torch.exp(lprobs)), torch.log(-torch.expm1(lprobs)))
+
+    def logsumexp(self, lprobs, dim=None):
+        lp_max = torch.max(lprobs, dim=dim)
+        sum_exp = torch.sum(torch.exp(lprobs - lp_max), dim=dim)
+        return lp_max + torch.log(sum_exp)

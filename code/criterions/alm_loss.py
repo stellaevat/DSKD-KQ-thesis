@@ -58,6 +58,9 @@ class ApproximateLikelihoodMatchingKD(DualSpaceKDWithCMA):
         s_lprobs = torch.log_softmax(s_logits, -1, dtype=torch.float32)
         t_lprobs = torch.log_softmax(t_logits, -1, dtype=torch.float32)
 
+        s_whitespace_lprobs = self.logsumexp(s_lprobs[..., distiller.student_whitespace_index.to(s_lprobs.device)], dim=1)
+        t_whitespace_lprobs = self.logsumexp(t_lprobs[..., distiller.teacher_whitespace_index.to(t_lprobs.device)], dim=1)
+
         s_input_ids = input_data["input_ids"]
         s_targets = output_data["label"]
         s_pad_mask = s_targets.ne(self.padding_id)
@@ -84,8 +87,23 @@ class ApproximateLikelihoodMatchingKD(DualSpaceKDWithCMA):
 
         s_chunk_lprobs = torch.zeros(s_shape, dtype=s_token_lprobs.dtype, device=s_token_lprobs.device)
         t_chunk_lprobs = torch.zeros(t_shape, dtype=t_token_lprobs.dtype, device=t_token_lprobs.device)
-        s_chunk_lprobs.scatter_add_(dim=1, index=s_groups.to(s_token_lprobs.device), src=s_token_lprobs)
-        t_chunk_lprobs.scatter_add_(dim=1, index=t_groups.to(t_token_lprobs.device), src=t_token_lprobs)
+        
+        # Take absolute value of groups because first tokens marked as negative values
+        s_chunk_lprobs.scatter_add_(dim=1, index=s_groups.abs().to(s_token_lprobs.device), src=s_token_lprobs)
+        t_chunk_lprobs.scatter_add_(dim=1, index=t_groups.abs().to(t_token_lprobs.device), src=t_token_lprobs)
+
+        # Where to check for whitespace (first token of next chunk, for each chunk, which is marked with negative group)
+        s_whitespace_indices = (s_groups < 0).nonzero().squeeze() # TODO: check shapes of everything here
+        s_chunk_whitespace_lprobs = s_whitespace_lprobs[..., s_whitespace_indices]
+        s_zero_col = torch.zeros(s_chunk_whitespace_lprobs.shape[0], 1, dtype=s_chunk_whitespace_lprobs.dtype)
+        s_chunk_whitespace_lprobs = torch.cat([s_chunk_whitespace_lprobs, s_zero_col], dim=1)
+        s_chunk_lprobs = s_chunk_lprobs + s_chunk_whitespace_lprobs
+
+        t_whitespace_indices = (t_groups < 0).nonzero().squeeze()
+        t_chunk_whitespace_lprobs = t_whitespace_lprobs[..., t_whitespace_indices]
+        t_zero_col = torch.zeros(t_chunk_whitespace_lprobs.shape[0], 1, dtype=t_chunk_whitespace_lprobs.dtype)
+        t_chunk_whitespace_lprobs = torch.cat([t_chunk_whitespace_lprobs, t_zero_col], dim=1)
+        t_chunk_lprobs = t_chunk_lprobs + t_chunk_whitespace_lprobs
 
         alm_loss = self.alm_func(s_chunk_lprobs, t_chunk_lprobs).mean()
         log["alm_loss"] = alm_loss

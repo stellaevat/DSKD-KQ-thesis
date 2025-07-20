@@ -84,8 +84,10 @@ class ApproximateLikelihoodMatchingKDForChunks(ChunkLevelDSKDWithCMA):
 
         s_chunk_lprobs = torch.zeros(s_shape, dtype=s_token_lprobs.dtype, device=s_token_lprobs.device)
         t_chunk_lprobs = torch.zeros(t_shape, dtype=t_token_lprobs.dtype, device=t_token_lprobs.device)
-        s_chunk_lprobs.scatter_add_(dim=1, index=s_groups.to(s_token_lprobs.device), src=s_token_lprobs)
-        t_chunk_lprobs.scatter_add_(dim=1, index=t_groups.to(t_token_lprobs.device), src=t_token_lprobs)
+       
+        # Take absolute value of groups because first tokens marked as negative values
+        s_chunk_lprobs.scatter_add_(dim=1, index=s_groups.abs().to(s_token_lprobs.device), src=s_token_lprobs)
+        t_chunk_lprobs.scatter_add_(dim=1, index=t_groups.abs().to(t_token_lprobs.device), src=t_token_lprobs)
 
         alm_loss = self.alm_func(s_chunk_lprobs, t_chunk_lprobs).mean()
         log["alm_loss"] = alm_loss

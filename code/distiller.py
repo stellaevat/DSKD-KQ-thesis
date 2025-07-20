@@ -61,6 +61,13 @@ class Distiller(nn.Module):
 
 
         # ==========================================================================================================
+        # For ALM
+        # ==========================================================================================================
+
+        self.student_whitespace_index = self.get_tokenizer_whitepsace_index(self.student_tokenizer)
+        self.teacher_whitespace_index = self.get_tokenizer_whitepsace_index(self.teacher_tokenizer)
+
+        # ==========================================================================================================
         # For KQ Matching
         # ==========================================================================================================
         
@@ -126,6 +133,13 @@ class Distiller(nn.Module):
         group.add_argument("--student-to-teacher-id-mapping", type=str, default=None,
                            help='path for the vocab alignment file (id, student-to-teacher)')
         return parser
+    
+    
+    def get_tokenizer_whitepsace_index(self, tokenizer):
+        vocab = tokenizer.get_vocab()
+        whitespace_index = [idx for (token, idx) in vocab.items() if token.startswith(('_', 'Ġ', '##'))]
+        return torch.Tensor(whitespace_index, dtype=torch.int64)
+        
     
     def load_tokenizer(self, model_type, path):
         tokenizer = AutoTokenizer.from_pretrained(path, trust_remote_code=True)
