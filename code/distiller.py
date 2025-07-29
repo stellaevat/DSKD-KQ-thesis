@@ -65,7 +65,7 @@ class Distiller(nn.Module):
         # ==========================================================================================================
 
         self.student_whitespace_index = self.get_tokenizer_whitepsace_index(self.student_tokenizer)
-        self.teacher_whitespace_index = self.get_tokenizer_whitepsace_index(self.teacher_tokenizer)
+        self.teacher_whitespace_index = {n : self.get_tokenizer_whitepsace_index(t) for (n, t) in self.teacher_tokenizers.items()}
 
         # ==========================================================================================================
         # For KQ Matching
@@ -138,7 +138,7 @@ class Distiller(nn.Module):
     def get_tokenizer_whitepsace_index(self, tokenizer):
         vocab = tokenizer.get_vocab()
         whitespace_index = [idx for (token, idx) in vocab.items() if token.startswith(('_', 'Ġ', '##'))]
-        return torch.Tensor(whitespace_index, dtype=torch.int64)
+        return torch.tensor(whitespace_index, dtype=torch.int64)
         
     
     def load_tokenizer(self, model_type, path):

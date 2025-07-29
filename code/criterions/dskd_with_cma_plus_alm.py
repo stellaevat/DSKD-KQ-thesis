@@ -42,12 +42,12 @@ class DSKDWithCMAPlusALM(ApproximateLikelihoodMatchingKD):
             logits, teacher_logits, input_data, output_data, distiller, log
         )
 
-        kd_loss, log, cma = self.compute_dual_space_kd_loss_with_cma(
+        kd_loss, log, cma, _, _ = self.compute_dual_space_kd_loss_with_cma(
             outputs, teacher_outputs, input_data, output_data, distiller, log
         )
         dskd_loss = (1.0 - self.kd_rate) * ce_loss + self.kd_rate * kd_loss
         
-        loss = (1.0 - self.alm_rate) * dskd_loss + self.alm_rate * alm_loss
+        loss = dskd_loss + self.alm_rate * alm_loss
         log["loss"] = loss
 
         accuracy = self.compute_token_accuracy(

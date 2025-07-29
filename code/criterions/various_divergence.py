@@ -19,14 +19,12 @@ class VariousDivergence(CrossEntropyLoss):
             self.dist_func = self.compute_forward_kl_divergence
         elif self.kd_objective == "reverse_kl":
             self.dist_func = self.compute_reverse_kl_divergence
-            self.alm_func = self.reverse_binarised_kl_divergence
         elif self.kd_objective == "adaptive_kl":
             self.dist_func = self.compute_adaptive_kl_divergence
         elif self.kd_objective == "skewed_forward_kl":
             self.dist_func = self.compute_skewed_forward_kl_divergence
         elif self.kd_objective == "skewed_reverse_kl":
             self.dist_func = self.compute_skewed_reverse_kl_divergence
-            self.alm_func = self.reverse_binarised_kl_divergence
         elif self.kd_objective == "js_divergence":
             self.dist_func = self.compute_js_divergence
         else:
@@ -365,6 +363,7 @@ class VariousDivergence(CrossEntropyLoss):
         return torch.where(lprobs < log_half, torch.log1p(-torch.exp(lprobs)), torch.log(-torch.expm1(lprobs)))
 
     def logsumexp(self, lprobs, dim=None):
-        lp_max = torch.max(lprobs, dim=dim)
-        sum_exp = torch.sum(torch.exp(lprobs - lp_max), dim=dim)
-        return lp_max + torch.log(sum_exp)
+        lp_max = torch.max(lprobs, dim=dim, keepdim=True)[0]
+        sum_exp = torch.sum(torch.exp(lprobs - lp_max), dim=dim, keepdim=True)
+        log_sum_exp = lp_max + torch.log(sum_exp)
+        return log_sum_exp.squeeze(dim)
