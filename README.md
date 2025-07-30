@@ -12,6 +12,7 @@ pip install -r requirements.txt
 ```
 
 - To train GPT2-base or TinyLLaMA-1.1B, respectively, with different criteria:
+
 __DSKD-CMA__
 ```bash
 bash scripts/gpt2/dskd_cma_gpt2_base.sh ${KD_OBJ}
