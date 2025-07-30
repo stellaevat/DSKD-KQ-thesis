@@ -4,14 +4,17 @@
 
 ## Fork Instructions
 
-- The models involved in cross-tokenizer KD are already saved in this fork (model_hub)
-- The training and evaluation datasets are already saved in this fork (data)
-- To install dependencies:
+The models involved in cross-tokenizer KD are already saved in this fork (model_hub).
+
+The training and evaluation datasets are already saved in this fork (data).
+
+### To install dependencies:
 ```python
 pip install -r requirements.txt
 ```
 
-- To train GPT2-base or TinyLLaMA-1.1B, respectively, with different criteria:
+
+### To train GPT2-base or TinyLLaMA-1.1B, respectively, with different criteria:
 
 __DSKD-CMA__
 ```bash
@@ -57,7 +60,8 @@ where:
 
 The training log and results can be found in train.log in the outputs directory. If applicable, the error log can be found in error.log in the same directory.
 
-- To evaluate the trained model:
+
+### To evaluate a trained model:
 ```bash
 bash scripts/eval/run_eval.sh ${CKPT_PATH} ${EVAL_BATCH_SIZE}
 ```
