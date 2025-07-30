@@ -81,6 +81,9 @@ class DualSpaceKDWithCMAPlusKQMatching(DualSpaceKDWithCMA):
             d_loss = d_loss_real + d_loss_fake
             kq_loss = d_loss.mean()
 
+        elif distiller.kq_adver_type == 'ot':
+            kq_loss = distiller.kq_sinkhorn(q, k)[0]
+
         elif distiller.kq_adver_type == 'ct':
             k_out_real = self.critic1(k_reverse, distiller)
             q_out_fake = self.critic1(q_reverse, distiller)
