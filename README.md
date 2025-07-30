@@ -11,12 +11,48 @@
 pip install -r requirements.txt
 ```
 
-- To train GPT2-base or TinyLLaMA-1.1B with DSKD-CMA, respectively:
+- To train GPT2-base or TinyLLaMA-1.1B, respectively, with different criteria:
+__DSKD-CMA__
 ```bash
-bash scripts/gpt2/dskd_cma_gpt2_base.sh
-bash scripts/tinyllama/dskd_cma_tinyllama.sh
+bash scripts/gpt2/dskd_cma_gpt2_base.sh ${KD_OBJ}
+bash scripts/tinyllama/dskd_cma_tinyllama.sh ${KD_OBJ}
 ```
-In line 2 of any script, the ordinals of available GPUs can be adjusted (e.g. (0) for 1 GPU, or (0 1 2 3) for 4 GPUs).
+
+__DSKD-CMA + KQ Matching__
+```bash
+bash scripts/gpt2/dskd_cma_plus_kq_gpt2_base.sh ${KD_OBJ} ${ADVER_TYPE}
+bash scripts/tinyllama/dskd_cma_plus_kq_tinyllama.sh ${KD_OBJ} ${ADVER_TYPE}
+```
+
+__DSKD-CMA with Chunking__
+```bash
+bash scripts/gpt2/chunk_dskd_cma_gpt2_base.sh ${KD_OBJ}
+bash scripts/tinyllama/chunk_dskd_cma_tinyllama.sh ${KD_OBJ}
+```
+
+__DSKD with Chunking but not CMA__
+```bash
+bash scripts/gpt2/chunk_dskd_gpt2_base.sh ${KD_OBJ}
+bash scripts/tinyllama/chunk_dskd_tinyllama.sh ${KD_OBJ}
+```
+
+__DSKD-CMA + ALM__
+```bash
+bash scripts/gpt2/dskd_cma_plus_alm_gpt2_base.sh ${KD_OBJ}
+bash scripts/tinyllama/dskd_cma_plus_alm_tinyllama.sh ${KD_OBJ}
+```
+
+__DSKD-CMA with Chunking + ALM__
+```bash
+bash scripts/gpt2/chunk_dskd_cma_plus_alm_gpt2_base.sh ${KD_OBJ}
+bash scripts/tinyllama/chunk_dskd_cma_plus_alm_tinyllama.sh ${KD_OBJ}
+```
+
+where:
+- KD_OBJ is the choice of distance function, from: forward_kl, reverse_kl, js_divergence, skewed_forward_kl, skewed_reverse_kl, adaptive_kl. For GPT2-base the paper reports best performance with __skewed_reverse_kl__, and for TinyLLaMA-1.1B with __adaptive_kl__.
+- ADVER_TYPE for KQ Matching is the type of of matching used, from: gan, ct. Currently, for GPT2-base __gan__ leads to the best performance.
+- In line 20 of any script, replace the BASE_PATH with the absolute path to your DSKD directory.
+- In line 2 of any script, the ordinals of available GPUs can be adjusted (e.g. (0) for 1 GPU, or (0 1 2 3) for 4 GPUs).
 
 The training log and results can be found in train.log in the outputs directory. If applicable, the error log can be found in error.log in the same directory.
 
