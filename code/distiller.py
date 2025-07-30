@@ -428,8 +428,6 @@ class SinkhornDistance(nn.Module):
         elif self.reduction == 'sum':
             cost = cost.sum()
 
-        # import pdb
-        # pdb.set_trace()
         return cost, pi, C
 
     @staticmethod
@@ -448,7 +446,6 @@ class SinkhornDistance(nn.Module):
         return (-C + u.unsqueeze(-1) + v.unsqueeze(-2)) / self.eps
 
     @staticmethod
-
     def ave(u, u1, tau):
         "Barycenter subroutine, used by kinetic acceleration through extrapolation."
         return tau * u + (1 - tau) * u1
