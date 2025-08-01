@@ -22,7 +22,7 @@
 #! Note that the job submission script will enforce no more than 32 cpus per GPU.
 #SBATCH --gres=gpu:4
 #! How much wallclock time will be required?
-#SBATCH --time=07:00:00
+#SBATCH --time=04:30:00
 #! What types of email messages do you wish to receive?
 #SBATCH --mail-type=NONE
 #! Uncomment this to prevent the job from being requeued (e.g. if
@@ -82,7 +82,7 @@ BATCH_SIZE=4
 LR=0.0005
 GRAD_ACC=2
 EVAL_BATCH_SIZE=32
-EPOCH=30
+EPOCH=20
 KD_RATE=0.5
 KD_TEMP=2.0
 # distiller

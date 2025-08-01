@@ -57,7 +57,7 @@ OPTS+=" --save-dir ${SAVE_PATH}"
 OPTS+=" --seed ${SEED}"
 # deepspeed
 OPTS+=" --deepspeed"
-OPTS+=" --deepspeed_config ${BASE_PATH}/configs/deepspeed/ds_config_bf16.json"
+OPTS+=" --deepspeed_config ${BASE_PATH}/configs/deepspeed/ds_config_bf16_1.json"
 # gen
 OPTS+=" --do-sample"
 OPTS+=" --top-k 0"
