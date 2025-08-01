@@ -436,7 +436,6 @@ class SinkhornDistance(nn.Module):
 
         x_col = x.unsqueeze(-2)
         y_lin = y.unsqueeze(-3)
-        print(x_col.shape, y_lin.shape)
         C = torch.sum((torch.abs(x_col - y_lin)) ** p, -1)
         return C
 
