@@ -5,7 +5,6 @@ from .dual_space_kd_with_cross_model_attention import DualSpaceKDWithCMA
 class ApproximateLikelihoodMatchingKD(DualSpaceKDWithCMA):
     def __init__(self, args, padding_id=-100) -> None:
         super().__init__(args, padding_id=padding_id)
-        self.printed = False
 
     def forward(
         self, 

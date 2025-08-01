@@ -5,7 +5,6 @@ from .chunk_level_dskd_with_cma import ChunkLevelDSKDWithCMA
 class ApproximateLikelihoodMatchingKDForChunks(ChunkLevelDSKDWithCMA):
     def __init__(self, args, padding_id=-100) -> None:
         super().__init__(args, padding_id=padding_id)
-        self.printed = False
 
     def forward(
         self, 
