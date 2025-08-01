@@ -432,7 +432,7 @@ class SinkhornDistance(nn.Module):
 
     @staticmethod
     def _cost_matrix(x, y, p=2):
-        "Returns the matrix of $|x_i-y_j|^p$."
+        # Returns the matrix of $|x_i-y_j|^p$.
 
         x_col = x.unsqueeze(-2)
         y_lin = y.unsqueeze(-3)
@@ -440,13 +440,13 @@ class SinkhornDistance(nn.Module):
         return C
 
     def M(self, C, u, v):
-        "Modified cost for logarithmic updates"
-        "$M_{ij} = (-c_{ij} + u_i + v_j) / \epsilon$"
+        # Modified cost for logarithmic updates
+        # $M_{ij} = (-c_{ij} + u_i + v_j) / \epsilon$
         return (-C + u.unsqueeze(-1) + v.unsqueeze(-2)) / self.eps
 
     @staticmethod
     def ave(u, u1, tau):
-        "Barycenter subroutine, used by kinetic acceleration through extrapolation."
+        # Barycenter subroutine, used by kinetic acceleration through extrapolation.
         return tau * u + (1 - tau) * u1
 
 # ==========================================================================================================
