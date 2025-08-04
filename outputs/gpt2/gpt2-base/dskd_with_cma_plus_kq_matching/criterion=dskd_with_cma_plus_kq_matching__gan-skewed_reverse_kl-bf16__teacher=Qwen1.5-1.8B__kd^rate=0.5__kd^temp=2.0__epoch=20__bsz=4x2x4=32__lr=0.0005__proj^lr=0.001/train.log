@@ -1,0 +1,724 @@
+[2025-08-01 23:23:22,387] [INFO] [real_accelerator.py:254:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[2025-08-01 23:23:22,402] [INFO] [real_accelerator.py:254:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[2025-08-01 23:23:22,411] [INFO] [real_accelerator.py:254:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[2025-08-01 23:23:22,416] [INFO] [real_accelerator.py:254:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+Warning: The cache directory for DeepSpeed Triton autotune, /home/set56/.triton/autotune, appears to be on an NFS system. While this is generally acceptable, if you experience slowdowns or hanging when DeepSpeed exits, it is recommended to set the TRITON_CACHE_DIR environment variable to a non-NFS path.Warning: The cache directory for DeepSpeed Triton autotune, /home/set56/.triton/autotune, appears to be on an NFS system. While this is generally acceptable, if you experience slowdowns or hanging when DeepSpeed exits, it is recommended to set the TRITON_CACHE_DIR environment variable to a non-NFS path.Warning: The cache directory for DeepSpeed Triton autotune, /home/set56/.triton/autotune, appears to be on an NFS system. While this is generally acceptable, if you experience slowdowns or hanging when DeepSpeed exits, it is recommended to set the TRITON_CACHE_DIR environment variable to a non-NFS path.
+Warning: The cache directory for DeepSpeed Triton autotune, /home/set56/.triton/autotune, appears to be on an NFS system. While this is generally acceptable, if you experience slowdowns or hanging when DeepSpeed exits, it is recommended to set the TRITON_CACHE_DIR environment variable to a non-NFS path.
+
+
+[2025-08-01 23:23:32,460] [INFO] [logging.py:107:log_dist] [Rank -1] [TorchCheckpointEngine] Initialized with serialization = False
+[2025-08-01 23:23:32,460] [INFO] [logging.py:107:log_dist] [Rank -1] [TorchCheckpointEngine] Initialized with serialization = False
+[2025-08-01 23:23:32,460] [INFO] [logging.py:107:log_dist] [Rank -1] [TorchCheckpointEngine] Initialized with serialization = False
+[2025-08-01 23:23:32,472] [INFO] [logging.py:107:log_dist] [Rank -1] [TorchCheckpointEngine] Initialized with serialization = False
+/rds/user/set56/hpc-work/DSKD/code/distiller.py:444: SyntaxWarning: invalid escape sequence '\e'
+  "$M_{ij} = (-c_{ij} + u_i + v_j) / \epsilon$"
+/rds/user/set56/hpc-work/DSKD/code/distiller.py:444: SyntaxWarning: invalid escape sequence '\e'
+  "$M_{ij} = (-c_{ij} + u_i + v_j) / \epsilon$"
+/rds/user/set56/hpc-work/DSKD/code/distiller.py:444: SyntaxWarning: invalid escape sequence '\e'
+  "$M_{ij} = (-c_{ij} + u_i + v_j) / \epsilon$"
+/rds/user/set56/hpc-work/DSKD/code/distiller.py:444: SyntaxWarning: invalid escape sequence '\e'
+  "$M_{ij} = (-c_{ij} + u_i + v_j) / \epsilon$"
+[2025-08-01 23:23:36] [INFO]  Using default tokenizer.
+[2025-08-01 23:23:36] [INFO]  Using default tokenizer.
+[2025-08-01 23:23:36] [INFO]  Using default tokenizer.
+[2025-08-01 23:23:36] [INFO]  Using default tokenizer.
+[2025-08-01 23:23:36] [INFO]  Using world size: 4
+[2025-08-01 23:23:36] [INFO]  Using world size: 4
+[2025-08-01 23:23:36,644] [INFO] [comm.py:676:init_distributed] cdb=None
+[2025-08-01 23:23:36,645] [INFO] [comm.py:707:init_distributed] Initializing TorchBackend in DeepSpeed with backend nccl
+[2025-08-01 23:23:36] [INFO]  Using world size: 4
+[2025-08-01 23:23:36] [INFO]  Using world size: 4
+
+
+============================== EXP at 2025-08-01 23:23:36 ==============================
+[2025-08-01 23:23:36] [INFO]  Namespace(model_path='/home/set56/rds/hpc-work/DSKD/model_hub/gpt2/gpt2-base', ckpt_name=None, model_type='gpt2', teacher_model_type='qwen', n_gpu=4, n_nodes=1, teacher_model_path='/home/set56/rds/hpc-work/DSKD/model_hub/qwen/Qwen1.5-1.8B', teacher_model_fp16=True, model_parallel=False, model_parallel_size=None, no_value=False, dropout_path_rate=None, fp32=False, model_dtype='fp16', task='dskd_with_cma_plus_kq_matching', do_train=True, do_valid=True, do_eval=False, base_path='/home/set56/rds/hpc-work/DSKD', load=None, save_dir='/home/set56/rds/hpc-work/DSKD/outputs/gpt2/gpt2-base/dskd_with_cma_plus_kq_matching/criterion=dskd_with_cma_plus_kq_matching__gan-skewed_reverse_kl-bf16__teacher=Qwen1.5-1.8B__kd^rate=0.5__kd^temp=2.0__epoch=20__bsz=4x2x4=32__lr=0.0005__proj^lr=0.001', log_interval=50, save_interval=1, eval_interval=1, local_rank=0, save_additional_suffix='', save_rollout=False, eb_sample_times=3, keep_best_n_checkpoints=1, criterion='dskd_with_cma_plus_kq_matching', eval_tqdm=False, report_logits=False, only_save_projector=False, debug=False, data_dir='/home/set56/rds/hpc-work/DSKD/data/dolly/', processed_data_dir=None, force_process=False, force_process_demo=False, data_process_workers=-1, train_num=-1, train_ratio=1, dev_num=1000, dev_ratio=1, gen_num=-1, data_names=None, prompt_type=None, num_workers=0, max_prompt_length=256, min_prompt_length=128, json_data=False, bin_data=False, txt_data=False, prompt_data_dir=None, pretrain_data_dir=None, eval_ppl=False, eval_rw=False, eval_gen=True, only_prompt=False, batch_size=4, eval_batch_size=32, eval_num_samples=None, clip_grad=1.0, total_iters=None, train_iters_per_epoch=-1, max_length=512, seed=10, seed_order=42, seed_data=42, seed_ppo=42, seed_lm=7, num_epochs=20, training_epochs=10000, gradient_accumulation_steps=2, gradient_checkpointing=True, attn_dtype=None, lr=0.0005, lr_min=1e-07, weight_decay=0.01, loss_scale=65536, alm_rate=0.5, alm_temperature=100.0, kq_rate=1.0, kq_adver_type='gan', kq_hidden_size=768, kd_rate=0.5, kd_temperature=2.0, kd_objective='skewed_reverse_kl', teacher_temperature=1.0, label_smoothing=0.0, adaptive_kl_alpha=0.5, skew_lambda=0.1, warmup_iters=0, lr_decay_iters=None, lr_decay_style='cosine', scheduler_name='constant_trm', top_k=0, top_p=1.0, do_sample=True, no_repeat_ngram_size=6, repetition_penalty=None, num_beams=1, temperature=1.0, eval_gen_repeat_times=3, peft=None, peft_lora_r=16, peft_lora_alpha=64, peft_lora_dropout=0.1, peft_name=None, peft_path=None, teacher_peft_name=None, teacher_peft_path=None, deepspeed=True, deepspeed_config='/home/set56/rds/hpc-work/DSKD/configs/deepspeed/ds_config_bf16.json', deepscale=False, deepscale_config=None, projector_config_path='/home/set56/rds/hpc-work/DSKD/configs/projector_config.json', projector_path=None, projector_lr=0.001, pretrained_projector=None, pretrained_projector_lr=0.001, vocab_alignment_path=None, teacher_to_student_token_mapping=None, teacher_to_student_id_mapping=None, student_to_teacher_token_mapping=None, student_to_teacher_id_mapping=None, rank=0, world_size=4)
+[2025-08-01 23:23:36] [INFO]  Initializing a distiller for knowledge distillation...
+[2025-08-01 23:23:36] [INFO]  Loading student model...
+[2025-08-01 23:23:37,186] [INFO] [comm.py:676:init_distributed] cdb=None
+[2025-08-01 23:23:37,186] [INFO] [comm.py:676:init_distributed] cdb=None
+[2025-08-01 23:23:37,186] [INFO] [comm.py:676:init_distributed] cdb=None
+[2025-08-01 23:23:48] [INFO]   > number of parameters: 124,439,808
+[2025-08-01 23:23:48] [INFO]  Loading teacher model...
+[2025-08-01 23:24:38] [INFO]   > number of parameters of the teacher model: 1,836,828,672
+[2025-08-01 23:24:39] [INFO]  projector structure: ModuleDict(
+  (t2s): Sequential(
+    (0): Linear(in_features=2048, out_features=768, bias=True)
+  )
+  (s2t): Sequential(
+    (0): Linear(in_features=768, out_features=2048, bias=True)
+  )
+  (query): Sequential(
+    (0): Linear(in_features=1536, out_features=4096, bias=True)
+  )
+)
+[2025-08-01 23:24:39] [INFO]  Processing dataset for student model (and all teacher models)...
+  0%|          | 0/11435 [00:00<?, ?it/s]  1%|          | 91/11435 [00:00<00:12, 906.26it/s]  2%|▏         | 227/11435 [00:00<00:09, 1171.17it/s]Token indices sequence length is longer than the specified maximum sequence length for this model (1092 > 1024). Running this sequence through the model will result in indexing errors
+Token indices sequence length is longer than the specified maximum sequence length for this model (1092 > 1024). Running this sequence through the model will result in indexing errors
+Token indices sequence length is longer than the specified maximum sequence length for this model (1092 > 1024). Running this sequence through the model will result in indexing errors
+Token indices sequence length is longer than the specified maximum sequence length for this model (1092 > 1024). Running this sequence through the model will result in indexing errors
+  3%|▎         | 345/11435 [00:00<00:09, 1157.88it/s]  4%|▍         | 478/11435 [00:00<00:08, 1221.61it/s]  5%|▌         | 618/11435 [00:00<00:08, 1283.78it/s]  7%|▋         | 765/11435 [00:00<00:07, 1336.44it/s]  8%|▊         | 909/11435 [00:00<00:07, 1367.78it/s]  9%|▉         | 1053/11435 [00:00<00:07, 1386.28it/s] 10%|█         | 1192/11435 [00:00<00:07, 1370.68it/s] 12%|█▏        | 1343/11435 [00:01<00:07, 1412.81it/s] 13%|█▎        | 1485/11435 [00:01<00:07, 1406.53it/s] 14%|█▍        | 1626/11435 [00:01<00:07, 1339.18it/s] 15%|█▌        | 1761/11435 [00:01<00:07, 1301.25it/s] 17%|█▋        | 1903/11435 [00:01<00:07, 1333.95it/s] 18%|█▊        | 2043/11435 [00:01<00:06, 1352.73it/s] 19%|█▉        | 2179/11435 [00:01<00:06, 1339.26it/s] 20%|██        | 2333/11435 [00:01<00:06, 1397.28it/s] 22%|██▏       | 2482/11435 [00:01<00:06, 1422.28it/s] 23%|██▎       | 2625/11435 [00:01<00:06, 1373.32it/s] 24%|██▍       | 2763/11435 [00:02<00:06, 1364.19it/s] 25%|██▌       | 2907/11435 [00:02<00:06, 1385.04it/s] 27%|██▋       | 3046/11435 [00:02<00:06, 1361.05it/s] 28%|██▊       | 3184/11435 [00:02<00:09, 859.85it/s]  29%|██▉       | 3295/11435 [00:02<00:08, 911.64it/s] 30%|███       | 3432/11435 [00:02<00:07, 1015.99it/s] 31%|███▏      | 3581/11435 [00:02<00:06, 1131.47it/s] 32%|███▏      | 3713/11435 [00:02<00:06, 1176.59it/s] 34%|███▎      | 3856/11435 [00:03<00:06, 1242.61it/s] 35%|███▍      | 3999/11435 [00:03<00:05, 1290.97it/s] 36%|███▌      | 4134/11435 [00:03<00:05, 1291.63it/s] 37%|███▋      | 4277/11435 [00:03<00:05, 1329.81it/s] 39%|███▊      | 4414/11435 [00:03<00:05, 1306.79it/s] 40%|███▉      | 4547/11435 [00:03<00:05, 1292.87it/s] 41%|████      | 4678/11435 [00:03<00:05, 1290.67it/s] 42%|████▏     | 4819/11435 [00:03<00:04, 1324.07it/s] 43%|████▎     | 4953/11435 [00:03<00:04, 1297.06it/s] 44%|████▍     | 5084/11435 [00:04<00:04, 1274.08it/s] 46%|████▌     | 5221/11435 [00:04<00:04, 1301.21it/s] 47%|████▋     | 5352/11435 [00:04<00:04, 1263.17it/s] 48%|████▊     | 5506/11435 [00:04<00:04, 1342.43it/s] 49%|████▉     | 5641/11435 [00:04<00:04, 1332.30it/s] 51%|█████     | 5775/11435 [00:04<00:04, 1312.68it/s] 52%|█████▏    | 5918/11435 [00:04<00:04, 1345.67it/s] 53%|█████▎    | 6053/11435 [00:04<00:04, 1284.40it/s] 54%|█████▍    | 6186/11435 [00:04<00:04, 1296.47it/s] 55%|█████▌    | 6318/11435 [00:04<00:03, 1303.25it/s] 56%|█████▋    | 6449/11435 [00:05<00:03, 1300.94it/s] 58%|█████▊    | 6580/11435 [00:05<00:03, 1301.79it/s] 59%|█████▉    | 6719/11435 [00:05<00:03, 1326.72it/s] 60%|█████▉    | 6852/11435 [00:05<00:03, 1294.31it/s] 61%|██████    | 6994/11435 [00:05<00:03, 1328.64it/s] 62%|██████▏   | 7137/11435 [00:05<00:03, 1354.93it/s] 64%|██████▎   | 7273/11435 [00:05<00:03, 1297.12it/s] 65%|██████▍   | 7404/11435 [00:05<00:03, 1279.60it/s] 66%|██████▌   | 7534/11435 [00:05<00:03, 1285.02it/s] 67%|██████▋   | 7684/11435 [00:05<00:02, 1345.64it/s] 68%|██████▊   | 7819/11435 [00:06<00:02, 1323.88it/s] 70%|██████▉   | 7952/11435 [00:06<00:02, 1259.96it/s] 71%|███████   | 8093/11435 [00:06<00:02, 1300.69it/s] 72%|███████▏  | 8224/11435 [00:06<00:02, 1266.39it/s] 73%|███████▎  | 8354/11435 [00:06<00:02, 1275.72it/s] 74%|███████▍  | 8491/11435 [00:06<00:02, 1302.23it/s] 75%|███████▌  | 8622/11435 [00:06<00:02, 1250.32it/s] 77%|███████▋  | 8766/11435 [00:06<00:02, 1301.70it/s] 78%|███████▊  | 8897/11435 [00:06<00:02, 1265.27it/s] 79%|███████▉  | 9030/11435 [00:07<00:01, 1282.11it/s] 80%|████████  | 9162/11435 [00:07<00:01, 1291.45it/s] 81%|████████▏ | 9292/11435 [00:07<00:01, 1290.06it/s] 82%|████████▏ | 9422/11435 [00:07<00:01, 1287.43it/s] 84%|████████▎ | 9551/11435 [00:07<00:01, 1264.85it/s] 85%|████████▍ | 9690/11435 [00:07<00:01, 1301.08it/s] 86%|████████▌ | 9821/11435 [00:07<00:01, 1285.07it/s] 87%|████████▋ | 9955/11435 [00:07<00:01, 1300.72it/s] 88%|████████▊ | 10089/11435 [00:07<00:01, 1311.55it/s] 90%|████████▉ | 10239/11435 [00:07<00:00, 1366.14it/s] 91%|█████████ | 10377/11435 [00:08<00:00, 1370.24it/s] 92%|█████████▏| 10515/11435 [00:08<00:00, 1318.14it/s] 93%|█████████▎| 10651/11435 [00:08<00:00, 1329.65it/s] 94%|█████████▍| 10785/11435 [00:08<00:00, 1243.96it/s] 96%|█████████▌| 10924/11435 [00:08<00:00, 1284.75it/s] 97%|█████████▋| 11067/11435 [00:08<00:00, 1325.37it/s] 98%|█████████▊| 11201/11435 [00:08<00:00, 1327.92it/s] 99%|█████████▉| 11335/11435 [00:08<00:00, 1321.47it/s]100%|██████████| 11435/11435 [00:08<00:00, 1286.39it/s]
+[2025-08-01 23:24:48] [INFO]  Num of train data: 11435
+[2025-08-01 23:24:48] [INFO]  Processing dataset for student model (and all teacher models)...
+  0%|          | 0/1000 [00:00<?, ?it/s] 11%|█         | 110/1000 [00:00<00:00, 1093.35it/s] 24%|██▍       | 242/1000 [00:00<00:00, 1226.06it/s] 38%|███▊      | 377/1000 [00:00<00:00, 1282.36it/s] 51%|█████     | 506/1000 [00:00<00:00, 1251.83it/s] 64%|██████▍   | 642/1000 [00:00<00:00, 1287.16it/s] 78%|███████▊  | 777/1000 [00:00<00:00, 1304.50it/s] 92%|█████████▏| 915/1000 [00:00<00:00, 1326.84it/s][2025-08-01 23:24:49,329] [INFO] [config.py:684:__init__] Config mesh_device None world_size = 4
+100%|██████████| 1000/1000 [00:00<00:00, 1298.48it/s]
+[2025-08-01 23:24:49] [INFO]  Num of dev data: 1000
+[2025-08-01 23:24:49] [INFO]  Processing dataset for student model (and all teacher models)...
+  0%|          | 0/500 [00:00<?, ?it/s] 20%|██        | 102/500 [00:00<00:00, 1013.06it/s] 44%|████▍     | 222/500 [00:00<00:00, 1121.06it/s] 70%|██████▉   | 348/500 [00:00<00:00, 1183.39it/s] 96%|█████████▌| 478/500 [00:00<00:00, 1227.89it/s]100%|██████████| 500/500 [00:00<00:00, 1195.86it/s]
+[2025-08-01 23:24:49] [INFO]  Num of test data: 500
+[2025-08-01 23:24:49] [INFO]  Train iters per epoch = 357
+[2025-08-01 23:24:49] [INFO]  Total_iters = 7140
+[2025-08-01 23:24:49] [INFO]  Optimizer = AdamW
+[2025-08-01 23:24:49,761] [INFO] [logging.py:107:log_dist] [Rank 0] DeepSpeed info: version=0.17.2, git-hash=3dcb7ee, git-branch=HEAD
+[2025-08-01 23:24:49,761] [INFO] [config.py:684:__init__] Config mesh_device None world_size = 4
+[2025-08-01 23:24:49,780] [INFO] [config.py:684:__init__] Config mesh_device None world_size = 4
+[2025-08-01 23:24:49,815] [INFO] [config.py:684:__init__] Config mesh_device None world_size = 4
+[2025-08-01 23:24:51,091] [INFO] [engine.py:1339:_configure_distributed_model] ********** distributed groups summary **********
+	 self.dp_world_size=4
+	 self.mp_world_size=1
+	 self.seq_dp_world_size=4
+	 self.sequence_parallel_size=1
+***********************************************
+[2025-08-01 23:24:52,317] [INFO] [logging.py:107:log_dist] [Rank 0] DeepSpeed Flops Profiler Enabled: False
+[2025-08-01 23:24:52,319] [INFO] [logging.py:107:log_dist] [Rank 0] Using client Optimizer as basic optimizer
+[2025-08-01 23:24:52,319] [INFO] [logging.py:107:log_dist] [Rank 0] Removing param_group that has no 'params' in the basic Optimizer
+[2025-08-01 23:24:52,324] [INFO] [logging.py:107:log_dist] [Rank 0] DeepSpeed Basic Optimizer = AdamW
+[2025-08-01 23:24:52,324] [INFO] [utils.py:59:is_zero_supported_optimizer] Checking ZeRO support for optimizer=AdamW type=<class 'torch.optim.adamw.AdamW'>
+[2025-08-01 23:24:52,324] [INFO] [logging.py:107:log_dist] [Rank 0] Creating torch.bfloat16 ZeRO stage 1 optimizer
+[2025-08-01 23:24:52,324] [INFO] [stage_1_and_2.py:172:__init__] Reduce bucket size 500000000
+[2025-08-01 23:24:52,324] [INFO] [stage_1_and_2.py:173:__init__] Allgather bucket size 500000000
+[2025-08-01 23:24:52,324] [INFO] [stage_1_and_2.py:174:__init__] CPU Offload: False
+[2025-08-01 23:24:52,324] [INFO] [stage_1_and_2.py:175:__init__] Round robin gradient partitioning: False
+[2025-08-01 23:24:52,760] [INFO] [utils.py:781:see_memory_usage] Before initializing optimizer states
+[2025-08-01 23:24:52,761] [INFO] [utils.py:782:see_memory_usage] MA 3.88 GB         Max_MA 3.89 GB         CA 4.1 GB         Max_CA 4 GB 
+[2025-08-01 23:24:52,761] [INFO] [utils.py:789:see_memory_usage] CPU Virtual Memory:  used = 29.66 GB, percent = 2.9%
+[2025-08-01 23:24:53,073] [INFO] [utils.py:781:see_memory_usage] After initializing optimizer states
+[2025-08-01 23:24:53,074] [INFO] [utils.py:782:see_memory_usage] MA 3.88 GB         Max_MA 4.01 GB         CA 4.21 GB         Max_CA 4 GB 
+[2025-08-01 23:24:53,074] [INFO] [utils.py:789:see_memory_usage] CPU Virtual Memory:  used = 29.66 GB, percent = 2.9%
+[2025-08-01 23:24:53,074] [INFO] [stage_1_and_2.py:599:__init__] optimizer state initialized
+[2025-08-01 23:24:53,383] [INFO] [utils.py:781:see_memory_usage] After initializing ZeRO optimizer
+[2025-08-01 23:24:53,383] [INFO] [utils.py:782:see_memory_usage] MA 3.88 GB         Max_MA 3.88 GB         CA 4.21 GB         Max_CA 4 GB 
+[2025-08-01 23:24:53,384] [INFO] [utils.py:789:see_memory_usage] CPU Virtual Memory:  used = 29.66 GB, percent = 2.9%
+[2025-08-01 23:24:53,385] [INFO] [logging.py:107:log_dist] [Rank 0] DeepSpeed Final Optimizer = DeepSpeedZeroOptimizer
+[2025-08-01 23:24:53,385] [INFO] [logging.py:107:log_dist] [Rank 0] DeepSpeed using client LR scheduler
+[2025-08-01 23:24:53,385] [INFO] [logging.py:107:log_dist] [Rank 0] DeepSpeed LR Scheduler = <torch.optim.lr_scheduler.CosineAnnealingLR object at 0x1549c1c740b0>
+[2025-08-01 23:24:53,385] [INFO] [logging.py:107:log_dist] [Rank 0] step=0, skipped=0, lr=[0.0005, 0.0005, 0.001], mom=[(0.9, 0.999), (0.9, 0.999), (0.9, 0.999)]
+[2025-08-01 23:24:53,387] [INFO] [logging.py:107:log_dist] [Rank 0] [TorchCheckpointEngine] Initialized with serialization = True
+[2025-08-01 23:24:53,387] [INFO] [config.py:954:print] DeepSpeedEngine configuration:
+[2025-08-01 23:24:53,387] [INFO] [config.py:958:print]   activation_checkpointing_config  {
+    "partition_activations": false, 
+    "contiguous_memory_optimization": false, 
+    "cpu_checkpointing": false, 
+    "number_checkpoints": null, 
+    "synchronize_checkpoint_boundary": false, 
+    "profile": false
+}
+[2025-08-01 23:24:53,387] [INFO] [config.py:958:print]   aio_config ................... {'block_size': 1048576, 'queue_depth': 8, 'intra_op_parallelism': 1, 'single_submit': False, 'overlap_events': True, 'use_gds': False}
+[2025-08-01 23:24:53,387] [INFO] [config.py:958:print]   amp_enabled .................. False
+[2025-08-01 23:24:53,387] [INFO] [config.py:958:print]   amp_params ................... False
+[2025-08-01 23:24:53,388] [INFO] [config.py:958:print]   autotuning_config ............ {
+    "enabled": false, 
+    "start_step": null, 
+    "end_step": null, 
+    "metric_path": null, 
+    "arg_mappings": null, 
+    "metric": "throughput", 
+    "model_info": null, 
+    "results_dir": "autotuning_results", 
+    "exps_dir": "autotuning_exps", 
+    "overwrite": true, 
+    "fast": true, 
+    "start_profile_step": 3, 
+    "end_profile_step": 5, 
+    "tuner_type": "gridsearch", 
+    "tuner_early_stopping": 5, 
+    "tuner_num_trials": 50, 
+    "model_info_path": null, 
+    "mp_size": 1, 
+    "max_train_batch_size": null, 
+    "min_train_batch_size": 1, 
+    "max_train_micro_batch_size_per_gpu": 1.024000e+03, 
+    "min_train_micro_batch_size_per_gpu": 1, 
+    "num_tuning_micro_batch_sizes": 3
+}
+[2025-08-01 23:24:53,388] [INFO] [config.py:958:print]   bfloat16_config .............. enabled=True immediate_grad_update=False check_grad_overflow=False loss_scale=0 initial_scale_power=11 loss_scale_window=2000 hysteresis=4
+[2025-08-01 23:24:53,388] [INFO] [config.py:958:print]   checkpoint_config ............ {'tag_validation': 'WARN', 'checkpoint_serialization': True, 'writer': None}
+[2025-08-01 23:24:53,388] [INFO] [config.py:958:print]   checkpoint_parallel_write_pipeline  False
+[2025-08-01 23:24:53,388] [INFO] [config.py:958:print]   checkpoint_tag_validation_enabled  True
+[2025-08-01 23:24:53,388] [INFO] [config.py:958:print]   checkpoint_tag_validation_fail  False
+[2025-08-01 23:24:53,388] [INFO] [config.py:958:print]   comms_config ................. <deepspeed.comm.config.DeepSpeedCommsConfig object at 0x1549c1c742c0>
+[2025-08-01 23:24:53,388] [INFO] [config.py:958:print]   communication_data_type ...... None
+[2025-08-01 23:24:53,388] [INFO] [config.py:958:print]   compile_config ............... deepcompile=False free_activation=False offload_activation=False offload_opt_states=False double_buffer=True symmetric_memory=False debug_log=False offload_parameters=False sync_before_reduce=False sync_after_reduce=False sync_before_allgather=False sync_after_allgather=False keep_int_input_tensors=True keep_all_input_tensors=False
+[2025-08-01 23:24:53,388] [INFO] [config.py:958:print]   compression_config ........... {'weight_quantization': {'shared_parameters': {'enabled': False, 'quantizer_kernel': False, 'schedule_offset': 0, 'quantize_groups': 1, 'quantize_verbose': False, 'quantization_type': 'symmetric', 'quantize_weight_in_forward': False, 'rounding': 'nearest', 'fp16_mixed_quantize': False, 'quantize_change_ratio': 0.001}, 'different_groups': {}}, 'activation_quantization': {'shared_parameters': {'enabled': False, 'quantization_type': 'symmetric', 'range_calibration': 'dynamic', 'schedule_offset': 1000}, 'different_groups': {}}, 'sparse_pruning': {'shared_parameters': {'enabled': False, 'method': 'l1', 'schedule_offset': 1000}, 'different_groups': {}}, 'row_pruning': {'shared_parameters': {'enabled': False, 'method': 'l1', 'schedule_offset': 1000}, 'different_groups': {}}, 'head_pruning': {'shared_parameters': {'enabled': False, 'method': 'topk', 'schedule_offset': 1000}, 'different_groups': {}}, 'channel_pruning': {'shared_parameters': {'enabled': False, 'method': 'l1', 'schedule_offset': 1000}, 'different_groups': {}}, 'layer_reduction': {'enabled': False}}
+[2025-08-01 23:24:53,388] [INFO] [config.py:958:print]   curriculum_enabled_legacy .... False
+[2025-08-01 23:24:53,388] [INFO] [config.py:958:print]   curriculum_params_legacy ..... False
+[2025-08-01 23:24:53,388] [INFO] [config.py:958:print]   data_efficiency_config ....... {'enabled': False, 'seed': 1234, 'data_sampling': {'enabled': False, 'num_epochs': 1000, 'num_workers': 0, 'pin_memory': False, 'curriculum_learning': {'enabled': False}, 'dynamic_batching': {'enabled': False, 'lr_scaling_method': 'linear', 'min_batch_size': 1, 'max_batch_size': None, 'sequence_picking_order': 'dataloader', 'verbose': False}}, 'data_routing': {'enabled': False, 'random_ltd': {'enabled': False, 'layer_token_lr_schedule': {'enabled': False}}}}
+[2025-08-01 23:24:53,388] [INFO] [config.py:958:print]   data_efficiency_enabled ...... False
+[2025-08-01 23:24:53,388] [INFO] [config.py:958:print]   dataloader_drop_last ......... False
+[2025-08-01 23:24:53,388] [INFO] [config.py:958:print]   disable_allgather ............ False
+[2025-08-01 23:24:53,388] [INFO] [config.py:958:print]   dump_state ................... False
+[2025-08-01 23:24:53,388] [INFO] [config.py:958:print]   eigenvalue_enabled ........... False
+[2025-08-01 23:24:53,388] [INFO] [config.py:958:print]   eigenvalue_gas_boundary_resolution  1
+[2025-08-01 23:24:53,388] [INFO] [config.py:958:print]   eigenvalue_layer_name ........ bert.encoder.layer
+[2025-08-01 23:24:53,388] [INFO] [config.py:958:print]   eigenvalue_layer_num ......... 0
+[2025-08-01 23:24:53,389] [INFO] [config.py:958:print]   eigenvalue_max_iter .......... 100
+[2025-08-01 23:24:53,389] [INFO] [config.py:958:print]   eigenvalue_stability ......... 1e-06
+[2025-08-01 23:24:53,389] [INFO] [config.py:958:print]   eigenvalue_tol ............... 0.01
+[2025-08-01 23:24:53,389] [INFO] [config.py:958:print]   eigenvalue_verbose ........... False
+[2025-08-01 23:24:53,389] [INFO] [config.py:958:print]   elasticity_enabled ........... False
+[2025-08-01 23:24:53,389] [INFO] [config.py:958:print]   float16_config ............... enabled=False auto_cast=False loss_scale=0.0 initial_scale_power=16 loss_scale_window=1000 hysteresis=2 consecutive_hysteresis=False min_loss_scale=1 fp16_master_weights_and_grads=False
+[2025-08-01 23:24:53,389] [INFO] [config.py:958:print]   flops_profiler_config ........ {
+    "enabled": false, 
+    "recompute_fwd_factor": 0.0, 
+    "profile_step": 1, 
+    "module_depth": -1, 
+    "top_modules": 1, 
+    "detailed": true, 
+    "output_file": null
+}
+[2025-08-01 23:24:53,389] [INFO] [config.py:958:print]   global_rank .................. 0
+[2025-08-01 23:24:53,389] [INFO] [config.py:958:print]   grad_accum_dtype ............. None
+[2025-08-01 23:24:53,389] [INFO] [config.py:958:print]   gradient_accumulation_steps .. 2
+[2025-08-01 23:24:53,389] [INFO] [config.py:958:print]   gradient_clipping ............ 1.0
+[2025-08-01 23:24:53,389] [INFO] [config.py:958:print]   gradient_predivide_factor .... 1.0
+[2025-08-01 23:24:53,389] [INFO] [config.py:958:print]   graph_harvesting ............. False
+[2025-08-01 23:24:53,389] [INFO] [config.py:958:print]   hybrid_engine ................ enabled=False max_out_tokens=512 inference_tp_size=1 release_inference_cache=False pin_parameters=True tp_gather_partition_size=8
+[2025-08-01 23:24:53,389] [INFO] [config.py:958:print]   load_universal_checkpoint .... False
+[2025-08-01 23:24:53,389] [INFO] [config.py:958:print]   memory_breakdown ............. False
+[2025-08-01 23:24:53,389] [INFO] [config.py:958:print]   mics_hierarchial_params_gather  False
+[2025-08-01 23:24:53,389] [INFO] [config.py:958:print]   mics_shard_size .............. -1
+[2025-08-01 23:24:53,389] [INFO] [config.py:958:print]   monitor_config ............... tensorboard=TensorBoardConfig(enabled=False, output_path='', job_name='DeepSpeedJobName') comet=CometConfig(enabled=False, samples_log_interval=100, project=None, workspace=None, api_key=None, experiment_name=None, experiment_key=None, online=None, mode=None) wandb=WandbConfig(enabled=False, group=None, team=None, project='deepspeed') csv_monitor=CSVConfig(enabled=False, output_path='', job_name='DeepSpeedJobName')
+[2025-08-01 23:24:53,389] [INFO] [config.py:958:print]   nebula_config ................ {
+    "enabled": false, 
+    "persistent_storage_path": null, 
+    "persistent_time_interval": 100, 
+    "num_of_version_in_retention": 2, 
+    "enable_nebula_load": true, 
+    "load_path": null
+}
+[2025-08-01 23:24:53,389] [INFO] [config.py:958:print]   optimizer_legacy_fusion ...... False
+[2025-08-01 23:24:53,389] [INFO] [config.py:958:print]   optimizer_name ............... None
+[2025-08-01 23:24:53,389] [INFO] [config.py:958:print]   optimizer_params ............. None
+[2025-08-01 23:24:53,389] [INFO] [config.py:958:print]   pipeline ..................... {'stages': 'auto', 'partition': 'best', 'seed_layers': False, 'activation_checkpoint_interval': 0, 'pipe_partitioned': True, 'grad_partitioned': True}
+[2025-08-01 23:24:53,390] [INFO] [config.py:958:print]   pld_enabled .................. False
+[2025-08-01 23:24:53,390] [INFO] [config.py:958:print]   pld_params ................... False
+[2025-08-01 23:24:53,390] [INFO] [config.py:958:print]   prescale_gradients ........... False
+[2025-08-01 23:24:53,390] [INFO] [config.py:958:print]   scheduler_name ............... None
+[2025-08-01 23:24:53,390] [INFO] [config.py:958:print]   scheduler_params ............. None
+[2025-08-01 23:24:53,390] [INFO] [config.py:958:print]   seq_parallel_communication_data_type  torch.float32
+[2025-08-01 23:24:53,390] [INFO] [config.py:958:print]   sparse_attention ............. None
+[2025-08-01 23:24:53,390] [INFO] [config.py:958:print]   sparse_gradients_enabled ..... False
+[2025-08-01 23:24:53,390] [INFO] [config.py:958:print]   steps_per_print .............. 10000000
+[2025-08-01 23:24:53,390] [INFO] [config.py:958:print]   tensor_parallel_config ....... dtype=torch.float16 autotp_size=0 tp_overlap_comm=False tensor_parallel=TPConfig(tp_size=1, tp_grain_size=1, mpu=None, tp_group=None) injection_policy_tuple=None keep_module_on_host=False replace_with_kernel_inject=False
+[2025-08-01 23:24:53,390] [INFO] [config.py:958:print]   timers_config ................ enabled=True synchronized=True
+[2025-08-01 23:24:53,390] [INFO] [config.py:958:print]   torch_autocast_dtype ......... None
+[2025-08-01 23:24:53,390] [INFO] [config.py:958:print]   torch_autocast_enabled ....... False
+[2025-08-01 23:24:53,390] [INFO] [config.py:958:print]   torch_autocast_lower_precision_safe_modules  None
+[2025-08-01 23:24:53,390] [INFO] [config.py:958:print]   train_batch_size ............. 32
+[2025-08-01 23:24:53,390] [INFO] [config.py:958:print]   train_micro_batch_size_per_gpu  4
+[2025-08-01 23:24:53,390] [INFO] [config.py:958:print]   use_data_before_expert_parallel_  False
+[2025-08-01 23:24:53,390] [INFO] [config.py:958:print]   use_node_local_storage ....... False
+[2025-08-01 23:24:53,390] [INFO] [config.py:958:print]   wall_clock_breakdown ......... False
+[2025-08-01 23:24:53,390] [INFO] [config.py:958:print]   weight_quantization_config ... None
+[2025-08-01 23:24:53,390] [INFO] [config.py:958:print]   world_size ................... 4
+[2025-08-01 23:24:53,390] [INFO] [config.py:958:print]   zero_allow_untested_optimizer  True
+[2025-08-01 23:24:53,390] [INFO] [config.py:958:print]   zero_config .................. stage=1 contiguous_gradients=True reduce_scatter=True reduce_bucket_size=500000000 use_multi_rank_bucket_allreduce=True allgather_partitions=True allgather_bucket_size=500000000 overlap_comm=False load_from_fp32_weights=True elastic_checkpoint=False offload_param=None offload_optimizer=None sub_group_size=1000000000 cpu_offload_param=None cpu_offload_use_pin_memory=None cpu_offload=None prefetch_bucket_size=50000000 param_persistence_threshold=100000 model_persistence_threshold=9223372036854775807 max_live_parameters=1000000000 max_reuse_distance=1000000000 gather_16bit_weights_on_model_save=False module_granularity_threshold=0 use_all_reduce_for_fetch_params=False stage3_gather_fp16_weights_on_model_save=False ignore_unused_parameters=True legacy_stage1=False round_robin_gradients=False zero_hpz_partition_size=1 zero_quantized_weights=False zero_quantized_nontrainable_weights=False zero_quantized_gradients=False zeropp_loco_param=None mics_shard_size=-1 mics_hierarchical_params_gather=False memory_efficient_linear=True pipeline_loading_checkpoint=False override_module_apply=True log_trace_cache_warnings=False
+[2025-08-01 23:24:53,390] [INFO] [config.py:958:print]   zero_enabled ................. True
+[2025-08-01 23:24:53,391] [INFO] [config.py:958:print]   zero_force_ds_cpu_optimizer .. True
+[2025-08-01 23:24:53,391] [INFO] [config.py:958:print]   zero_optimization_stage ...... 1
+[2025-08-01 23:24:53,391] [INFO] [config.py:944:print_user_config]   json = {
+    "train_micro_batch_size_per_gpu": 4, 
+    "gradient_accumulation_steps": 2, 
+    "zero_optimization": {
+        "stage": 1
+    }, 
+    "zero_allow_untested_optimizer": true, 
+    "bf16": {
+        "enabled": true, 
+        "loss_scale": 0, 
+        "initial_scale_power": 11, 
+        "loss_scale_window": 2.000000e+03, 
+        "hysteresis": 4
+    }, 
+    "fp16": {
+        "enabled": false
+    }, 
+    "wall_clock_breakdown": false, 
+    "gradient_clipping": 1.0, 
+    "steps_per_print": 1.000000e+07
+}
+[2025-08-01 23:24:53] [INFO]  Start Fine-tuning
+[2025-08-01 23:24:53] [INFO]  Start iterations of epoch 1
+`use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`...
+`use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`...
+`use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`...
+`use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`...
+/home/set56/miniforge3/envs/dskd/lib/python3.12/site-packages/torch/utils/checkpoint.py:295: FutureWarning: `torch.cpu.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cpu', args...)` instead.
+  with torch.enable_grad(), device_autocast_ctx, torch.cpu.amp.autocast(**ctx.cpu_autocast_kwargs):  # type: ignore[attr-defined]
+/home/set56/miniforge3/envs/dskd/lib/python3.12/site-packages/torch/utils/checkpoint.py:295: FutureWarning: `torch.cpu.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cpu', args...)` instead.
+  with torch.enable_grad(), device_autocast_ctx, torch.cpu.amp.autocast(**ctx.cpu_autocast_kwargs):  # type: ignore[attr-defined]
+/home/set56/miniforge3/envs/dskd/lib/python3.12/site-packages/torch/utils/checkpoint.py:295: FutureWarning: `torch.cpu.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cpu', args...)` instead.
+  with torch.enable_grad(), device_autocast_ctx, torch.cpu.amp.autocast(**ctx.cpu_autocast_kwargs):  # type: ignore[attr-defined]
+/home/set56/miniforge3/envs/dskd/lib/python3.12/site-packages/torch/utils/checkpoint.py:295: FutureWarning: `torch.cpu.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cpu', args...)` instead.
+  with torch.enable_grad(), device_autocast_ctx, torch.cpu.amp.autocast(**ctx.cpu_autocast_kwargs):  # type: ignore[attr-defined]
+[2025-08-01 23:25:34] [INFO]  train | epoch 001:      50 /   357  global_step=50, loss=5.7970, nll_loss=3.2653, kd_loss=8.3187, accuracy=0.4056, micro_step_time=0.3973, step_time=0.8136, t2s_ce_loss=5.5952, t2s_acc=0.2309, max_t2s_prob=0.2750, t2s_kd_loss=0.3081, s2t_kd_loss=2.4154, s2t_acc=0.0700, kq_loss=0.0050, lr=4.9994e-04, projector_lr=9.9988e-04, scale=1.0000
+[2025-08-01 23:26:02] [INFO]  train | epoch 001:     100 /   357  global_step=100, loss=3.8249, nll_loss=3.0996, kd_loss=4.5373, accuracy=0.4242, micro_step_time=0.2791, step_time=0.5613, t2s_ce_loss=1.7383, t2s_acc=0.6972, max_t2s_prob=0.6898, t2s_kd_loss=1.0380, s2t_kd_loss=1.7610, s2t_acc=0.1884, kq_loss=0.0064, lr=4.9976e-04, projector_lr=9.9952e-04, scale=1.0000
+[2025-08-01 23:26:30] [INFO]  train | epoch 001:     150 /   357  global_step=150, loss=3.3911, nll_loss=3.1843, kd_loss=3.5809, accuracy=0.4198, micro_step_time=0.2792, step_time=0.5615, t2s_ce_loss=0.6318, t2s_acc=0.8906, max_t2s_prob=0.8944, t2s_kd_loss=1.4749, s2t_kd_loss=1.4743, s2t_acc=0.2443, kq_loss=0.0085, lr=4.9946e-04, projector_lr=9.9891e-04, scale=1.0000
+[2025-08-01 23:26:58] [INFO]  train | epoch 001:     200 /   357  global_step=200, loss=3.3097, nll_loss=3.2007, kd_loss=3.3941, accuracy=0.4180, micro_step_time=0.2793, step_time=0.5617, t2s_ce_loss=0.5383, t2s_acc=0.9094, max_t2s_prob=0.9207, t2s_kd_loss=1.5442, s2t_kd_loss=1.3116, s2t_acc=0.2725, kq_loss=0.0123, lr=4.9903e-04, projector_lr=9.9807e-04, scale=1.0000
+[2025-08-01 23:27:26] [INFO]  train | epoch 001:     250 /   357  global_step=250, loss=3.1775, nll_loss=3.1440, kd_loss=3.1784, accuracy=0.4303, micro_step_time=0.2793, step_time=0.5618, t2s_ce_loss=0.4290, t2s_acc=0.9272, max_t2s_prob=0.9383, t2s_kd_loss=1.5551, s2t_kd_loss=1.1943, s2t_acc=0.3029, kq_loss=0.0163, lr=4.9849e-04, projector_lr=9.9698e-04, scale=1.0000
+[2025-08-01 23:27:54] [INFO]  train | epoch 001:     300 /   357  global_step=300, loss=3.1493, nll_loss=3.1705, kd_loss=3.0884, accuracy=0.4222, micro_step_time=0.2793, step_time=0.5617, t2s_ce_loss=0.3908, t2s_acc=0.9345, max_t2s_prob=0.9446, t2s_kd_loss=1.5821, s2t_kd_loss=1.1155, s2t_acc=0.3131, kq_loss=0.0198, lr=4.9783e-04, projector_lr=9.9565e-04, scale=1.0000
+[2025-08-01 23:28:22] [INFO]  train | epoch 001:     350 /   357  global_step=350, loss=3.0903, nll_loss=3.1433, kd_loss=2.9883, accuracy=0.4243, micro_step_time=0.2791, step_time=0.5613, t2s_ce_loss=0.3395, t2s_acc=0.9435, max_t2s_prob=0.9532, t2s_kd_loss=1.6058, s2t_kd_loss=1.0431, s2t_acc=0.3317, kq_loss=0.0244, lr=4.9704e-04, projector_lr=9.9408e-04, scale=1.0000
+[2025-08-01 23:28:26] [INFO]  End of epoch 1
+[2025-08-01 23:28:26] [INFO]  train | epoch 001 | loss 3.6050 | nll_loss 3.1103 | kd_loss 4.0737
+[2025-08-01 23:28:26] [INFO]  Evaluating before saving model...
+[2025-08-01 23:28:26] [INFO]  Evaluating on dev set with 4 GPU(s)
+[2025-08-01 23:29:01] [INFO]  eval_results in run@1: {'exact_match': 2.4, 'rougeL': 19.1869}
+[2025-08-01 23:29:33] [INFO]  eval_results in run@2: {'exact_match': 2.3, 'rougeL': 19.0017}
+[2025-08-01 23:30:06] [INFO]  eval_results in run@3: {'exact_match': 2.9, 'rougeL': 18.7929}
+[2025-08-01 23:30:06] [INFO]  dev | {'loss': 2.913121, 'token_num': 75795, 'token_acc': 0.456758, 'top1_prob': 0.553915} | {'exact_match': 2.5333, 'rougeL': 18.9938}
+[2025-08-01 23:30:06] [INFO]  Evaluating on test set with 4 GPU(s)
+[2025-08-01 23:30:37] [INFO]  eval_results in run@1: {'exact_match': 1.2, 'rougeL': 17.7059}
+[2025-08-01 23:30:37] [INFO]  test | {'loss': 3.036985, 'token_num': 42990, 'token_acc': 0.43659, 'top1_prob': 0.53445} | {'exact_match': 1.2, 'rougeL': 17.7059}
+[2025-08-01 23:30:37] [INFO]  Saving tokenizer...
+[2025-08-01 23:30:37] [INFO]  Saving model...
+[2025-08-01 23:30:38] [INFO]  Saving projector...
+[2025-08-01 23:30:38] [INFO]  Model has been saved to /home/set56/rds/hpc-work/DSKD/outputs/gpt2/gpt2-base/dskd_with_cma_plus_kq_matching/criterion=dskd_with_cma_plus_kq_matching__gan-skewed_reverse_kl-bf16__teacher=Qwen1.5-1.8B__kd^rate=0.5__kd^temp=2.0__epoch=20__bsz=4x2x4=32__lr=0.0005__proj^lr=0.001/epoch1_step357_loss2.9131_rougel18.9938
+[2025-08-01 23:30:38] [INFO]  Start iterations of epoch 2
+[2025-08-01 23:31:02] [INFO]  train | epoch 002:      43 /   357  global_step=400, loss=2.7139, nll_loss=2.6456, kd_loss=2.7173, accuracy=0.4813, micro_step_time=0.2792, step_time=0.5615, t2s_ce_loss=0.2435, t2s_acc=0.9579, max_t2s_prob=0.9667, t2s_kd_loss=1.5265, s2t_kd_loss=0.9474, s2t_acc=0.3635, kq_loss=0.0324, lr=4.9614e-04, projector_lr=9.9228e-04, scale=1.0000
+[2025-08-01 23:31:30] [INFO]  train | epoch 002:      93 /   357  global_step=450, loss=2.6359, nll_loss=2.5489, kd_loss=2.6511, accuracy=0.4963, micro_step_time=0.2793, step_time=0.5617, t2s_ce_loss=0.2593, t2s_acc=0.9547, max_t2s_prob=0.9651, t2s_kd_loss=1.4722, s2t_kd_loss=0.9196, s2t_acc=0.3807, kq_loss=0.0360, lr=4.9512e-04, projector_lr=9.9023e-04, scale=1.0000
+[2025-08-01 23:31:58] [INFO]  train | epoch 002:     143 /   357  global_step=500, loss=2.6578, nll_loss=2.6053, kd_loss=2.6207, accuracy=0.4868, micro_step_time=0.2794, step_time=0.5618, t2s_ce_loss=0.2417, t2s_acc=0.9575, max_t2s_prob=0.9684, t2s_kd_loss=1.4975, s2t_kd_loss=0.8815, s2t_acc=0.3837, kq_loss=0.0448, lr=4.9398e-04, projector_lr=9.8795e-04, scale=1.0000
+[2025-08-01 23:32:26] [INFO]  train | epoch 002:     193 /   357  global_step=550, loss=2.6430, nll_loss=2.6023, kd_loss=2.5827, accuracy=0.4856, micro_step_time=0.2793, step_time=0.5616, t2s_ce_loss=0.2403, t2s_acc=0.9612, max_t2s_prob=0.9713, t2s_kd_loss=1.5079, s2t_kd_loss=0.8344, s2t_acc=0.3942, kq_loss=0.0505, lr=4.9272e-04, projector_lr=9.8543e-04, scale=1.0000
+[2025-08-01 23:32:54] [INFO]  train | epoch 002:     243 /   357  global_step=600, loss=2.6698, nll_loss=2.6502, kd_loss=2.5788, accuracy=0.4825, micro_step_time=0.2792, step_time=0.5614, t2s_ce_loss=0.2323, t2s_acc=0.9601, max_t2s_prob=0.9702, t2s_kd_loss=1.5109, s2t_kd_loss=0.8356, s2t_acc=0.3947, kq_loss=0.0553, lr=4.9134e-04, projector_lr=9.8268e-04, scale=1.0000
+[2025-08-01 23:33:22] [INFO]  train | epoch 002:     293 /   357  global_step=650, loss=2.6616, nll_loss=2.6428, kd_loss=2.5464, accuracy=0.4831, micro_step_time=0.2792, step_time=0.5615, t2s_ce_loss=0.2261, t2s_acc=0.9592, max_t2s_prob=0.9701, t2s_kd_loss=1.5085, s2t_kd_loss=0.8118, s2t_acc=0.3998, kq_loss=0.0670, lr=4.8985e-04, projector_lr=9.7969e-04, scale=1.0000
+[2025-08-01 23:33:50] [INFO]  train | epoch 002:     343 /   357  global_step=700, loss=2.6932, nll_loss=2.6410, kd_loss=2.5931, accuracy=0.4829, micro_step_time=0.2792, step_time=0.5614, t2s_ce_loss=0.2631, t2s_acc=0.9585, max_t2s_prob=0.9716, t2s_kd_loss=1.5141, s2t_kd_loss=0.8158, s2t_acc=0.4008, kq_loss=0.0762, lr=4.8824e-04, projector_lr=9.7647e-04, scale=1.0000
+[2025-08-01 23:33:58] [INFO]  End of epoch 2
+[2025-08-01 23:33:58] [INFO]  train | epoch 002 | loss 2.6156 | nll_loss 2.5681 | kd_loss 2.5616
+[2025-08-01 23:33:58] [INFO]  Evaluating before saving model...
+[2025-08-01 23:33:58] [INFO]  Evaluating on dev set with 4 GPU(s)
+[2025-08-01 23:34:32] [INFO]  eval_results in run@1: {'exact_match': 2.6, 'rougeL': 20.9316}
+[2025-08-01 23:35:04] [INFO]  eval_results in run@2: {'exact_match': 3.0, 'rougeL': 20.9292}
+[2025-08-01 23:35:37] [INFO]  eval_results in run@3: {'exact_match': 2.6, 'rougeL': 21.4728}
+[2025-08-01 23:35:37] [INFO]  dev | {'loss': 3.109018, 'token_num': 75795, 'token_acc': 0.454753, 'top1_prob': 0.599512} | {'exact_match': 2.7333, 'rougeL': 21.1112}
+[2025-08-01 23:35:37] [INFO]  Evaluating on test set with 4 GPU(s)
+[2025-08-01 23:36:09] [INFO]  eval_results in run@1: {'exact_match': 1.8, 'rougeL': 19.8823}
+[2025-08-01 23:36:09] [INFO]  test | {'loss': 3.215632, 'token_num': 42990, 'token_acc': 0.433985, 'top1_prob': 0.582089} | {'exact_match': 1.8, 'rougeL': 19.8823}
+[2025-08-01 23:36:09] [INFO]  Saving tokenizer...
+[2025-08-01 23:36:09] [INFO]  Saving model...
+[2025-08-01 23:36:09] [INFO]  Saving projector...
+[2025-08-01 23:36:09] [INFO]  Model has been saved to /home/set56/rds/hpc-work/DSKD/outputs/gpt2/gpt2-base/dskd_with_cma_plus_kq_matching/criterion=dskd_with_cma_plus_kq_matching__gan-skewed_reverse_kl-bf16__teacher=Qwen1.5-1.8B__kd^rate=0.5__kd^temp=2.0__epoch=20__bsz=4x2x4=32__lr=0.0005__proj^lr=0.001/epoch2_step714_loss3.1090_rougel21.1112
+[2025-08-01 23:36:09] [INFO]  Start iterations of epoch 3
+[2025-08-01 23:36:29] [INFO]  train | epoch 003:      36 /   357  global_step=750, loss=2.4069, nll_loss=2.2659, kd_loss=2.3976, accuracy=0.5309, micro_step_time=0.2793, step_time=0.5617, t2s_ce_loss=0.2185, t2s_acc=0.9656, max_t2s_prob=0.9756, t2s_kd_loss=1.4166, s2t_kd_loss=0.7625, s2t_acc=0.4300, kq_loss=0.0751, lr=4.8651e-04, projector_lr=9.7302e-04, scale=1.0000
+[2025-08-01 23:36:58] [INFO]  train | epoch 003:      86 /   357  global_step=800, loss=2.2917, nll_loss=2.1133, kd_loss=2.2901, accuracy=0.5519, micro_step_time=0.2794, step_time=0.5618, t2s_ce_loss=0.1974, t2s_acc=0.9706, max_t2s_prob=0.9791, t2s_kd_loss=1.3628, s2t_kd_loss=0.7299, s2t_acc=0.4476, kq_loss=0.0900, lr=4.8467e-04, projector_lr=9.6935e-04, scale=1.0000
+[2025-08-01 23:37:26] [INFO]  train | epoch 003:     136 /   357  global_step=850, loss=2.3313, nll_loss=2.1661, kd_loss=2.3100, accuracy=0.5449, micro_step_time=0.2793, step_time=0.5617, t2s_ce_loss=0.2084, t2s_acc=0.9684, max_t2s_prob=0.9777, t2s_kd_loss=1.3735, s2t_kd_loss=0.7281, s2t_acc=0.4505, kq_loss=0.0932, lr=4.8272e-04, projector_lr=9.6544e-04, scale=1.0000
+[2025-08-01 23:37:54] [INFO]  train | epoch 003:     186 /   357  global_step=900, loss=2.3488, nll_loss=2.1946, kd_loss=2.3000, accuracy=0.5420, micro_step_time=0.2794, step_time=0.5619, t2s_ce_loss=0.2063, t2s_acc=0.9697, max_t2s_prob=0.9791, t2s_kd_loss=1.3825, s2t_kd_loss=0.7112, s2t_acc=0.4510, kq_loss=0.1015, lr=4.8066e-04, projector_lr=9.6131e-04, scale=1.0000
+[2025-08-01 23:38:22] [INFO]  train | epoch 003:     236 /   357  global_step=950, loss=2.3522, nll_loss=2.1941, kd_loss=2.2825, accuracy=0.5405, micro_step_time=0.2794, step_time=0.5618, t2s_ce_loss=0.1724, t2s_acc=0.9724, max_t2s_prob=0.9801, t2s_kd_loss=1.3812, s2t_kd_loss=0.7289, s2t_acc=0.4539, kq_loss=0.1138, lr=4.7848e-04, projector_lr=9.5696e-04, scale=1.0000
+[2025-08-01 23:38:50] [INFO]  train | epoch 003:     286 /   357  global_step=1000, loss=2.3924, nll_loss=2.2570, kd_loss=2.2886, accuracy=0.5300, micro_step_time=0.2795, step_time=0.5620, t2s_ce_loss=0.1724, t2s_acc=0.9717, max_t2s_prob=0.9792, t2s_kd_loss=1.4108, s2t_kd_loss=0.7054, s2t_acc=0.4450, kq_loss=0.1197, lr=4.7619e-04, projector_lr=9.5238e-04, scale=1.0000
+[2025-08-01 23:39:18] [INFO]  train | epoch 003:     336 /   357  global_step=1050, loss=2.3844, nll_loss=2.2364, kd_loss=2.2695, accuracy=0.5333, micro_step_time=0.2794, step_time=0.5618, t2s_ce_loss=0.1655, t2s_acc=0.9712, max_t2s_prob=0.9793, t2s_kd_loss=1.3978, s2t_kd_loss=0.7062, s2t_acc=0.4513, kq_loss=0.1314, lr=4.7380e-04, projector_lr=9.4759e-04, scale=1.0000
+[2025-08-01 23:39:30] [INFO]  End of epoch 3
+[2025-08-01 23:39:30] [INFO]  train | epoch 003 | loss 2.3120 | nll_loss 2.1607 | kd_loss 2.2603
+[2025-08-01 23:39:30] [INFO]  Evaluating before saving model...
+[2025-08-01 23:39:30] [INFO]  Evaluating on dev set with 4 GPU(s)
+[2025-08-01 23:40:02] [INFO]  eval_results in run@1: {'exact_match': 3.3, 'rougeL': 23.4649}
+[2025-08-01 23:40:33] [INFO]  eval_results in run@2: {'exact_match': 3.2, 'rougeL': 23.4608}
+[2025-08-01 23:41:06] [INFO]  eval_results in run@3: {'exact_match': 2.7, 'rougeL': 23.6502}
+[2025-08-01 23:41:06] [INFO]  dev | {'loss': 3.340379, 'token_num': 75795, 'token_acc': 0.447787, 'top1_prob': 0.635398} | {'exact_match': 3.0667, 'rougeL': 23.5253}
+[2025-08-01 23:41:06] [INFO]  Evaluating on test set with 4 GPU(s)
+[2025-08-01 23:41:37] [INFO]  eval_results in run@1: {'exact_match': 1.6, 'rougeL': 20.8164}
+[2025-08-01 23:41:37] [INFO]  test | {'loss': 3.459781, 'token_num': 42990, 'token_acc': 0.427518, 'top1_prob': 0.616329} | {'exact_match': 1.6, 'rougeL': 20.8164}
+[2025-08-01 23:41:37] [INFO]  Saving tokenizer...
+[2025-08-01 23:41:37] [INFO]  Saving model...
+[2025-08-01 23:41:38] [INFO]  Saving projector...
+[2025-08-01 23:41:38] [INFO]  Model has been saved to /home/set56/rds/hpc-work/DSKD/outputs/gpt2/gpt2-base/dskd_with_cma_plus_kq_matching/criterion=dskd_with_cma_plus_kq_matching__gan-skewed_reverse_kl-bf16__teacher=Qwen1.5-1.8B__kd^rate=0.5__kd^temp=2.0__epoch=20__bsz=4x2x4=32__lr=0.0005__proj^lr=0.001/epoch3_step1071_loss3.3404_rougel23.5253
+[2025-08-01 23:41:38] [INFO]  Start iterations of epoch 4
+[2025-08-01 23:41:54] [INFO]  train | epoch 004:      29 /   357  global_step=1100, loss=2.1704, nll_loss=1.9224, kd_loss=2.1600, accuracy=0.5844, micro_step_time=0.2795, step_time=0.5621, t2s_ce_loss=0.1754, t2s_acc=0.9748, max_t2s_prob=0.9815, t2s_kd_loss=1.2962, s2t_kd_loss=0.6885, s2t_acc=0.4785, kq_loss=0.1292, lr=4.7129e-04, projector_lr=9.4258e-04, scale=1.0000
+[2025-08-01 23:42:22] [INFO]  train | epoch 004:      79 /   357  global_step=1150, loss=2.0044, nll_loss=1.6989, kd_loss=2.0114, accuracy=0.6175, micro_step_time=0.2795, step_time=0.5620, t2s_ce_loss=0.1238, t2s_acc=0.9816, max_t2s_prob=0.9868, t2s_kd_loss=1.2161, s2t_kd_loss=0.6716, s2t_acc=0.4942, kq_loss=0.1493, lr=4.6868e-04, projector_lr=9.3735e-04, scale=1.0000
+[2025-08-01 23:42:50] [INFO]  train | epoch 004:     129 /   357  global_step=1200, loss=2.0469, nll_loss=1.7718, kd_loss=2.0234, accuracy=0.6046, micro_step_time=0.2795, step_time=0.5620, t2s_ce_loss=0.1270, t2s_acc=0.9796, max_t2s_prob=0.9847, t2s_kd_loss=1.2366, s2t_kd_loss=0.6598, s2t_acc=0.4911, kq_loss=0.1492, lr=4.6596e-04, projector_lr=9.3192e-04, scale=1.0000
+[2025-08-01 23:43:18] [INFO]  train | epoch 004:     179 /   357  global_step=1250, loss=2.0799, nll_loss=1.7768, kd_loss=2.0480, accuracy=0.6055, micro_step_time=0.2794, step_time=0.5619, t2s_ce_loss=0.1433, t2s_acc=0.9786, max_t2s_prob=0.9838, t2s_kd_loss=1.2290, s2t_kd_loss=0.6757, s2t_acc=0.4912, kq_loss=0.1675, lr=4.6314e-04, projector_lr=9.2627e-04, scale=1.0000
+[2025-08-01 23:43:46] [INFO]  train | epoch 004:     229 /   357  global_step=1300, loss=2.1404, nll_loss=1.8643, kd_loss=2.0709, accuracy=0.5901, micro_step_time=0.2795, step_time=0.5620, t2s_ce_loss=0.1370, t2s_acc=0.9784, max_t2s_prob=0.9845, t2s_kd_loss=1.2706, s2t_kd_loss=0.6633, s2t_acc=0.4809, kq_loss=0.1728, lr=4.6021e-04, projector_lr=9.2042e-04, scale=1.0000
+[2025-08-01 23:44:14] [INFO]  train | epoch 004:     279 /   357  global_step=1350, loss=2.1289, nll_loss=1.8214, kd_loss=2.0557, accuracy=0.5988, micro_step_time=0.2795, step_time=0.5620, t2s_ce_loss=0.1488, t2s_acc=0.9770, max_t2s_prob=0.9838, t2s_kd_loss=1.2345, s2t_kd_loss=0.6723, s2t_acc=0.4901, kq_loss=0.1903, lr=4.5719e-04, projector_lr=9.1436e-04, scale=1.0000
+[2025-08-01 23:44:43] [INFO]  train | epoch 004:     329 /   357  global_step=1400, loss=2.1442, nll_loss=1.8725, kd_loss=2.0663, accuracy=0.5906, micro_step_time=0.2795, step_time=0.5620, t2s_ce_loss=0.1459, t2s_acc=0.9776, max_t2s_prob=0.9837, t2s_kd_loss=1.2629, s2t_kd_loss=0.6575, s2t_acc=0.4869, kq_loss=0.1748, lr=4.5406e-04, projector_lr=9.0811e-04, scale=1.0000
+[2025-08-01 23:44:58] [INFO]  End of epoch 4
+[2025-08-01 23:44:58] [INFO]  train | epoch 004 | loss 2.0609 | nll_loss 1.7827 | kd_loss 2.0218
+[2025-08-01 23:44:58] [INFO]  Evaluating before saving model...
+[2025-08-01 23:44:58] [INFO]  Evaluating on dev set with 4 GPU(s)
+[2025-08-01 23:45:31] [INFO]  eval_results in run@1: {'exact_match': 3.2, 'rougeL': 23.849}
+[2025-08-01 23:46:04] [INFO]  eval_results in run@2: {'exact_match': 3.0, 'rougeL': 23.8714}
+[2025-08-01 23:46:36] [INFO]  eval_results in run@3: {'exact_match': 2.8, 'rougeL': 24.1894}
+[2025-08-01 23:46:36] [INFO]  dev | {'loss': 3.695019, 'token_num': 75795, 'token_acc': 0.441243, 'top1_prob': 0.672129} | {'exact_match': 3.0, 'rougeL': 23.9699}
+[2025-08-01 23:46:36] [INFO]  Evaluating on test set with 4 GPU(s)
+[2025-08-01 23:47:04] [INFO]  eval_results in run@1: {'exact_match': 2.0, 'rougeL': 21.0776}
+[2025-08-01 23:47:04] [INFO]  test | {'loss': 3.805164, 'token_num': 42990, 'token_acc': 0.422191, 'top1_prob': 0.653547} | {'exact_match': 2.0, 'rougeL': 21.0776}
+[2025-08-01 23:47:04] [INFO]  Saving tokenizer...
+[2025-08-01 23:47:04] [INFO]  Saving model...
+[2025-08-01 23:47:05] [INFO]  Saving projector...
+[2025-08-01 23:47:05] [INFO]  Model has been saved to /home/set56/rds/hpc-work/DSKD/outputs/gpt2/gpt2-base/dskd_with_cma_plus_kq_matching/criterion=dskd_with_cma_plus_kq_matching__gan-skewed_reverse_kl-bf16__teacher=Qwen1.5-1.8B__kd^rate=0.5__kd^temp=2.0__epoch=20__bsz=4x2x4=32__lr=0.0005__proj^lr=0.001/epoch4_step1428_loss3.6950_rougel23.9699
+[2025-08-01 23:47:05] [INFO]  Start iterations of epoch 5
+[2025-08-01 23:47:17] [INFO]  train | epoch 005:      22 /   357  global_step=1450, loss=2.0022, nll_loss=1.6440, kd_loss=1.9526, accuracy=0.6287, micro_step_time=0.2795, step_time=0.5621, t2s_ce_loss=0.1246, t2s_acc=0.9812, max_t2s_prob=0.9861, t2s_kd_loss=1.1851, s2t_kd_loss=0.6429, s2t_acc=0.5047, kq_loss=0.2039, lr=4.5083e-04, projector_lr=9.0165e-04, scale=1.0000
+[2025-08-01 23:47:45] [INFO]  train | epoch 005:      72 /   357  global_step=1500, loss=1.7825, nll_loss=1.3281, kd_loss=1.8142, accuracy=0.6876, micro_step_time=0.2795, step_time=0.5621, t2s_ce_loss=0.1295, t2s_acc=0.9830, max_t2s_prob=0.9874, t2s_kd_loss=1.0408, s2t_kd_loss=0.6439, s2t_acc=0.5385, kq_loss=0.2113, lr=4.4751e-04, projector_lr=8.9501e-04, scale=1.0000
+[2025-08-01 23:48:13] [INFO]  train | epoch 005:     122 /   357  global_step=1550, loss=1.8267, nll_loss=1.3989, kd_loss=1.8350, accuracy=0.6719, micro_step_time=0.2795, step_time=0.5620, t2s_ce_loss=0.1237, t2s_acc=0.9840, max_t2s_prob=0.9881, t2s_kd_loss=1.0739, s2t_kd_loss=0.6374, s2t_acc=0.5280, kq_loss=0.2097, lr=4.4409e-04, projector_lr=8.8817e-04, scale=1.0000
+[2025-08-01 23:48:41] [INFO]  train | epoch 005:     172 /   357  global_step=1600, loss=1.8760, nll_loss=1.4335, kd_loss=1.8718, accuracy=0.6661, micro_step_time=0.2796, step_time=0.5621, t2s_ce_loss=0.1571, t2s_acc=0.9783, max_t2s_prob=0.9850, t2s_kd_loss=1.0699, s2t_kd_loss=0.6448, s2t_acc=0.5269, kq_loss=0.2234, lr=4.4058e-04, projector_lr=8.8114e-04, scale=1.0000
+[2025-08-01 23:49:09] [INFO]  train | epoch 005:     222 /   357  global_step=1650, loss=1.9165, nll_loss=1.5065, kd_loss=1.8982, accuracy=0.6487, micro_step_time=0.2795, step_time=0.5621, t2s_ce_loss=0.1387, t2s_acc=0.9805, max_t2s_prob=0.9861, t2s_kd_loss=1.1168, s2t_kd_loss=0.6427, s2t_acc=0.5133, kq_loss=0.2142, lr=4.3697e-04, projector_lr=8.7393e-04, scale=1.0000
+[2025-08-01 23:49:38] [INFO]  train | epoch 005:     272 /   357  global_step=1700, loss=1.9120, nll_loss=1.4871, kd_loss=1.8584, accuracy=0.6558, micro_step_time=0.2795, step_time=0.5621, t2s_ce_loss=0.1142, t2s_acc=0.9808, max_t2s_prob=0.9857, t2s_kd_loss=1.0955, s2t_kd_loss=0.6488, s2t_acc=0.5193, kq_loss=0.2392, lr=4.3328e-04, projector_lr=8.6654e-04, scale=1.0000
+[2025-08-01 23:50:06] [INFO]  train | epoch 005:     322 /   357  global_step=1750, loss=1.9340, nll_loss=1.5264, kd_loss=1.8655, accuracy=0.6480, micro_step_time=0.2795, step_time=0.5621, t2s_ce_loss=0.1172, t2s_acc=0.9817, max_t2s_prob=0.9871, t2s_kd_loss=1.1163, s2t_kd_loss=0.6320, s2t_acc=0.5180, kq_loss=0.2380, lr=4.2949e-04, projector_lr=8.5897e-04, scale=1.0000
+[2025-08-01 23:50:25] [INFO]  End of epoch 5
+[2025-08-01 23:50:25] [INFO]  train | epoch 005 | loss 1.8557 | nll_loss 1.4460 | kd_loss 1.8341
+[2025-08-01 23:50:25] [INFO]  Evaluating before saving model...
+[2025-08-01 23:50:25] [INFO]  Evaluating on dev set with 4 GPU(s)
+[2025-08-01 23:50:58] [INFO]  eval_results in run@1: {'exact_match': 3.2, 'rougeL': 24.6719}
+[2025-08-01 23:51:28] [INFO]  eval_results in run@2: {'exact_match': 3.2, 'rougeL': 24.2925}
+[2025-08-01 23:52:00] [INFO]  eval_results in run@3: {'exact_match': 3.3, 'rougeL': 24.229}
+[2025-08-01 23:52:00] [INFO]  dev | {'loss': 4.14592, 'token_num': 75795, 'token_acc': 0.434382, 'top1_prob': 0.707593} | {'exact_match': 3.2333, 'rougeL': 24.3978}
+[2025-08-01 23:52:00] [INFO]  Evaluating on test set with 4 GPU(s)
+[2025-08-01 23:52:28] [INFO]  eval_results in run@1: {'exact_match': 1.4, 'rougeL': 20.9703}
+[2025-08-01 23:52:28] [INFO]  test | {'loss': 4.275599, 'token_num': 42990, 'token_acc': 0.414864, 'top1_prob': 0.69151} | {'exact_match': 1.4, 'rougeL': 20.9703}
+[2025-08-01 23:52:28] [INFO]  Saving tokenizer...
+[2025-08-01 23:52:28] [INFO]  Saving model...
+[2025-08-01 23:52:28] [INFO]  Saving projector...
+[2025-08-01 23:52:28] [INFO]  Model has been saved to /home/set56/rds/hpc-work/DSKD/outputs/gpt2/gpt2-base/dskd_with_cma_plus_kq_matching/criterion=dskd_with_cma_plus_kq_matching__gan-skewed_reverse_kl-bf16__teacher=Qwen1.5-1.8B__kd^rate=0.5__kd^temp=2.0__epoch=20__bsz=4x2x4=32__lr=0.0005__proj^lr=0.001/epoch5_step1785_loss4.1459_rougel24.3978
+[2025-08-01 23:52:28] [INFO]  Start iterations of epoch 6
+[2025-08-01 23:52:36] [INFO]  train | epoch 006:      15 /   357  global_step=1800, loss=1.8671, nll_loss=1.3816, kd_loss=1.8240, accuracy=0.6750, micro_step_time=0.2796, step_time=0.5623, t2s_ce_loss=0.1236, t2s_acc=0.9807, max_t2s_prob=0.9870, t2s_kd_loss=1.0568, s2t_kd_loss=0.6436, s2t_acc=0.5246, kq_loss=0.2643, lr=4.2562e-04, projector_lr=8.5123e-04, scale=1.0000
+[2025-08-01 23:53:05] [INFO]  train | epoch 006:      65 /   357  global_step=1850, loss=1.6228, nll_loss=1.0789, kd_loss=1.6555, accuracy=0.7355, micro_step_time=0.2796, step_time=0.5622, t2s_ce_loss=0.1072, t2s_acc=0.9861, max_t2s_prob=0.9898, t2s_kd_loss=0.9266, s2t_kd_loss=0.6217, s2t_acc=0.5548, kq_loss=0.2556, lr=4.2166e-04, projector_lr=8.4331e-04, scale=1.0000
+[2025-08-01 23:53:33] [INFO]  train | epoch 006:     115 /   357  global_step=1900, loss=1.6423, nll_loss=1.0772, kd_loss=1.6450, accuracy=0.7347, micro_step_time=0.2795, step_time=0.5620, t2s_ce_loss=0.1093, t2s_acc=0.9863, max_t2s_prob=0.9899, t2s_kd_loss=0.9101, s2t_kd_loss=0.6256, s2t_acc=0.5598, kq_loss=0.2812, lr=4.1763e-04, projector_lr=8.3524e-04, scale=1.0000
+[2025-08-01 23:54:01] [INFO]  train | epoch 006:     165 /   357  global_step=1950, loss=1.6964, nll_loss=1.1669, kd_loss=1.6901, accuracy=0.7158, micro_step_time=0.2795, step_time=0.5621, t2s_ce_loss=0.1103, t2s_acc=0.9862, max_t2s_prob=0.9899, t2s_kd_loss=0.9589, s2t_kd_loss=0.6210, s2t_acc=0.5468, kq_loss=0.2679, lr=4.1351e-04, projector_lr=8.2699e-04, scale=1.0000
+[2025-08-01 23:54:29] [INFO]  train | epoch 006:     215 /   357  global_step=2000, loss=1.6955, nll_loss=1.1484, kd_loss=1.6436, accuracy=0.7220, micro_step_time=0.2795, step_time=0.5621, t2s_ce_loss=0.0887, t2s_acc=0.9849, max_t2s_prob=0.9888, t2s_kd_loss=0.9286, s2t_kd_loss=0.6263, s2t_acc=0.5527, kq_loss=0.2995, lr=4.0931e-04, projector_lr=8.1859e-04, scale=1.0000
+[2025-08-01 23:54:57] [INFO]  train | epoch 006:     265 /   357  global_step=2050, loss=1.7147, nll_loss=1.1856, kd_loss=1.6607, accuracy=0.7122, micro_step_time=0.2795, step_time=0.5621, t2s_ce_loss=0.0942, t2s_acc=0.9844, max_t2s_prob=0.9892, t2s_kd_loss=0.9528, s2t_kd_loss=0.6136, s2t_acc=0.5485, kq_loss=0.2916, lr=4.0503e-04, projector_lr=8.1004e-04, scale=1.0000
+[2025-08-01 23:55:25] [INFO]  train | epoch 006:     315 /   357  global_step=2100, loss=1.7274, nll_loss=1.1719, kd_loss=1.6690, accuracy=0.7185, micro_step_time=0.2795, step_time=0.5620, t2s_ce_loss=0.1080, t2s_acc=0.9841, max_t2s_prob=0.9885, t2s_kd_loss=0.9313, s2t_kd_loss=0.6297, s2t_acc=0.5519, kq_loss=0.3070, lr=4.0068e-04, projector_lr=8.0134e-04, scale=1.0000
+[2025-08-01 23:55:49] [INFO]  End of epoch 6
+[2025-08-01 23:55:49] [INFO]  train | epoch 006 | loss 1.6759 | nll_loss 1.1499 | kd_loss 1.6510
+[2025-08-01 23:55:49] [INFO]  Evaluating before saving model...
+[2025-08-01 23:55:49] [INFO]  Evaluating on dev set with 4 GPU(s)
+[2025-08-01 23:56:22] [INFO]  eval_results in run@1: {'exact_match': 3.0, 'rougeL': 23.921}
+[2025-08-01 23:56:54] [INFO]  eval_results in run@2: {'exact_match': 3.4, 'rougeL': 24.4466}
+[2025-08-01 23:57:26] [INFO]  eval_results in run@3: {'exact_match': 3.2, 'rougeL': 23.9813}
+[2025-08-01 23:57:26] [INFO]  dev | {'loss': 4.579933, 'token_num': 75795, 'token_acc': 0.43301, 'top1_prob': 0.741368} | {'exact_match': 3.2, 'rougeL': 24.1163}
+[2025-08-01 23:57:26] [INFO]  Evaluating on test set with 4 GPU(s)
+[2025-08-01 23:57:58] [INFO]  eval_results in run@1: {'exact_match': 1.6, 'rougeL': 22.4603}
+[2025-08-01 23:57:58] [INFO]  test | {'loss': 4.728169, 'token_num': 42990, 'token_acc': 0.415003, 'top1_prob': 0.730216} | {'exact_match': 1.6, 'rougeL': 22.4603}
+[2025-08-01 23:57:58] [INFO]  Saving tokenizer...
+[2025-08-01 23:57:58] [INFO]  Saving model...
+[2025-08-01 23:57:58] [INFO]  Saving projector...
+[2025-08-01 23:57:59] [INFO]  Model has been saved to /home/set56/rds/hpc-work/DSKD/outputs/gpt2/gpt2-base/dskd_with_cma_plus_kq_matching/criterion=dskd_with_cma_plus_kq_matching__gan-skewed_reverse_kl-bf16__teacher=Qwen1.5-1.8B__kd^rate=0.5__kd^temp=2.0__epoch=20__bsz=4x2x4=32__lr=0.0005__proj^lr=0.001/epoch6_step2142_loss4.5799_rougel24.1163
+[2025-08-01 23:57:59] [INFO]  Start iterations of epoch 7
+[2025-08-01 23:58:03] [INFO]  train | epoch 007:       8 /   357  global_step=2150, loss=1.7480, nll_loss=1.1536, kd_loss=1.7029, accuracy=0.7198, micro_step_time=0.2796, step_time=0.5623, t2s_ce_loss=0.1438, t2s_acc=0.9819, max_t2s_prob=0.9876, t2s_kd_loss=0.9324, s2t_kd_loss=0.6266, s2t_acc=0.5463, kq_loss=0.3198, lr=3.9625e-04, projector_lr=7.9249e-04, scale=1.0000
+[2025-08-01 23:58:31] [INFO]  train | epoch 007:      58 /   357  global_step=2200, loss=1.4682, nll_loss=0.8043, kd_loss=1.4616, accuracy=0.7949, micro_step_time=0.2795, step_time=0.5620, t2s_ce_loss=0.0766, t2s_acc=0.9883, max_t2s_prob=0.9910, t2s_kd_loss=0.7687, s2t_kd_loss=0.6162, s2t_acc=0.5820, kq_loss=0.3352, lr=3.9176e-04, projector_lr=7.8350e-04, scale=1.0000
+[2025-08-01 23:58:59] [INFO]  train | epoch 007:     108 /   357  global_step=2250, loss=1.4887, nll_loss=0.8428, kd_loss=1.4888, accuracy=0.7844, micro_step_time=0.2795, step_time=0.5621, t2s_ce_loss=0.0936, t2s_acc=0.9856, max_t2s_prob=0.9902, t2s_kd_loss=0.7792, s2t_kd_loss=0.6161, s2t_acc=0.5746, kq_loss=0.3229, lr=3.8720e-04, projector_lr=7.7437e-04, scale=1.0000
+[2025-08-01 23:59:27] [INFO]  train | epoch 007:     158 /   357  global_step=2300, loss=1.5274, nll_loss=0.8463, kd_loss=1.4887, accuracy=0.7838, micro_step_time=0.2795, step_time=0.5621, t2s_ce_loss=0.0902, t2s_acc=0.9881, max_t2s_prob=0.9912, t2s_kd_loss=0.7762, s2t_kd_loss=0.6223, s2t_acc=0.5735, kq_loss=0.3600, lr=3.8257e-04, projector_lr=7.6511e-04, scale=1.0000
+[2025-08-01 23:59:55] [INFO]  train | epoch 007:     208 /   357  global_step=2350, loss=1.5326, nll_loss=0.8881, kd_loss=1.5163, accuracy=0.7727, micro_step_time=0.2795, step_time=0.5621, t2s_ce_loss=0.1056, t2s_acc=0.9872, max_t2s_prob=0.9907, t2s_kd_loss=0.7984, s2t_kd_loss=0.6123, s2t_acc=0.5742, kq_loss=0.3304, lr=3.7787e-04, projector_lr=7.5572e-04, scale=1.0000
+[2025-08-02 00:00:24] [INFO]  train | epoch 007:     258 /   357  global_step=2400, loss=1.5736, nll_loss=0.9043, kd_loss=1.5126, accuracy=0.7714, micro_step_time=0.2795, step_time=0.5621, t2s_ce_loss=0.0972, t2s_acc=0.9866, max_t2s_prob=0.9906, t2s_kd_loss=0.7973, s2t_kd_loss=0.6181, s2t_acc=0.5702, kq_loss=0.3651, lr=3.7312e-04, projector_lr=7.4621e-04, scale=1.0000
+[2025-08-02 00:00:52] [INFO]  train | epoch 007:     308 /   357  global_step=2450, loss=1.5811, nll_loss=0.9496, kd_loss=1.5165, accuracy=0.7623, micro_step_time=0.2796, step_time=0.5622, t2s_ce_loss=0.0870, t2s_acc=0.9874, max_t2s_prob=0.9914, t2s_kd_loss=0.8253, s2t_kd_loss=0.6043, s2t_acc=0.5643, kq_loss=0.3481, lr=3.6830e-04, projector_lr=7.3657e-04, scale=1.0000
+[2025-08-02 00:01:19] [INFO]  End of epoch 7
+[2025-08-02 00:01:19] [INFO]  train | epoch 007 | loss 1.5294 | nll_loss 0.8948 | kd_loss 1.4968
+[2025-08-02 00:01:19] [INFO]  Evaluating before saving model...
+[2025-08-02 00:01:19] [INFO]  Evaluating on dev set with 4 GPU(s)
+[2025-08-02 00:01:52] [INFO]  eval_results in run@1: {'exact_match': 2.5, 'rougeL': 23.6676}
+[2025-08-02 00:02:25] [INFO]  eval_results in run@2: {'exact_match': 2.8, 'rougeL': 23.7069}
+[2025-08-02 00:02:58] [INFO]  eval_results in run@3: {'exact_match': 2.7, 'rougeL': 23.7853}
+[2025-08-02 00:02:58] [INFO]  dev | {'loss': 5.052787, 'token_num': 75795, 'token_acc': 0.430226, 'top1_prob': 0.770077} | {'exact_match': 2.6667, 'rougeL': 23.7199}
+[2025-08-02 00:02:58] [INFO]  Evaluating on test set with 4 GPU(s)
+[2025-08-02 00:03:28] [INFO]  eval_results in run@1: {'exact_match': 2.0, 'rougeL': 21.7635}
+[2025-08-02 00:03:28] [INFO]  test | {'loss': 5.228379, 'token_num': 42990, 'token_acc': 0.40977, 'top1_prob': 0.758502} | {'exact_match': 2.0, 'rougeL': 21.7635}
+[2025-08-02 00:03:28] [INFO]  Saving tokenizer...
+[2025-08-02 00:03:29] [INFO]  Saving model...
+[2025-08-02 00:03:29] [INFO]  Saving projector...
+[2025-08-02 00:03:29] [INFO]  Model has been saved to /home/set56/rds/hpc-work/DSKD/outputs/gpt2/gpt2-base/dskd_with_cma_plus_kq_matching/criterion=dskd_with_cma_plus_kq_matching__gan-skewed_reverse_kl-bf16__teacher=Qwen1.5-1.8B__kd^rate=0.5__kd^temp=2.0__epoch=20__bsz=4x2x4=32__lr=0.0005__proj^lr=0.001/epoch7_step2499_loss5.0528_rougel23.7199
+[2025-08-02 00:03:29] [INFO]  Start iterations of epoch 8
+[2025-08-02 00:03:30] [INFO]  train | epoch 008:       1 /   357  global_step=2500, loss=1.5765, nll_loss=0.9153, kd_loss=1.5060, accuracy=0.7683, micro_step_time=0.2795, step_time=0.5621, t2s_ce_loss=0.0893, t2s_acc=0.9871, max_t2s_prob=0.9909, t2s_kd_loss=0.8008, s2t_kd_loss=0.6159, s2t_acc=0.5721, kq_loss=0.3659, lr=3.6343e-04, projector_lr=7.2683e-04, scale=1.0000
+[2025-08-02 00:03:58] [INFO]  train | epoch 008:      51 /   357  global_step=2550, loss=1.3211, nll_loss=0.5959, kd_loss=1.3113, accuracy=0.8409, micro_step_time=0.2796, step_time=0.5622, t2s_ce_loss=0.0604, t2s_acc=0.9920, max_t2s_prob=0.9931, t2s_kd_loss=0.6435, s2t_kd_loss=0.6073, s2t_acc=0.5984, kq_loss=0.3675, lr=3.5850e-04, projector_lr=7.1697e-04, scale=1.0000
+[2025-08-02 00:04:26] [INFO]  train | epoch 008:     101 /   357  global_step=2600, loss=1.3325, nll_loss=0.6219, kd_loss=1.3109, accuracy=0.8337, micro_step_time=0.2795, step_time=0.5621, t2s_ce_loss=0.0606, t2s_acc=0.9919, max_t2s_prob=0.9933, t2s_kd_loss=0.6534, s2t_kd_loss=0.5969, s2t_acc=0.5969, kq_loss=0.3661, lr=3.5352e-04, projector_lr=7.0701e-04, scale=1.0000
+[2025-08-02 00:04:54] [INFO]  train | epoch 008:     151 /   357  global_step=2650, loss=1.3897, nll_loss=0.6418, kd_loss=1.3229, accuracy=0.8296, micro_step_time=0.2795, step_time=0.5622, t2s_ce_loss=0.0730, t2s_acc=0.9912, max_t2s_prob=0.9931, t2s_kd_loss=0.6512, s2t_kd_loss=0.5987, s2t_acc=0.5938, kq_loss=0.4073, lr=3.4849e-04, projector_lr=6.9695e-04, scale=1.0000
+[2025-08-02 00:05:22] [INFO]  train | epoch 008:     201 /   357  global_step=2700, loss=1.4115, nll_loss=0.6635, kd_loss=1.3155, accuracy=0.8254, micro_step_time=0.2795, step_time=0.5620, t2s_ce_loss=0.0582, t2s_acc=0.9908, max_t2s_prob=0.9927, t2s_kd_loss=0.6541, s2t_kd_loss=0.6031, s2t_acc=0.5900, kq_loss=0.4221, lr=3.4341e-04, projector_lr=6.8679e-04, scale=1.0000
+[2025-08-02 00:05:50] [INFO]  train | epoch 008:     251 /   357  global_step=2750, loss=1.4348, nll_loss=0.6725, kd_loss=1.3439, accuracy=0.8227, micro_step_time=0.2795, step_time=0.5620, t2s_ce_loss=0.0817, t2s_acc=0.9894, max_t2s_prob=0.9925, t2s_kd_loss=0.6543, s2t_kd_loss=0.6080, s2t_acc=0.5931, kq_loss=0.4266, lr=3.3829e-04, projector_lr=6.7654e-04, scale=1.0000
+[2025-08-02 00:06:18] [INFO]  train | epoch 008:     301 /   357  global_step=2800, loss=1.4847, nll_loss=0.6854, kd_loss=1.3944, accuracy=0.8202, micro_step_time=0.2795, step_time=0.5621, t2s_ce_loss=0.1091, t2s_acc=0.9895, max_t2s_prob=0.9921, t2s_kd_loss=0.6667, s2t_kd_loss=0.6187, s2t_acc=0.5896, kq_loss=0.4448, lr=3.3312e-04, projector_lr=6.6621e-04, scale=1.0000
+[2025-08-02 00:06:46] [INFO]  train | epoch 008:     351 /   357  global_step=2850, loss=1.4780, nll_loss=0.7281, kd_loss=1.4032, accuracy=0.8098, micro_step_time=0.2795, step_time=0.5621, t2s_ce_loss=0.1087, t2s_acc=0.9884, max_t2s_prob=0.9921, t2s_kd_loss=0.6881, s2t_kd_loss=0.6064, s2t_acc=0.5816, kq_loss=0.4124, lr=3.2792e-04, projector_lr=6.5580e-04, scale=1.0000
+[2025-08-02 00:06:50] [INFO]  End of epoch 8
+[2025-08-02 00:06:50] [INFO]  train | epoch 008 | loss 1.6007 | nll_loss 0.7737 | kd_loss 1.5277
+[2025-08-02 00:06:50] [INFO]  Evaluating before saving model...
+[2025-08-02 00:06:50] [INFO]  Evaluating on dev set with 4 GPU(s)
+[2025-08-02 00:07:22] [INFO]  eval_results in run@1: {'exact_match': 3.1, 'rougeL': 25.4087}
+[2025-08-02 00:07:53] [INFO]  eval_results in run@2: {'exact_match': 3.1, 'rougeL': 25.8045}
+[2025-08-02 00:08:25] [INFO]  eval_results in run@3: {'exact_match': 3.8, 'rougeL': 25.344}
+[2025-08-02 00:08:25] [INFO]  dev | {'loss': 5.444581, 'token_num': 75795, 'token_acc': 0.425239, 'top1_prob': 0.788231} | {'exact_match': 3.3333, 'rougeL': 25.5191}
+[2025-08-02 00:08:25] [INFO]  Evaluating on test set with 4 GPU(s)
+[2025-08-02 00:08:56] [INFO]  eval_results in run@1: {'exact_match': 1.8, 'rougeL': 22.2159}
+[2025-08-02 00:08:56] [INFO]  test | {'loss': 5.639265, 'token_num': 42990, 'token_acc': 0.40542, 'top1_prob': 0.779344} | {'exact_match': 1.8, 'rougeL': 22.2159}
+[2025-08-02 00:08:56] [INFO]  Saving tokenizer...
+[2025-08-02 00:08:56] [INFO]  Saving model...
+[2025-08-02 00:08:57] [INFO]  Saving projector...
+[2025-08-02 00:08:57] [INFO]  Model has been saved to /home/set56/rds/hpc-work/DSKD/outputs/gpt2/gpt2-base/dskd_with_cma_plus_kq_matching/criterion=dskd_with_cma_plus_kq_matching__gan-skewed_reverse_kl-bf16__teacher=Qwen1.5-1.8B__kd^rate=0.5__kd^temp=2.0__epoch=20__bsz=4x2x4=32__lr=0.0005__proj^lr=0.001/epoch8_step2856_loss5.4446_rougel25.5191
+[2025-08-02 00:08:57] [INFO]  Start iterations of epoch 9
+[2025-08-02 00:09:21] [INFO]  train | epoch 009:      44 /   357  global_step=2900, loss=1.2857, nll_loss=0.4643, kd_loss=1.2108, accuracy=0.8723, micro_step_time=0.2796, step_time=0.5623, t2s_ce_loss=0.0756, t2s_acc=0.9913, max_t2s_prob=0.9932, t2s_kd_loss=0.5413, s2t_kd_loss=0.5939, s2t_acc=0.6208, kq_loss=0.4481, lr=3.2267e-04, projector_lr=6.4531e-04, scale=1.0000
+[2025-08-02 00:09:50] [INFO]  train | epoch 009:      94 /   357  global_step=2950, loss=1.2697, nll_loss=0.4632, kd_loss=1.2255, accuracy=0.8735, micro_step_time=0.2795, step_time=0.5621, t2s_ce_loss=0.0893, t2s_acc=0.9926, max_t2s_prob=0.9936, t2s_kd_loss=0.5404, s2t_kd_loss=0.5957, s2t_acc=0.6081, kq_loss=0.4254, lr=3.1739e-04, projector_lr=6.3475e-04, scale=1.0000
+[2025-08-02 00:10:18] [INFO]  train | epoch 009:     144 /   357  global_step=3000, loss=1.2762, nll_loss=0.4742, kd_loss=1.1789, accuracy=0.8704, micro_step_time=0.2796, step_time=0.5622, t2s_ce_loss=0.0465, t2s_acc=0.9929, max_t2s_prob=0.9936, t2s_kd_loss=0.5370, s2t_kd_loss=0.5954, s2t_acc=0.6138, kq_loss=0.4496, lr=3.1208e-04, projector_lr=6.2413e-04, scale=1.0000
+[2025-08-02 00:10:46] [INFO]  train | epoch 009:     194 /   357  global_step=3050, loss=1.2817, nll_loss=0.4882, kd_loss=1.1924, accuracy=0.8660, micro_step_time=0.2795, step_time=0.5620, t2s_ce_loss=0.0521, t2s_acc=0.9925, max_t2s_prob=0.9936, t2s_kd_loss=0.5468, s2t_kd_loss=0.5936, s2t_acc=0.6081, kq_loss=0.4414, lr=3.0674e-04, projector_lr=6.1344e-04, scale=1.0000
+[2025-08-02 00:11:14] [INFO]  train | epoch 009:     244 /   357  global_step=3100, loss=1.3493, nll_loss=0.4913, kd_loss=1.2194, accuracy=0.8668, micro_step_time=0.2795, step_time=0.5621, t2s_ce_loss=0.0730, t2s_acc=0.9910, max_t2s_prob=0.9934, t2s_kd_loss=0.5394, s2t_kd_loss=0.6071, s2t_acc=0.6043, kq_loss=0.4940, lr=3.0137e-04, projector_lr=6.0270e-04, scale=1.0000
+[2025-08-02 00:11:42] [INFO]  train | epoch 009:     294 /   357  global_step=3150, loss=1.3349, nll_loss=0.5015, kd_loss=1.1999, accuracy=0.8617, micro_step_time=0.2795, step_time=0.5621, t2s_ce_loss=0.0585, t2s_acc=0.9927, max_t2s_prob=0.9939, t2s_kd_loss=0.5483, s2t_kd_loss=0.5931, s2t_acc=0.6063, kq_loss=0.4843, lr=2.9598e-04, projector_lr=5.9192e-04, scale=1.0000
+[2025-08-02 00:12:10] [INFO]  train | epoch 009:     344 /   357  global_step=3200, loss=1.3916, nll_loss=0.5177, kd_loss=1.2444, accuracy=0.8604, micro_step_time=0.2795, step_time=0.5621, t2s_ce_loss=0.0904, t2s_acc=0.9894, max_t2s_prob=0.9930, t2s_kd_loss=0.5482, s2t_kd_loss=0.6058, s2t_acc=0.6010, kq_loss=0.5105, lr=2.9056e-04, projector_lr=5.8108e-04, scale=1.0000
+[2025-08-02 00:12:17] [INFO]  End of epoch 9
+[2025-08-02 00:12:17] [INFO]  train | epoch 009 | loss 1.2870 | nll_loss 0.4762 | kd_loss 1.1865
+[2025-08-02 00:12:17] [INFO]  Evaluating before saving model...
+[2025-08-02 00:12:17] [INFO]  Evaluating on dev set with 4 GPU(s)
+[2025-08-02 00:12:50] [INFO]  eval_results in run@1: {'exact_match': 3.1, 'rougeL': 24.9309}
+[2025-08-02 00:13:22] [INFO]  eval_results in run@2: {'exact_match': 3.2, 'rougeL': 25.1367}
+[2025-08-02 00:13:53] [INFO]  eval_results in run@3: {'exact_match': 3.2, 'rougeL': 24.7835}
+[2025-08-02 00:13:53] [INFO]  dev | {'loss': 5.792467, 'token_num': 75795, 'token_acc': 0.425912, 'top1_prob': 0.803852} | {'exact_match': 3.1667, 'rougeL': 24.9504}
+[2025-08-02 00:13:53] [INFO]  Evaluating on test set with 4 GPU(s)
+[2025-08-02 00:14:21] [INFO]  eval_results in run@1: {'exact_match': 1.6, 'rougeL': 23.1984}
+[2025-08-02 00:14:21] [INFO]  test | {'loss': 6.014422, 'token_num': 42990, 'token_acc': 0.406304, 'top1_prob': 0.793487} | {'exact_match': 1.6, 'rougeL': 23.1984}
+[2025-08-02 00:14:21] [INFO]  Saving tokenizer...
+[2025-08-02 00:14:21] [INFO]  Saving model...
+[2025-08-02 00:14:21] [INFO]  Saving projector...
+[2025-08-02 00:14:21] [INFO]  Model has been saved to /home/set56/rds/hpc-work/DSKD/outputs/gpt2/gpt2-base/dskd_with_cma_plus_kq_matching/criterion=dskd_with_cma_plus_kq_matching__gan-skewed_reverse_kl-bf16__teacher=Qwen1.5-1.8B__kd^rate=0.5__kd^temp=2.0__epoch=20__bsz=4x2x4=32__lr=0.0005__proj^lr=0.001/epoch9_step3213_loss5.7925_rougel24.9504
+[2025-08-02 00:14:21] [INFO]  Start iterations of epoch 10
+[2025-08-02 00:14:42] [INFO]  train | epoch 010:      37 /   357  global_step=3250, loss=1.2386, nll_loss=0.3679, kd_loss=1.1231, accuracy=0.8977, micro_step_time=0.2796, step_time=0.5622, t2s_ce_loss=0.0679, t2s_acc=0.9927, max_t2s_prob=0.9942, t2s_kd_loss=0.4633, s2t_kd_loss=0.5918, s2t_acc=0.6189, kq_loss=0.4931, lr=2.8513e-04, projector_lr=5.7021e-04, scale=1.0000
+[2025-08-02 00:15:10] [INFO]  train | epoch 010:      87 /   357  global_step=3300, loss=1.2090, nll_loss=0.3248, kd_loss=1.0610, accuracy=0.9074, micro_step_time=0.2796, step_time=0.5621, t2s_ce_loss=0.0432, t2s_acc=0.9942, max_t2s_prob=0.9949, t2s_kd_loss=0.4330, s2t_kd_loss=0.5849, s2t_acc=0.6276, kq_loss=0.5161, lr=2.7967e-04, projector_lr=5.5930e-04, scale=1.0000
+[2025-08-02 00:15:38] [INFO]  train | epoch 010:     137 /   357  global_step=3350, loss=1.2119, nll_loss=0.3424, kd_loss=1.1165, accuracy=0.9034, micro_step_time=0.2795, step_time=0.5621, t2s_ce_loss=0.0819, t2s_acc=0.9935, max_t2s_prob=0.9942, t2s_kd_loss=0.4389, s2t_kd_loss=0.5957, s2t_acc=0.6212, kq_loss=0.4825, lr=2.7421e-04, projector_lr=5.4837e-04, scale=1.0000
+[2025-08-02 00:16:06] [INFO]  train | epoch 010:     187 /   357  global_step=3400, loss=1.2223, nll_loss=0.3348, kd_loss=1.0715, accuracy=0.9048, micro_step_time=0.2795, step_time=0.5621, t2s_ce_loss=0.0551, t2s_acc=0.9934, max_t2s_prob=0.9945, t2s_kd_loss=0.4309, s2t_kd_loss=0.5855, s2t_acc=0.6282, kq_loss=0.5191, lr=2.6873e-04, projector_lr=5.3741e-04, scale=1.0000
+[2025-08-02 00:16:34] [INFO]  train | epoch 010:     237 /   357  global_step=3450, loss=1.2634, nll_loss=0.3528, kd_loss=1.0758, accuracy=0.9000, micro_step_time=0.2795, step_time=0.5620, t2s_ce_loss=0.0465, t2s_acc=0.9927, max_t2s_prob=0.9941, t2s_kd_loss=0.4362, s2t_kd_loss=0.5931, s2t_acc=0.6260, kq_loss=0.5491, lr=2.6324e-04, projector_lr=5.2644e-04, scale=1.0000
+[2025-08-02 00:17:02] [INFO]  train | epoch 010:     287 /   357  global_step=3500, loss=1.2841, nll_loss=0.3652, kd_loss=1.0800, accuracy=0.8967, micro_step_time=0.2795, step_time=0.5621, t2s_ce_loss=0.0459, t2s_acc=0.9926, max_t2s_prob=0.9938, t2s_kd_loss=0.4457, s2t_kd_loss=0.5883, s2t_acc=0.6223, kq_loss=0.5615, lr=2.5775e-04, projector_lr=5.1545e-04, scale=1.0000
+[2025-08-02 00:17:30] [INFO]  train | epoch 010:     337 /   357  global_step=3550, loss=1.2836, nll_loss=0.3638, kd_loss=1.0946, accuracy=0.8973, micro_step_time=0.2795, step_time=0.5620, t2s_ce_loss=0.0530, t2s_acc=0.9927, max_t2s_prob=0.9938, t2s_kd_loss=0.4468, s2t_kd_loss=0.5948, s2t_acc=0.6169, kq_loss=0.5544, lr=2.5225e-04, projector_lr=5.0445e-04, scale=1.0000
+[2025-08-02 00:17:42] [INFO]  End of epoch 10
+[2025-08-02 00:17:42] [INFO]  train | epoch 010 | loss 1.2203 | nll_loss 0.3434 | kd_loss 1.0676
+[2025-08-02 00:17:42] [INFO]  Evaluating before saving model...
+[2025-08-02 00:17:42] [INFO]  Evaluating on dev set with 4 GPU(s)
+[2025-08-02 00:18:15] [INFO]  eval_results in run@1: {'exact_match': 2.9, 'rougeL': 24.9682}
+[2025-08-02 00:18:47] [INFO]  eval_results in run@2: {'exact_match': 3.1, 'rougeL': 24.8861}
+[2025-08-02 00:19:19] [INFO]  eval_results in run@3: {'exact_match': 2.7, 'rougeL': 24.7067}
+[2025-08-02 00:19:19] [INFO]  dev | {'loss': 6.106577, 'token_num': 75795, 'token_acc': 0.42388, 'top1_prob': 0.817363} | {'exact_match': 2.9, 'rougeL': 24.8537}
+[2025-08-02 00:19:19] [INFO]  Evaluating on test set with 4 GPU(s)
+[2025-08-02 00:19:51] [INFO]  eval_results in run@1: {'exact_match': 2.0, 'rougeL': 22.1582}
+[2025-08-02 00:19:51] [INFO]  test | {'loss': 6.383624, 'token_num': 42990, 'token_acc': 0.404792, 'top1_prob': 0.814329} | {'exact_match': 2.0, 'rougeL': 22.1582}
+[2025-08-02 00:19:51] [INFO]  Saving tokenizer...
+[2025-08-02 00:19:51] [INFO]  Saving model...
+[2025-08-02 00:19:52] [INFO]  Saving projector...
+[2025-08-02 00:19:52] [INFO]  Model has been saved to /home/set56/rds/hpc-work/DSKD/outputs/gpt2/gpt2-base/dskd_with_cma_plus_kq_matching/criterion=dskd_with_cma_plus_kq_matching__gan-skewed_reverse_kl-bf16__teacher=Qwen1.5-1.8B__kd^rate=0.5__kd^temp=2.0__epoch=20__bsz=4x2x4=32__lr=0.0005__proj^lr=0.001/epoch10_step3570_loss6.1066_rougel24.8537
+[2025-08-02 00:19:52] [INFO]  Start iterations of epoch 11
+[2025-08-02 00:20:09] [INFO]  train | epoch 011:      30 /   357  global_step=3600, loss=1.2170, nll_loss=0.2944, kd_loss=1.0063, accuracy=0.9161, micro_step_time=0.2796, step_time=0.5623, t2s_ce_loss=0.0271, t2s_acc=0.9957, max_t2s_prob=0.9958, t2s_kd_loss=0.3995, s2t_kd_loss=0.5797, s2t_acc=0.6265, kq_loss=0.5667, lr=2.4675e-04, projector_lr=4.9345e-04, scale=1.0000
+[2025-08-02 00:20:37] [INFO]  train | epoch 011:      80 /   357  global_step=3650, loss=1.1712, nll_loss=0.2317, kd_loss=0.9745, accuracy=0.9335, micro_step_time=0.2796, step_time=0.5622, t2s_ce_loss=0.0431, t2s_acc=0.9956, max_t2s_prob=0.9956, t2s_kd_loss=0.3460, s2t_kd_loss=0.5854, s2t_acc=0.6395, kq_loss=0.5680, lr=2.4125e-04, projector_lr=4.8246e-04, scale=1.0000
+[2025-08-02 00:21:05] [INFO]  train | epoch 011:     130 /   357  global_step=3700, loss=1.1661, nll_loss=0.2343, kd_loss=0.9621, accuracy=0.9320, micro_step_time=0.2795, step_time=0.5621, t2s_ce_loss=0.0333, t2s_acc=0.9957, max_t2s_prob=0.9953, t2s_kd_loss=0.3467, s2t_kd_loss=0.5821, s2t_acc=0.6404, kq_loss=0.5679, lr=2.3576e-04, projector_lr=4.7147e-04, scale=1.0000
+[2025-08-02 00:21:33] [INFO]  train | epoch 011:     180 /   357  global_step=3750, loss=1.1852, nll_loss=0.2418, kd_loss=0.9594, accuracy=0.9296, micro_step_time=0.2796, step_time=0.5622, t2s_ce_loss=0.0368, t2s_acc=0.9956, max_t2s_prob=0.9957, t2s_kd_loss=0.3507, s2t_kd_loss=0.5719, s2t_acc=0.6377, kq_loss=0.5846, lr=2.3027e-04, projector_lr=4.6050e-04, scale=1.0000
+[2025-08-02 00:22:01] [INFO]  train | epoch 011:     230 /   357  global_step=3800, loss=1.1996, nll_loss=0.2587, kd_loss=0.9783, accuracy=0.9245, micro_step_time=0.2795, step_time=0.5621, t2s_ce_loss=0.0338, t2s_acc=0.9951, max_t2s_prob=0.9951, t2s_kd_loss=0.3650, s2t_kd_loss=0.5796, s2t_acc=0.6298, kq_loss=0.5811, lr=2.2480e-04, projector_lr=4.4954e-04, scale=1.0000
+[2025-08-02 00:22:29] [INFO]  train | epoch 011:     280 /   357  global_step=3850, loss=1.1973, nll_loss=0.2562, kd_loss=0.9825, accuracy=0.9260, micro_step_time=0.2795, step_time=0.5621, t2s_ce_loss=0.0380, t2s_acc=0.9953, max_t2s_prob=0.9949, t2s_kd_loss=0.3599, s2t_kd_loss=0.5846, s2t_acc=0.6343, kq_loss=0.5779, lr=2.1933e-04, projector_lr=4.3861e-04, scale=1.0000
+[2025-08-02 00:22:57] [INFO]  train | epoch 011:     330 /   357  global_step=3900, loss=1.1815, nll_loss=0.2599, kd_loss=0.9951, accuracy=0.9238, micro_step_time=0.2796, step_time=0.5621, t2s_ce_loss=0.0481, t2s_acc=0.9944, max_t2s_prob=0.9946, t2s_kd_loss=0.3696, s2t_kd_loss=0.5775, s2t_acc=0.6273, kq_loss=0.5540, lr=2.1388e-04, projector_lr=4.2771e-04, scale=1.0000
+[2025-08-02 00:23:12] [INFO]  End of epoch 11
+[2025-08-02 00:23:12] [INFO]  train | epoch 011 | loss 1.1650 | nll_loss 0.2489 | kd_loss 0.9605
+[2025-08-02 00:23:12] [INFO]  Evaluating before saving model...
+[2025-08-02 00:23:12] [INFO]  Evaluating on dev set with 4 GPU(s)
+[2025-08-02 00:23:44] [INFO]  eval_results in run@1: {'exact_match': 3.2, 'rougeL': 25.6199}
+[2025-08-02 00:24:14] [INFO]  eval_results in run@2: {'exact_match': 3.2, 'rougeL': 25.7933}
+[2025-08-02 00:24:46] [INFO]  eval_results in run@3: {'exact_match': 3.0, 'rougeL': 25.7357}
+[2025-08-02 00:24:46] [INFO]  dev | {'loss': 6.407177, 'token_num': 75795, 'token_acc': 0.425107, 'top1_prob': 0.827917} | {'exact_match': 3.1333, 'rougeL': 25.7163}
+[2025-08-02 00:24:46] [INFO]  Evaluating on test set with 4 GPU(s)
+[2025-08-02 00:25:15] [INFO]  eval_results in run@1: {'exact_match': 1.8, 'rougeL': 23.5302}
+[2025-08-02 00:25:15] [INFO]  test | {'loss': 6.669458, 'token_num': 42990, 'token_acc': 0.406118, 'top1_prob': 0.82475} | {'exact_match': 1.8, 'rougeL': 23.5302}
+[2025-08-02 00:25:15] [INFO]  Saving tokenizer...
+[2025-08-02 00:25:15] [INFO]  Saving model...
+[2025-08-02 00:25:15] [INFO]  Saving projector...
+[2025-08-02 00:25:16] [INFO]  Model has been saved to /home/set56/rds/hpc-work/DSKD/outputs/gpt2/gpt2-base/dskd_with_cma_plus_kq_matching/criterion=dskd_with_cma_plus_kq_matching__gan-skewed_reverse_kl-bf16__teacher=Qwen1.5-1.8B__kd^rate=0.5__kd^temp=2.0__epoch=20__bsz=4x2x4=32__lr=0.0005__proj^lr=0.001/epoch11_step3927_loss6.4072_rougel25.7163
+[2025-08-02 00:25:16] [INFO]  Start iterations of epoch 12
+[2025-08-02 00:25:29] [INFO]  train | epoch 012:      23 /   357  global_step=3950, loss=1.1616, nll_loss=0.2126, kd_loss=0.9429, accuracy=0.9369, micro_step_time=0.2795, step_time=0.5622, t2s_ce_loss=0.0378, t2s_acc=0.9953, max_t2s_prob=0.9957, t2s_kd_loss=0.3246, s2t_kd_loss=0.5805, s2t_acc=0.6421, kq_loss=0.5839, lr=2.0845e-04, projector_lr=4.1685e-04, scale=1.0000
+[2025-08-02 00:25:57] [INFO]  train | epoch 012:      73 /   357  global_step=4000, loss=1.1556, nll_loss=0.1633, kd_loss=0.8846, accuracy=0.9516, micro_step_time=0.2795, step_time=0.5621, t2s_ce_loss=0.0215, t2s_acc=0.9964, max_t2s_prob=0.9958, t2s_kd_loss=0.2837, s2t_kd_loss=0.5794, s2t_acc=0.6479, kq_loss=0.6317, lr=2.0304e-04, projector_lr=4.0602e-04, scale=1.0000
+[2025-08-02 00:26:25] [INFO]  train | epoch 012:     123 /   357  global_step=4050, loss=1.1562, nll_loss=0.1737, kd_loss=0.9016, accuracy=0.9479, micro_step_time=0.2796, step_time=0.5622, t2s_ce_loss=0.0407, t2s_acc=0.9964, max_t2s_prob=0.9966, t2s_kd_loss=0.2943, s2t_kd_loss=0.5666, s2t_acc=0.6416, kq_loss=0.6186, lr=1.9765e-04, projector_lr=3.9524e-04, scale=1.0000
+[2025-08-02 00:26:53] [INFO]  train | epoch 012:     173 /   357  global_step=4100, loss=1.1614, nll_loss=0.1742, kd_loss=0.8877, accuracy=0.9477, micro_step_time=0.2796, step_time=0.5622, t2s_ce_loss=0.0200, t2s_acc=0.9970, max_t2s_prob=0.9962, t2s_kd_loss=0.2913, s2t_kd_loss=0.5764, s2t_acc=0.6449, kq_loss=0.6305, lr=1.9229e-04, projector_lr=3.8452e-04, scale=1.0000
+[2025-08-02 00:27:21] [INFO]  train | epoch 012:     223 /   357  global_step=4150, loss=1.1706, nll_loss=0.1731, kd_loss=0.8870, accuracy=0.9485, micro_step_time=0.2795, step_time=0.5621, t2s_ce_loss=0.0268, t2s_acc=0.9964, max_t2s_prob=0.9961, t2s_kd_loss=0.2868, s2t_kd_loss=0.5734, s2t_acc=0.6475, kq_loss=0.6406, lr=1.8695e-04, projector_lr=3.7384e-04, scale=1.0000
+[2025-08-02 00:27:49] [INFO]  train | epoch 012:     273 /   357  global_step=4200, loss=1.1793, nll_loss=0.1813, kd_loss=0.9067, accuracy=0.9459, micro_step_time=0.2796, step_time=0.5622, t2s_ce_loss=0.0449, t2s_acc=0.9966, max_t2s_prob=0.9962, t2s_kd_loss=0.2914, s2t_kd_loss=0.5703, s2t_acc=0.6471, kq_loss=0.6353, lr=1.8165e-04, projector_lr=3.6323e-04, scale=1.0000
+[2025-08-02 00:28:17] [INFO]  train | epoch 012:     323 /   357  global_step=4250, loss=1.1375, nll_loss=0.1846, kd_loss=0.9032, accuracy=0.9459, micro_step_time=0.2795, step_time=0.5621, t2s_ce_loss=0.0287, t2s_acc=0.9958, max_t2s_prob=0.9957, t2s_kd_loss=0.2962, s2t_kd_loss=0.5783, s2t_acc=0.6368, kq_loss=0.5936, lr=1.7638e-04, projector_lr=3.5269e-04, scale=1.0000
+[2025-08-02 00:28:36] [INFO]  End of epoch 12
+[2025-08-02 00:28:36] [INFO]  train | epoch 012 | loss 1.1376 | nll_loss 0.1769 | kd_loss 0.8843
+[2025-08-02 00:28:36] [INFO]  Evaluating before saving model...
+[2025-08-02 00:28:36] [INFO]  Evaluating on dev set with 4 GPU(s)
+[2025-08-02 00:29:07] [INFO]  eval_results in run@1: {'exact_match': 3.5, 'rougeL': 25.841}
+[2025-08-02 00:29:36] [INFO]  eval_results in run@2: {'exact_match': 3.5, 'rougeL': 26.0317}
+[2025-08-02 00:30:09] [INFO]  eval_results in run@3: {'exact_match': 3.5, 'rougeL': 25.7312}
+[2025-08-02 00:30:09] [INFO]  dev | {'loss': 6.619962, 'token_num': 75795, 'token_acc': 0.425846, 'top1_prob': 0.83805} | {'exact_match': 3.5, 'rougeL': 25.868}
+[2025-08-02 00:30:09] [INFO]  Evaluating on test set with 4 GPU(s)
+[2025-08-02 00:30:36] [INFO]  eval_results in run@1: {'exact_match': 2.0, 'rougeL': 22.811}
+[2025-08-02 00:30:36] [INFO]  test | {'loss': 6.883833, 'token_num': 42990, 'token_acc': 0.405234, 'top1_prob': 0.832194} | {'exact_match': 2.0, 'rougeL': 22.811}
+[2025-08-02 00:30:36] [INFO]  Saving tokenizer...
+[2025-08-02 00:30:36] [INFO]  Saving model...
+[2025-08-02 00:30:36] [INFO]  Saving projector...
+[2025-08-02 00:30:36] [INFO]  Model has been saved to /home/set56/rds/hpc-work/DSKD/outputs/gpt2/gpt2-base/dskd_with_cma_plus_kq_matching/criterion=dskd_with_cma_plus_kq_matching__gan-skewed_reverse_kl-bf16__teacher=Qwen1.5-1.8B__kd^rate=0.5__kd^temp=2.0__epoch=20__bsz=4x2x4=32__lr=0.0005__proj^lr=0.001/epoch12_step4284_loss6.6200_rougel25.8680
+[2025-08-02 00:30:36] [INFO]  Start iterations of epoch 13
+[2025-08-02 00:30:45] [INFO]  train | epoch 013:      16 /   357  global_step=4300, loss=1.1406, nll_loss=0.1602, kd_loss=0.8630, accuracy=0.9518, micro_step_time=0.2796, step_time=0.5622, t2s_ce_loss=0.0196, t2s_acc=0.9968, max_t2s_prob=0.9962, t2s_kd_loss=0.2767, s2t_kd_loss=0.5668, s2t_acc=0.6452, kq_loss=0.6289, lr=1.7114e-04, projector_lr=3.4221e-04, scale=1.0000
+[2025-08-02 00:31:14] [INFO]  train | epoch 013:      66 /   357  global_step=4350, loss=1.1045, nll_loss=0.1222, kd_loss=0.8276, accuracy=0.9626, micro_step_time=0.2795, step_time=0.5621, t2s_ce_loss=0.0185, t2s_acc=0.9975, max_t2s_prob=0.9968, t2s_kd_loss=0.2434, s2t_kd_loss=0.5657, s2t_acc=0.6511, kq_loss=0.6295, lr=1.6594e-04, projector_lr=3.3182e-04, scale=1.0000
+[2025-08-02 00:31:42] [INFO]  train | epoch 013:     116 /   357  global_step=4400, loss=1.1686, nll_loss=0.1241, kd_loss=0.8440, accuracy=0.9624, micro_step_time=0.2796, step_time=0.5622, t2s_ce_loss=0.0399, t2s_acc=0.9969, max_t2s_prob=0.9964, t2s_kd_loss=0.2377, s2t_kd_loss=0.5664, s2t_acc=0.6542, kq_loss=0.6846, lr=1.6078e-04, projector_lr=3.2150e-04, scale=1.0000
+[2025-08-02 00:32:10] [INFO]  train | epoch 013:     166 /   357  global_step=4450, loss=1.1428, nll_loss=0.1223, kd_loss=0.8251, accuracy=0.9631, micro_step_time=0.2794, step_time=0.5619, t2s_ce_loss=0.0211, t2s_acc=0.9973, max_t2s_prob=0.9966, t2s_kd_loss=0.2397, s2t_kd_loss=0.5644, s2t_acc=0.6555, kq_loss=0.6691, lr=1.5567e-04, projector_lr=3.1127e-04, scale=1.0000
+[2025-08-02 00:32:38] [INFO]  train | epoch 013:     216 /   357  global_step=4500, loss=1.1392, nll_loss=0.1218, kd_loss=0.8358, accuracy=0.9625, micro_step_time=0.2795, step_time=0.5621, t2s_ce_loss=0.0259, t2s_acc=0.9971, max_t2s_prob=0.9961, t2s_kd_loss=0.2394, s2t_kd_loss=0.5705, s2t_acc=0.6509, kq_loss=0.6603, lr=1.5060e-04, projector_lr=3.0113e-04, scale=1.0000
+[2025-08-02 00:33:06] [INFO]  train | epoch 013:     266 /   357  global_step=4550, loss=1.1244, nll_loss=0.1322, kd_loss=0.8331, accuracy=0.9594, micro_step_time=0.2795, step_time=0.5621, t2s_ce_loss=0.0176, t2s_acc=0.9971, max_t2s_prob=0.9962, t2s_kd_loss=0.2484, s2t_kd_loss=0.5671, s2t_acc=0.6412, kq_loss=0.6417, lr=1.4558e-04, projector_lr=2.9109e-04, scale=1.0000
+[2025-08-02 00:33:34] [INFO]  train | epoch 013:     316 /   357  global_step=4600, loss=1.1429, nll_loss=0.1238, kd_loss=0.8262, accuracy=0.9622, micro_step_time=0.2794, step_time=0.5618, t2s_ce_loss=0.0210, t2s_acc=0.9972, max_t2s_prob=0.9962, t2s_kd_loss=0.2398, s2t_kd_loss=0.5654, s2t_acc=0.6554, kq_loss=0.6679, lr=1.4061e-04, projector_lr=2.8115e-04, scale=1.0000
+[2025-08-02 00:33:57] [INFO]  End of epoch 13
+[2025-08-02 00:33:57] [INFO]  train | epoch 013 | loss 1.1153 | nll_loss 0.1270 | kd_loss 0.8200
+[2025-08-02 00:33:57] [INFO]  Evaluating before saving model...
+[2025-08-02 00:33:57] [INFO]  Evaluating on dev set with 4 GPU(s)
+[2025-08-02 00:34:29] [INFO]  eval_results in run@1: {'exact_match': 3.7, 'rougeL': 26.0479}
+[2025-08-02 00:35:01] [INFO]  eval_results in run@2: {'exact_match': 3.5, 'rougeL': 25.5394}
+[2025-08-02 00:35:33] [INFO]  eval_results in run@3: {'exact_match': 3.5, 'rougeL': 25.3015}
+[2025-08-02 00:35:33] [INFO]  dev | {'loss': 6.782083, 'token_num': 75795, 'token_acc': 0.426044, 'top1_prob': 0.844383} | {'exact_match': 3.5667, 'rougeL': 25.6296}
+[2025-08-02 00:35:33] [INFO]  Evaluating on test set with 4 GPU(s)
+[2025-08-02 00:36:04] [INFO]  eval_results in run@1: {'exact_match': 2.0, 'rougeL': 23.7139}
+[2025-08-02 00:36:04] [INFO]  test | {'loss': 7.06248, 'token_num': 42990, 'token_acc': 0.406234, 'top1_prob': 0.838148} | {'exact_match': 2.0, 'rougeL': 23.7139}
+[2025-08-02 00:36:04] [INFO]  Saving tokenizer...
+[2025-08-02 00:36:04] [INFO]  Saving model...
+[2025-08-02 00:36:04] [INFO]  Saving projector...
+[2025-08-02 00:36:05] [INFO]  Model has been saved to /home/set56/rds/hpc-work/DSKD/outputs/gpt2/gpt2-base/dskd_with_cma_plus_kq_matching/criterion=dskd_with_cma_plus_kq_matching__gan-skewed_reverse_kl-bf16__teacher=Qwen1.5-1.8B__kd^rate=0.5__kd^temp=2.0__epoch=20__bsz=4x2x4=32__lr=0.0005__proj^lr=0.001/epoch13_step4641_loss6.7821_rougel25.6296
+[2025-08-02 00:36:05] [INFO]  Start iterations of epoch 14
+[2025-08-02 00:36:10] [INFO]  train | epoch 014:       9 /   357  global_step=4650, loss=1.1681, nll_loss=0.1186, kd_loss=0.8159, accuracy=0.9636, micro_step_time=0.2794, step_time=0.5619, t2s_ce_loss=0.0189, t2s_acc=0.9975, max_t2s_prob=0.9968, t2s_kd_loss=0.2340, s2t_kd_loss=0.5630, s2t_acc=0.6514, kq_loss=0.7008, lr=1.3569e-04, projector_lr=2.7132e-04, scale=1.0000
+[2025-08-02 00:36:38] [INFO]  train | epoch 014:      59 /   357  global_step=4700, loss=1.1268, nll_loss=0.0869, kd_loss=0.7697, accuracy=0.9727, micro_step_time=0.2794, step_time=0.5619, t2s_ce_loss=0.0094, t2s_acc=0.9987, max_t2s_prob=0.9972, t2s_kd_loss=0.2018, s2t_kd_loss=0.5585, s2t_acc=0.6630, kq_loss=0.6985, lr=1.3083e-04, projector_lr=2.6159e-04, scale=1.0000
+[2025-08-02 00:37:06] [INFO]  train | epoch 014:     109 /   357  global_step=4750, loss=1.1360, nll_loss=0.0906, kd_loss=0.7780, accuracy=0.9719, micro_step_time=0.2794, step_time=0.5619, t2s_ce_loss=0.0108, t2s_acc=0.9986, max_t2s_prob=0.9973, t2s_kd_loss=0.2057, s2t_kd_loss=0.5615, s2t_acc=0.6581, kq_loss=0.7017, lr=1.2603e-04, projector_lr=2.5198e-04, scale=1.0000
+[2025-08-02 00:37:34] [INFO]  train | epoch 014:     159 /   357  global_step=4800, loss=1.1638, nll_loss=0.0891, kd_loss=0.7763, accuracy=0.9730, micro_step_time=0.2794, step_time=0.5618, t2s_ce_loss=0.0139, t2s_acc=0.9984, max_t2s_prob=0.9971, t2s_kd_loss=0.2015, s2t_kd_loss=0.5609, s2t_acc=0.6567, kq_loss=0.7311, lr=1.2128e-04, projector_lr=2.4249e-04, scale=1.0000
+[2025-08-02 00:38:02] [INFO]  train | epoch 014:     209 /   357  global_step=4850, loss=1.1090, nll_loss=0.0958, kd_loss=0.7875, accuracy=0.9704, micro_step_time=0.2794, step_time=0.5618, t2s_ce_loss=0.0271, t2s_acc=0.9983, max_t2s_prob=0.9971, t2s_kd_loss=0.2078, s2t_kd_loss=0.5526, s2t_acc=0.6609, kq_loss=0.6674, lr=1.1660e-04, projector_lr=2.3313e-04, scale=1.0000
+[2025-08-02 00:38:30] [INFO]  train | epoch 014:     259 /   357  global_step=4900, loss=1.1176, nll_loss=0.0965, kd_loss=0.7943, accuracy=0.9703, micro_step_time=0.2793, step_time=0.5617, t2s_ce_loss=0.0290, t2s_acc=0.9972, max_t2s_prob=0.9970, t2s_kd_loss=0.2100, s2t_kd_loss=0.5553, s2t_acc=0.6511, kq_loss=0.6722, lr=1.1199e-04, projector_lr=2.2390e-04, scale=1.0000
+[2025-08-02 00:38:58] [INFO]  train | epoch 014:     309 /   357  global_step=4950, loss=1.1286, nll_loss=0.0974, kd_loss=0.7896, accuracy=0.9708, micro_step_time=0.2793, step_time=0.5617, t2s_ce_loss=0.0195, t2s_acc=0.9975, max_t2s_prob=0.9964, t2s_kd_loss=0.2067, s2t_kd_loss=0.5633, s2t_acc=0.6589, kq_loss=0.6851, lr=1.0744e-04, projector_lr=2.1479e-04, scale=1.0000
+[2025-08-02 00:39:25] [INFO]  End of epoch 14
+[2025-08-02 00:39:25] [INFO]  train | epoch 014 | loss 1.1134 | nll_loss 0.0945 | kd_loss 0.7719
+[2025-08-02 00:39:25] [INFO]  Evaluating before saving model...
+[2025-08-02 00:39:25] [INFO]  Evaluating on dev set with 4 GPU(s)
+[2025-08-02 00:39:55] [INFO]  eval_results in run@1: {'exact_match': 3.5, 'rougeL': 25.9999}
+[2025-08-02 00:40:26] [INFO]  eval_results in run@2: {'exact_match': 3.5, 'rougeL': 25.4876}
+[2025-08-02 00:40:56] [INFO]  eval_results in run@3: {'exact_match': 3.4, 'rougeL': 25.5164}
+[2025-08-02 00:40:56] [INFO]  dev | {'loss': 6.95096, 'token_num': 75795, 'token_acc': 0.427363, 'top1_prob': 0.849449} | {'exact_match': 3.4667, 'rougeL': 25.668}
+[2025-08-02 00:40:56] [INFO]  Evaluating on test set with 4 GPU(s)
+[2025-08-02 00:41:28] [INFO]  eval_results in run@1: {'exact_match': 2.2, 'rougeL': 23.8962}
+[2025-08-02 00:41:28] [INFO]  test | {'loss': 7.241126, 'token_num': 42990, 'token_acc': 0.409281, 'top1_prob': 0.845592} | {'exact_match': 2.2, 'rougeL': 23.8962}
+[2025-08-02 00:41:28] [INFO]  Saving tokenizer...
+[2025-08-02 00:41:28] [INFO]  Saving model...
+[2025-08-02 00:41:28] [INFO]  Saving projector...
+[2025-08-02 00:41:28] [INFO]  Model has been saved to /home/set56/rds/hpc-work/DSKD/outputs/gpt2/gpt2-base/dskd_with_cma_plus_kq_matching/criterion=dskd_with_cma_plus_kq_matching__gan-skewed_reverse_kl-bf16__teacher=Qwen1.5-1.8B__kd^rate=0.5__kd^temp=2.0__epoch=20__bsz=4x2x4=32__lr=0.0005__proj^lr=0.001/epoch14_step4998_loss6.9510_rougel25.6680
+[2025-08-02 00:41:28] [INFO]  Start iterations of epoch 15
+[2025-08-02 00:41:29] [INFO]  train | epoch 015:       2 /   357  global_step=5000, loss=1.1405, nll_loss=0.0907, kd_loss=0.7789, accuracy=0.9716, micro_step_time=0.2795, step_time=0.5621, t2s_ce_loss=0.0161, t2s_acc=0.9978, max_t2s_prob=0.9962, t2s_kd_loss=0.2050, s2t_kd_loss=0.5579, s2t_acc=0.6523, kq_loss=0.7057, lr=1.0296e-04, projector_lr=2.0583e-04, scale=1.0000
+[2025-08-02 00:41:58] [INFO]  train | epoch 015:      52 /   357  global_step=5050, loss=1.1323, nll_loss=0.0650, kd_loss=0.7410, accuracy=0.9800, micro_step_time=0.2794, step_time=0.5619, t2s_ce_loss=0.0079, t2s_acc=0.9992, max_t2s_prob=0.9976, t2s_kd_loss=0.1768, s2t_kd_loss=0.5563, s2t_acc=0.6612, kq_loss=0.7293, lr=9.8545e-05, projector_lr=1.9701e-04, scale=1.0000
+[2025-08-02 00:42:26] [INFO]  train | epoch 015:     102 /   357  global_step=5100, loss=1.1287, nll_loss=0.0699, kd_loss=0.7329, accuracy=0.9781, micro_step_time=0.2795, step_time=0.5619, t2s_ce_loss=0.0075, t2s_acc=0.9990, max_t2s_prob=0.9977, t2s_kd_loss=0.1775, s2t_kd_loss=0.5478, s2t_acc=0.6689, kq_loss=0.7273, lr=9.4209e-05, projector_lr=1.8834e-04, scale=1.0000
+[2025-08-02 00:42:54] [INFO]  train | epoch 015:     152 /   357  global_step=5150, loss=1.1535, nll_loss=0.0676, kd_loss=0.7542, accuracy=0.9790, micro_step_time=0.2794, step_time=0.5618, t2s_ce_loss=0.0250, t2s_acc=0.9985, max_t2s_prob=0.9972, t2s_kd_loss=0.1778, s2t_kd_loss=0.5514, s2t_acc=0.6597, kq_loss=0.7426, lr=8.9948e-05, projector_lr=1.7981e-04, scale=1.0000
+[2025-08-02 00:43:22] [INFO]  train | epoch 015:     202 /   357  global_step=5200, loss=1.0991, nll_loss=0.0691, kd_loss=0.7399, accuracy=0.9782, micro_step_time=0.2793, step_time=0.5617, t2s_ce_loss=0.0093, t2s_acc=0.9988, max_t2s_prob=0.9973, t2s_kd_loss=0.1794, s2t_kd_loss=0.5512, s2t_acc=0.6608, kq_loss=0.6946, lr=8.5764e-05, projector_lr=1.7144e-04, scale=1.0000
+[2025-08-02 00:43:50] [INFO]  train | epoch 015:     252 /   357  global_step=5250, loss=1.1633, nll_loss=0.0697, kd_loss=0.7531, accuracy=0.9784, micro_step_time=0.2793, step_time=0.5617, t2s_ce_loss=0.0244, t2s_acc=0.9983, max_t2s_prob=0.9973, t2s_kd_loss=0.1763, s2t_kd_loss=0.5523, s2t_acc=0.6602, kq_loss=0.7519, lr=8.1660e-05, projector_lr=1.6324e-04, scale=1.0000
+[2025-08-02 00:44:18] [INFO]  train | epoch 015:     302 /   357  global_step=5300, loss=1.1660, nll_loss=0.0703, kd_loss=0.7431, accuracy=0.9780, micro_step_time=0.2793, step_time=0.5616, t2s_ce_loss=0.0139, t2s_acc=0.9984, max_t2s_prob=0.9970, t2s_kd_loss=0.1789, s2t_kd_loss=0.5503, s2t_acc=0.6632, kq_loss=0.7593, lr=7.7637e-05, projector_lr=1.5519e-04, scale=1.0000
+[2025-08-02 00:44:46] [INFO]  train | epoch 015:     352 /   357  global_step=5350, loss=1.1357, nll_loss=0.0699, kd_loss=0.7520, accuracy=0.9785, micro_step_time=0.2793, step_time=0.5617, t2s_ce_loss=0.0145, t2s_acc=0.9983, max_t2s_prob=0.9967, t2s_kd_loss=0.1785, s2t_kd_loss=0.5589, s2t_acc=0.6595, kq_loss=0.7248, lr=7.3698e-05, projector_lr=1.4731e-04, scale=1.0000
+[2025-08-02 00:44:49] [INFO]  End of epoch 15
+[2025-08-02 00:44:49] [INFO]  train | epoch 015 | loss 1.2772 | nll_loss 0.0801 | kd_loss 0.8397
+[2025-08-02 00:44:49] [INFO]  Evaluating before saving model...
+[2025-08-02 00:44:49] [INFO]  Evaluating on dev set with 4 GPU(s)
+[2025-08-02 00:45:20] [INFO]  eval_results in run@1: {'exact_match': 3.6, 'rougeL': 25.551}
+[2025-08-02 00:45:50] [INFO]  eval_results in run@2: {'exact_match': 3.5, 'rougeL': 25.8145}
+[2025-08-02 00:46:22] [INFO]  eval_results in run@3: {'exact_match': 3.3, 'rougeL': 25.6097}
+[2025-08-02 00:46:22] [INFO]  dev | {'loss': 7.069173, 'token_num': 75795, 'token_acc': 0.427838, 'top1_prob': 0.855782} | {'exact_match': 3.4667, 'rougeL': 25.6584}
+[2025-08-02 00:46:22] [INFO]  Evaluating on test set with 4 GPU(s)
+[2025-08-02 00:46:52] [INFO]  eval_results in run@1: {'exact_match': 2.0, 'rougeL': 24.5236}
+[2025-08-02 00:46:52] [INFO]  test | {'loss': 7.360223, 'token_num': 42990, 'token_acc': 0.409258, 'top1_prob': 0.850058} | {'exact_match': 2.0, 'rougeL': 24.5236}
+[2025-08-02 00:46:52] [INFO]  Saving tokenizer...
+[2025-08-02 00:46:52] [INFO]  Saving model...
+[2025-08-02 00:46:53] [INFO]  Saving projector...
+[2025-08-02 00:46:53] [INFO]  Model has been saved to /home/set56/rds/hpc-work/DSKD/outputs/gpt2/gpt2-base/dskd_with_cma_plus_kq_matching/criterion=dskd_with_cma_plus_kq_matching__gan-skewed_reverse_kl-bf16__teacher=Qwen1.5-1.8B__kd^rate=0.5__kd^temp=2.0__epoch=20__bsz=4x2x4=32__lr=0.0005__proj^lr=0.001/epoch15_step5355_loss7.0692_rougel25.6584
+[2025-08-02 00:46:53] [INFO]  Start iterations of epoch 16
+[2025-08-02 00:47:18] [INFO]  train | epoch 016:      45 /   357  global_step=5400, loss=1.1330, nll_loss=0.0570, kd_loss=0.7153, accuracy=0.9824, micro_step_time=0.2796, step_time=0.5622, t2s_ce_loss=0.0093, t2s_acc=0.9992, max_t2s_prob=0.9979, t2s_kd_loss=0.1605, s2t_kd_loss=0.5455, s2t_acc=0.6649, kq_loss=0.7469, lr=6.9844e-05, projector_lr=1.3960e-04, scale=1.0000
+[2025-08-02 00:47:46] [INFO]  train | epoch 016:      95 /   357  global_step=5450, loss=1.1376, nll_loss=0.0531, kd_loss=0.7119, accuracy=0.9836, micro_step_time=0.2795, step_time=0.5621, t2s_ce_loss=0.0060, t2s_acc=0.9992, max_t2s_prob=0.9978, t2s_kd_loss=0.1577, s2t_kd_loss=0.5482, s2t_acc=0.6680, kq_loss=0.7551, lr=6.6077e-05, projector_lr=1.3207e-04, scale=1.0000
+[2025-08-02 00:48:14] [INFO]  train | epoch 016:     145 /   357  global_step=5500, loss=1.1602, nll_loss=0.0542, kd_loss=0.7123, accuracy=0.9831, micro_step_time=0.2794, step_time=0.5617, t2s_ce_loss=0.0061, t2s_acc=0.9995, max_t2s_prob=0.9979, t2s_kd_loss=0.1587, s2t_kd_loss=0.5475, s2t_acc=0.6633, kq_loss=0.7769, lr=6.2400e-05, projector_lr=1.2471e-04, scale=1.0000
+[2025-08-02 00:48:43] [INFO]  train | epoch 016:     195 /   357  global_step=5550, loss=1.1262, nll_loss=0.0568, kd_loss=0.7354, accuracy=0.9821, micro_step_time=0.2794, step_time=0.5618, t2s_ce_loss=0.0204, t2s_acc=0.9990, max_t2s_prob=0.9974, t2s_kd_loss=0.1625, s2t_kd_loss=0.5524, s2t_acc=0.6665, kq_loss=0.7301, lr=5.8813e-05, projector_lr=1.1754e-04, scale=1.0000
+[2025-08-02 00:49:11] [INFO]  train | epoch 016:     245 /   357  global_step=5600, loss=1.0932, nll_loss=0.0559, kd_loss=0.7144, accuracy=0.9830, micro_step_time=0.2793, step_time=0.5616, t2s_ce_loss=0.0056, t2s_acc=0.9993, max_t2s_prob=0.9973, t2s_kd_loss=0.1633, s2t_kd_loss=0.5456, s2t_acc=0.6657, kq_loss=0.7080, lr=5.5319e-05, projector_lr=1.1055e-04, scale=1.0000
+[2025-08-02 00:49:39] [INFO]  train | epoch 016:     295 /   357  global_step=5650, loss=1.1381, nll_loss=0.0556, kd_loss=0.7240, accuracy=0.9828, micro_step_time=0.2794, step_time=0.5618, t2s_ce_loss=0.0188, t2s_acc=0.9990, max_t2s_prob=0.9972, t2s_kd_loss=0.1611, s2t_kd_loss=0.5441, s2t_acc=0.6617, kq_loss=0.7483, lr=5.1919e-05, projector_lr=1.0375e-04, scale=1.0000
+[2025-08-02 00:50:07] [INFO]  train | epoch 016:     345 /   357  global_step=5700, loss=1.1868, nll_loss=0.0542, kd_loss=0.7158, accuracy=0.9831, micro_step_time=0.2794, step_time=0.5618, t2s_ce_loss=0.0093, t2s_acc=0.9988, max_t2s_prob=0.9970, t2s_kd_loss=0.1571, s2t_kd_loss=0.5494, s2t_acc=0.6707, kq_loss=0.8018, lr=4.8615e-05, projector_lr=9.7139e-05, scale=1.0000
+[2025-08-02 00:50:14] [INFO]  End of epoch 16
+[2025-08-02 00:50:14] [INFO]  train | epoch 016 | loss 1.1170 | nll_loss 0.0542 | kd_loss 0.7044
+[2025-08-02 00:50:14] [INFO]  Evaluating before saving model...
+[2025-08-02 00:50:14] [INFO]  Evaluating on dev set with 4 GPU(s)
+[2025-08-02 00:50:46] [INFO]  eval_results in run@1: {'exact_match': 3.7, 'rougeL': 25.9912}
+[2025-08-02 00:51:17] [INFO]  eval_results in run@2: {'exact_match': 3.5, 'rougeL': 25.8529}
+[2025-08-02 00:51:49] [INFO]  eval_results in run@3: {'exact_match': 3.5, 'rougeL': 25.6142}
+[2025-08-02 00:51:49] [INFO]  dev | {'loss': 7.133347, 'token_num': 75795, 'token_acc': 0.428142, 'top1_prob': 0.855782} | {'exact_match': 3.5667, 'rougeL': 25.8194}
+[2025-08-02 00:51:49] [INFO]  Evaluating on test set with 4 GPU(s)
+[2025-08-02 00:52:18] [INFO]  eval_results in run@1: {'exact_match': 2.4, 'rougeL': 24.626}
+[2025-08-02 00:52:18] [INFO]  test | {'loss': 7.419772, 'token_num': 42990, 'token_acc': 0.409746, 'top1_prob': 0.850058} | {'exact_match': 2.4, 'rougeL': 24.626}
+[2025-08-02 00:52:18] [INFO]  Saving tokenizer...
+[2025-08-02 00:52:18] [INFO]  Saving model...
+[2025-08-02 00:52:19] [INFO]  Saving projector...
+[2025-08-02 00:52:19] [INFO]  Model has been saved to /home/set56/rds/hpc-work/DSKD/outputs/gpt2/gpt2-base/dskd_with_cma_plus_kq_matching/criterion=dskd_with_cma_plus_kq_matching__gan-skewed_reverse_kl-bf16__teacher=Qwen1.5-1.8B__kd^rate=0.5__kd^temp=2.0__epoch=20__bsz=4x2x4=32__lr=0.0005__proj^lr=0.001/epoch16_step5712_loss7.1333_rougel25.8194
+[2025-08-02 00:52:19] [INFO]  Start iterations of epoch 17
+[2025-08-02 00:52:40] [INFO]  train | epoch 017:      38 /   357  global_step=5750, loss=1.1132, nll_loss=0.0466, kd_loss=0.7113, accuracy=0.9854, micro_step_time=0.2795, step_time=0.5621, t2s_ce_loss=0.0143, t2s_acc=0.9994, max_t2s_prob=0.9981, t2s_kd_loss=0.1509, s2t_kd_loss=0.5461, s2t_acc=0.6677, kq_loss=0.7342, lr=4.5408e-05, projector_lr=9.0725e-05, scale=1.0000
+[2025-08-02 00:53:08] [INFO]  train | epoch 017:      88 /   357  global_step=5800, loss=1.1250, nll_loss=0.0443, kd_loss=0.6906, accuracy=0.9866, micro_step_time=0.2795, step_time=0.5619, t2s_ce_loss=0.0045, t2s_acc=0.9996, max_t2s_prob=0.9981, t2s_kd_loss=0.1473, s2t_kd_loss=0.5388, s2t_acc=0.6677, kq_loss=0.7576, lr=4.2301e-05, projector_lr=8.4510e-05, scale=1.0000
+[2025-08-02 00:53:36] [INFO]  train | epoch 017:     138 /   357  global_step=5850, loss=1.1275, nll_loss=0.0485, kd_loss=0.6960, accuracy=0.9851, micro_step_time=0.2794, step_time=0.5619, t2s_ce_loss=0.0049, t2s_acc=0.9996, max_t2s_prob=0.9977, t2s_kd_loss=0.1505, s2t_kd_loss=0.5407, s2t_acc=0.6658, kq_loss=0.7552, lr=3.9294e-05, projector_lr=7.8495e-05, scale=1.0000
+[2025-08-02 00:54:04] [INFO]  train | epoch 017:     188 /   357  global_step=5900, loss=1.0965, nll_loss=0.0457, kd_loss=0.6993, accuracy=0.9865, micro_step_time=0.2793, step_time=0.5617, t2s_ce_loss=0.0111, t2s_acc=0.9996, max_t2s_prob=0.9977, t2s_kd_loss=0.1474, s2t_kd_loss=0.5408, s2t_acc=0.6681, kq_loss=0.7240, lr=3.6389e-05, projector_lr=7.2684e-05, scale=1.0000
+[2025-08-02 00:54:33] [INFO]  train | epoch 017:     238 /   357  global_step=5950, loss=1.1491, nll_loss=0.0441, kd_loss=0.6987, accuracy=0.9863, micro_step_time=0.2794, step_time=0.5619, t2s_ce_loss=0.0045, t2s_acc=0.9996, max_t2s_prob=0.9975, t2s_kd_loss=0.1464, s2t_kd_loss=0.5478, s2t_acc=0.6695, kq_loss=0.7777, lr=3.3587e-05, projector_lr=6.7081e-05, scale=1.0000
+[2025-08-02 00:55:01] [INFO]  train | epoch 017:     288 /   357  global_step=6000, loss=1.1756, nll_loss=0.0466, kd_loss=0.6936, accuracy=0.9857, micro_step_time=0.2793, step_time=0.5617, t2s_ce_loss=0.0056, t2s_acc=0.9995, max_t2s_prob=0.9976, t2s_kd_loss=0.1494, s2t_kd_loss=0.5385, s2t_acc=0.6623, kq_loss=0.8056, lr=3.0890e-05, projector_lr=6.1686e-05, scale=1.0000
+[2025-08-02 00:55:29] [INFO]  train | epoch 017:     338 /   357  global_step=6050, loss=1.1813, nll_loss=0.0475, kd_loss=0.7062, accuracy=0.9856, micro_step_time=0.2794, step_time=0.5617, t2s_ce_loss=0.0051, t2s_acc=0.9994, max_t2s_prob=0.9975, t2s_kd_loss=0.1483, s2t_kd_loss=0.5528, s2t_acc=0.6702, kq_loss=0.8044, lr=2.8299e-05, projector_lr=5.6504e-05, scale=1.0000
+[2025-08-02 00:55:39] [INFO]  End of epoch 17
+[2025-08-02 00:55:39] [INFO]  train | epoch 017 | loss 1.1160 | nll_loss 0.0453 | kd_loss 0.6857
+[2025-08-02 00:55:39] [INFO]  Evaluating before saving model...
+[2025-08-02 00:55:39] [INFO]  Evaluating on dev set with 4 GPU(s)
+[2025-08-02 00:56:12] [INFO]  eval_results in run@1: {'exact_match': 3.4, 'rougeL': 25.9539}
+[2025-08-02 00:56:43] [INFO]  eval_results in run@2: {'exact_match': 3.4, 'rougeL': 25.6513}
+[2025-08-02 00:57:15] [INFO]  eval_results in run@3: {'exact_match': 3.6, 'rougeL': 25.8247}
+[2025-08-02 00:57:15] [INFO]  dev | {'loss': 7.19752, 'token_num': 75795, 'token_acc': 0.427799, 'top1_prob': 0.858315} | {'exact_match': 3.4667, 'rougeL': 25.81}
+[2025-08-02 00:57:15] [INFO]  Evaluating on test set with 4 GPU(s)
+[2025-08-02 00:57:46] [INFO]  eval_results in run@1: {'exact_match': 2.2, 'rougeL': 24.2057}
+[2025-08-02 00:57:46] [INFO]  test | {'loss': 7.455501, 'token_num': 42990, 'token_acc': 0.409491, 'top1_prob': 0.851547} | {'exact_match': 2.2, 'rougeL': 24.2057}
+[2025-08-02 00:57:46] [INFO]  Saving tokenizer...
+[2025-08-02 00:57:46] [INFO]  Saving model...
+[2025-08-02 00:57:46] [INFO]  Saving projector...
+[2025-08-02 00:57:46] [INFO]  Model has been saved to /home/set56/rds/hpc-work/DSKD/outputs/gpt2/gpt2-base/dskd_with_cma_plus_kq_matching/criterion=dskd_with_cma_plus_kq_matching__gan-skewed_reverse_kl-bf16__teacher=Qwen1.5-1.8B__kd^rate=0.5__kd^temp=2.0__epoch=20__bsz=4x2x4=32__lr=0.0005__proj^lr=0.001/epoch17_step6069_loss7.1975_rougel25.8100
+[2025-08-02 00:57:46] [INFO]  Start iterations of epoch 18
+[2025-08-02 00:58:04] [INFO]  train | epoch 018:      31 /   357  global_step=6100, loss=1.1338, nll_loss=0.0442, kd_loss=0.6893, accuracy=0.9864, micro_step_time=0.2795, step_time=0.5621, t2s_ce_loss=0.0047, t2s_acc=0.9996, max_t2s_prob=0.9975, t2s_kd_loss=0.1460, s2t_kd_loss=0.5385, s2t_acc=0.6697, kq_loss=0.7670, lr=2.5816e-05, projector_lr=5.1537e-05, scale=1.0000
+[2025-08-02 00:58:32] [INFO]  train | epoch 018:      81 /   357  global_step=6150, loss=1.1793, nll_loss=0.0396, kd_loss=0.6867, accuracy=0.9876, micro_step_time=0.2794, step_time=0.5619, t2s_ce_loss=0.0038, t2s_acc=0.9998, max_t2s_prob=0.9982, t2s_kd_loss=0.1398, s2t_kd_loss=0.5431, s2t_acc=0.6677, kq_loss=0.8162, lr=2.3441e-05, projector_lr=4.6787e-05, scale=1.0000
+[2025-08-02 00:59:00] [INFO]  train | epoch 018:     131 /   357  global_step=6200, loss=1.1503, nll_loss=0.0385, kd_loss=0.6861, accuracy=0.9882, micro_step_time=0.2795, step_time=0.5621, t2s_ce_loss=0.0062, t2s_acc=0.9995, max_t2s_prob=0.9977, t2s_kd_loss=0.1368, s2t_kd_loss=0.5430, s2t_acc=0.6748, kq_loss=0.7880, lr=2.1176e-05, projector_lr=4.2256e-05, scale=1.0000
+[2025-08-02 00:59:28] [INFO]  train | epoch 018:     181 /   357  global_step=6250, loss=1.1563, nll_loss=0.0378, kd_loss=0.6869, accuracy=0.9883, micro_step_time=0.2795, step_time=0.5620, t2s_ce_loss=0.0047, t2s_acc=0.9998, max_t2s_prob=0.9978, t2s_kd_loss=0.1355, s2t_kd_loss=0.5468, s2t_acc=0.6736, kq_loss=0.7939, lr=1.9021e-05, projector_lr=3.7946e-05, scale=1.0000
+[2025-08-02 00:59:56] [INFO]  train | epoch 018:     231 /   357  global_step=6300, loss=1.1319, nll_loss=0.0422, kd_loss=0.6893, accuracy=0.9871, micro_step_time=0.2794, step_time=0.5619, t2s_ce_loss=0.0040, t2s_acc=0.9997, max_t2s_prob=0.9976, t2s_kd_loss=0.1423, s2t_kd_loss=0.5429, s2t_acc=0.6669, kq_loss=0.7662, lr=1.6979e-05, projector_lr=3.3861e-05, scale=1.0000
+[2025-08-02 01:00:24] [INFO]  train | epoch 018:     281 /   357  global_step=6350, loss=1.1555, nll_loss=0.0418, kd_loss=0.6790, accuracy=0.9871, micro_step_time=0.2794, step_time=0.5617, t2s_ce_loss=0.0042, t2s_acc=0.9997, max_t2s_prob=0.9975, t2s_kd_loss=0.1418, s2t_kd_loss=0.5330, s2t_acc=0.6727, kq_loss=0.7951, lr=1.5049e-05, projector_lr=3.0000e-05, scale=1.0000
+[2025-08-02 01:00:52] [INFO]  train | epoch 018:     331 /   357  global_step=6400, loss=1.1080, nll_loss=0.0386, kd_loss=0.6898, accuracy=0.9884, micro_step_time=0.2794, step_time=0.5617, t2s_ce_loss=0.0070, t2s_acc=0.9997, max_t2s_prob=0.9971, t2s_kd_loss=0.1404, s2t_kd_loss=0.5424, s2t_acc=0.6680, kq_loss=0.7438, lr=1.3233e-05, projector_lr=2.6368e-05, scale=1.0000
+[2025-08-02 01:01:07] [INFO]  End of epoch 18
+[2025-08-02 01:01:07] [INFO]  train | epoch 018 | loss 1.1226 | nll_loss 0.0396 | kd_loss 0.6733
+[2025-08-02 01:01:07] [INFO]  Evaluating before saving model...
+[2025-08-02 01:01:07] [INFO]  Evaluating on dev set with 4 GPU(s)
+[2025-08-02 01:01:38] [INFO]  eval_results in run@1: {'exact_match': 3.5, 'rougeL': 25.6557}
+[2025-08-02 01:02:10] [INFO]  eval_results in run@2: {'exact_match': 3.1, 'rougeL': 25.958}
+[2025-08-02 01:02:41] [INFO]  eval_results in run@3: {'exact_match': 3.5, 'rougeL': 25.8029}
+[2025-08-02 01:02:41] [INFO]  dev | {'loss': 7.21103, 'token_num': 75795, 'token_acc': 0.428432, 'top1_prob': 0.85916} | {'exact_match': 3.3667, 'rougeL': 25.8055}
+[2025-08-02 01:02:41] [INFO]  Evaluating on test set with 4 GPU(s)
+[2025-08-02 01:03:12] [INFO]  eval_results in run@1: {'exact_match': 2.0, 'rougeL': 23.9448}
+[2025-08-02 01:03:12] [INFO]  test | {'loss': 7.50314, 'token_num': 42990, 'token_acc': 0.410305, 'top1_prob': 0.853036} | {'exact_match': 2.0, 'rougeL': 23.9448}
+[2025-08-02 01:03:12] [INFO]  Saving tokenizer...
+[2025-08-02 01:03:12] [INFO]  Saving model...
+[2025-08-02 01:03:12] [INFO]  Saving projector...
+[2025-08-02 01:03:12] [INFO]  Model has been saved to /home/set56/rds/hpc-work/DSKD/outputs/gpt2/gpt2-base/dskd_with_cma_plus_kq_matching/criterion=dskd_with_cma_plus_kq_matching__gan-skewed_reverse_kl-bf16__teacher=Qwen1.5-1.8B__kd^rate=0.5__kd^temp=2.0__epoch=20__bsz=4x2x4=32__lr=0.0005__proj^lr=0.001/epoch18_step6426_loss7.2110_rougel25.8055
+[2025-08-02 01:03:12] [INFO]  Start iterations of epoch 19
+[2025-08-02 01:03:26] [INFO]  train | epoch 019:      24 /   357  global_step=6450, loss=1.1192, nll_loss=0.0389, kd_loss=0.6916, accuracy=0.9878, micro_step_time=0.2795, step_time=0.5621, t2s_ce_loss=0.0100, t2s_acc=0.9995, max_t2s_prob=0.9973, t2s_kd_loss=0.1417, s2t_kd_loss=0.5398, s2t_acc=0.6677, kq_loss=0.7540, lr=1.1531e-05, projector_lr=2.2964e-05, scale=1.0000
+[2025-08-02 01:03:54] [INFO]  train | epoch 019:      74 /   357  global_step=6500, loss=1.1245, nll_loss=0.0375, kd_loss=0.6802, accuracy=0.9890, micro_step_time=0.2794, step_time=0.5618, t2s_ce_loss=0.0043, t2s_acc=0.9997, max_t2s_prob=0.9976, t2s_kd_loss=0.1369, s2t_kd_loss=0.5389, s2t_acc=0.6746, kq_loss=0.7657, lr=9.9450e-06, projector_lr=1.9792e-05, scale=1.0000
+[2025-08-02 01:04:22] [INFO]  train | epoch 019:     124 /   357  global_step=6550, loss=1.1260, nll_loss=0.0370, kd_loss=0.6821, accuracy=0.9884, micro_step_time=0.2793, step_time=0.5616, t2s_ce_loss=0.0040, t2s_acc=0.9998, max_t2s_prob=0.9976, t2s_kd_loss=0.1387, s2t_kd_loss=0.5394, s2t_acc=0.6684, kq_loss=0.7665, lr=8.4751e-06, projector_lr=1.6852e-05, scale=1.0000
+[2025-08-02 01:04:50] [INFO]  train | epoch 019:     174 /   357  global_step=6600, loss=1.1732, nll_loss=0.0360, kd_loss=0.6798, accuracy=0.9888, micro_step_time=0.2794, step_time=0.5618, t2s_ce_loss=0.0037, t2s_acc=0.9998, max_t2s_prob=0.9976, t2s_kd_loss=0.1366, s2t_kd_loss=0.5395, s2t_acc=0.6706, kq_loss=0.8153, lr=7.1221e-06, projector_lr=1.4146e-05, scale=1.0000
+[2025-08-02 01:05:18] [INFO]  train | epoch 019:     224 /   357  global_step=6650, loss=1.1402, nll_loss=0.0370, kd_loss=0.6768, accuracy=0.9887, micro_step_time=0.2794, step_time=0.5618, t2s_ce_loss=0.0032, t2s_acc=0.9998, max_t2s_prob=0.9978, t2s_kd_loss=0.1357, s2t_kd_loss=0.5379, s2t_acc=0.6725, kq_loss=0.7832, lr=5.8868e-06, projector_lr=1.1675e-05, scale=1.0000
+[2025-08-02 01:05:46] [INFO]  train | epoch 019:     274 /   357  global_step=6700, loss=1.1651, nll_loss=0.0357, kd_loss=0.6763, accuracy=0.9890, micro_step_time=0.2793, step_time=0.5617, t2s_ce_loss=0.0032, t2s_acc=0.9998, max_t2s_prob=0.9976, t2s_kd_loss=0.1353, s2t_kd_loss=0.5378, s2t_acc=0.6698, kq_loss=0.8091, lr=4.7695e-06, projector_lr=9.4400e-06, scale=1.0000
+[2025-08-02 01:06:14] [INFO]  train | epoch 019:     324 /   357  global_step=6750, loss=1.1379, nll_loss=0.0366, kd_loss=0.6830, accuracy=0.9888, micro_step_time=0.2793, step_time=0.5616, t2s_ce_loss=0.0068, t2s_acc=0.9997, max_t2s_prob=0.9975, t2s_kd_loss=0.1370, s2t_kd_loss=0.5391, s2t_acc=0.6702, kq_loss=0.7782, lr=3.7710e-06, projector_lr=7.4428e-06, scale=1.0000
+[2025-08-02 01:06:33] [INFO]  End of epoch 19
+[2025-08-02 01:06:33] [INFO]  train | epoch 019 | loss 1.1185 | nll_loss 0.0362 | kd_loss 0.6680
+[2025-08-02 01:06:33] [INFO]  Evaluating before saving model...
+[2025-08-02 01:06:33] [INFO]  Evaluating on dev set with 4 GPU(s)
+[2025-08-02 01:07:04] [INFO]  eval_results in run@1: {'exact_match': 3.5, 'rougeL': 26.0974}
+[2025-08-02 01:07:36] [INFO]  eval_results in run@2: {'exact_match': 3.6, 'rougeL': 25.7687}
+[2025-08-02 01:08:07] [INFO]  eval_results in run@3: {'exact_match': 3.5, 'rougeL': 26.0663}
+[2025-08-02 01:08:07] [INFO]  dev | {'loss': 7.244805, 'token_num': 75795, 'token_acc': 0.429065, 'top1_prob': 0.860004} | {'exact_match': 3.5333, 'rougeL': 25.9775}
+[2025-08-02 01:08:07] [INFO]  Evaluating on test set with 4 GPU(s)
+[2025-08-02 01:08:36] [INFO]  eval_results in run@1: {'exact_match': 1.8, 'rougeL': 24.9049}
+[2025-08-02 01:08:36] [INFO]  test | {'loss': 7.52696, 'token_num': 42990, 'token_acc': 0.410979, 'top1_prob': 0.853036} | {'exact_match': 1.8, 'rougeL': 24.9049}
+[2025-08-02 01:08:36] [INFO]  Saving tokenizer...
+[2025-08-02 01:08:36] [INFO]  Saving model...
+[2025-08-02 01:08:37] [INFO]  Saving projector...
+[2025-08-02 01:08:37] [INFO]  Model has been saved to /home/set56/rds/hpc-work/DSKD/outputs/gpt2/gpt2-base/dskd_with_cma_plus_kq_matching/criterion=dskd_with_cma_plus_kq_matching__gan-skewed_reverse_kl-bf16__teacher=Qwen1.5-1.8B__kd^rate=0.5__kd^temp=2.0__epoch=20__bsz=4x2x4=32__lr=0.0005__proj^lr=0.001/epoch19_step6783_loss7.2448_rougel25.9775
+[2025-08-02 01:08:37] [INFO]  Start iterations of epoch 20
+[2025-08-02 01:08:47] [INFO]  train | epoch 020:      17 /   357  global_step=6800, loss=1.1275, nll_loss=0.0367, kd_loss=0.6763, accuracy=0.9886, micro_step_time=0.2794, step_time=0.5619, t2s_ce_loss=0.0034, t2s_acc=0.9998, max_t2s_prob=0.9977, t2s_kd_loss=0.1374, s2t_kd_loss=0.5355, s2t_acc=0.6685, kq_loss=0.7710, lr=2.8917e-06, projector_lr=5.6840e-06, scale=1.0000
+[2025-08-02 01:09:15] [INFO]  train | epoch 020:      67 /   357  global_step=6850, loss=1.2063, nll_loss=0.0348, kd_loss=0.6800, accuracy=0.9890, micro_step_time=0.2794, step_time=0.5618, t2s_ce_loss=0.0032, t2s_acc=0.9998, max_t2s_prob=0.9979, t2s_kd_loss=0.1325, s2t_kd_loss=0.5442, s2t_acc=0.6693, kq_loss=0.8489, lr=2.1320e-06, projector_lr=4.1645e-06, scale=1.0000
+[2025-08-02 01:09:43] [INFO]  train | epoch 020:     117 /   357  global_step=6900, loss=1.0908, nll_loss=0.0351, kd_loss=0.6749, accuracy=0.9892, micro_step_time=0.2794, step_time=0.5618, t2s_ce_loss=0.0046, t2s_acc=0.9997, max_t2s_prob=0.9976, t2s_kd_loss=0.1343, s2t_kd_loss=0.5360, s2t_acc=0.6751, kq_loss=0.7358, lr=1.4923e-06, projector_lr=2.8850e-06, scale=1.0000
+[2025-08-02 01:10:11] [INFO]  train | epoch 020:     167 /   357  global_step=6950, loss=1.1376, nll_loss=0.0371, kd_loss=0.6786, accuracy=0.9887, micro_step_time=0.2793, step_time=0.5616, t2s_ce_loss=0.0059, t2s_acc=0.9997, max_t2s_prob=0.9979, t2s_kd_loss=0.1350, s2t_kd_loss=0.5377, s2t_acc=0.6716, kq_loss=0.7798, lr=9.7293e-07, projector_lr=1.8460e-06, scale=1.0000
+[2025-08-02 01:10:39] [INFO]  train | epoch 020:     217 /   357  global_step=7000, loss=1.1342, nll_loss=0.0355, kd_loss=0.6699, accuracy=0.9888, micro_step_time=0.2793, step_time=0.5617, t2s_ce_loss=0.0036, t2s_acc=0.9997, max_t2s_prob=0.9980, t2s_kd_loss=0.1339, s2t_kd_loss=0.5324, s2t_acc=0.6730, kq_loss=0.7815, lr=5.7407e-07, projector_lr=1.0482e-06, scale=1.0000
+[2025-08-02 01:11:07] [INFO]  train | epoch 020:     267 /   357  global_step=7050, loss=1.1287, nll_loss=0.0368, kd_loss=0.6828, accuracy=0.9887, micro_step_time=0.2793, step_time=0.5616, t2s_ce_loss=0.0034, t2s_acc=0.9998, max_t2s_prob=0.9976, t2s_kd_loss=0.1375, s2t_kd_loss=0.5419, s2t_acc=0.6676, kq_loss=0.7689, lr=2.9595e-07, projector_lr=4.9195e-07, scale=1.0000
+[2025-08-02 01:11:35] [INFO]  train | epoch 020:     317 /   357  global_step=7100, loss=1.1451, nll_loss=0.0355, kd_loss=0.6727, accuracy=0.9892, micro_step_time=0.2793, step_time=0.5616, t2s_ce_loss=0.0032, t2s_acc=0.9999, max_t2s_prob=0.9976, t2s_kd_loss=0.1336, s2t_kd_loss=0.5360, s2t_acc=0.6736, kq_loss=0.7910, lr=1.3871e-07, projector_lr=1.7743e-07, scale=1.0000
+[2025-08-02 01:11:57] [INFO]  End of epoch 20
+[2025-08-02 01:11:57] [INFO]  train | epoch 020 | loss 1.1163 | nll_loss 0.0352 | kd_loss 0.6632
+[2025-08-02 01:11:57] [INFO]  Evaluating before saving model...
+[2025-08-02 01:11:57] [INFO]  Evaluating on dev set with 4 GPU(s)
+[2025-08-02 01:12:30] [INFO]  eval_results in run@1: {'exact_match': 3.4, 'rougeL': 25.4984}
+[2025-08-02 01:13:02] [INFO]  eval_results in run@2: {'exact_match': 3.7, 'rougeL': 26.2569}
+[2025-08-02 01:13:31] [INFO]  eval_results in run@3: {'exact_match': 3.4, 'rougeL': 25.7118}
+[2025-08-02 01:13:31] [INFO]  dev | {'loss': 7.244805, 'token_num': 75795, 'token_acc': 0.429118, 'top1_prob': 0.860004} | {'exact_match': 3.5, 'rougeL': 25.8224}
+[2025-08-02 01:13:31] [INFO]  Evaluating on test set with 4 GPU(s)
+[2025-08-02 01:14:03] [INFO]  eval_results in run@1: {'exact_match': 2.0, 'rougeL': 24.682}
+[2025-08-02 01:14:03] [INFO]  test | {'loss': 7.52696, 'token_num': 42990, 'token_acc': 0.41091, 'top1_prob': 0.853036} | {'exact_match': 2.0, 'rougeL': 24.682}
+[2025-08-02 01:14:03] [INFO]  Saving tokenizer...
+[2025-08-02 01:14:03] [INFO]  Saving model...
+[2025-08-02 01:14:03] [INFO]  Saving projector...
+[2025-08-02 01:14:03] [INFO]  Model has been saved to /home/set56/rds/hpc-work/DSKD/outputs/gpt2/gpt2-base/dskd_with_cma_plus_kq_matching/criterion=dskd_with_cma_plus_kq_matching__gan-skewed_reverse_kl-bf16__teacher=Qwen1.5-1.8B__kd^rate=0.5__kd^temp=2.0__epoch=20__bsz=4x2x4=32__lr=0.0005__proj^lr=0.001/epoch20_step7140_loss7.2448_rougel25.8224
+[2025-08-02 01:14:03] [INFO]  Done training in 01:49:10
