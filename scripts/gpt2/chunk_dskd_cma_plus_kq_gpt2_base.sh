@@ -28,7 +28,7 @@ TEACHER_MODEL_PATH="${BASE_PATH}/model_hub/${TEACHER_MODEL_TYPE}/${TEACHER_MODEL
 # data
 DATA_DIR="${BASE_PATH}/data/dolly/"
 # task
-TASK="chunk_level_dskd_with_cma_kq_matching"
+TASK="chunk_level_dskd_with_cma_plus_kq_matching"
 # hp
 BATCH_SIZE=4
 LR=0.0005
@@ -47,7 +47,7 @@ PROJECTOR_LR=0.001
 MAX_LENGTH=512
 # runtime
 PRECISION="bf16"
-CRITERION="chunk_level_dskd_with_cma_kq_matching"
+CRITERION="chunk_level_dskd_with_cma_plus_kq_matching"
 KD_OBJ=${1}  # [forward_kl, reverse_kl, js_divergence, skewed_forward_kl, skewed_reverse_kl, adaptive_kl]
 CONFIG="${KD_OBJ}-${PRECISION}"
 SETTING=criterion=${CRITERION}__${CONFIG}__teacher=${TEACHER_MODEL_NAME}__kd^rate=${KD_RATE}__kd^temp=${KD_TEMP}__epoch=${EPOCH}__bsz=${BATCH_SIZE}x${GRAD_ACC}x${GPUS_PER_NODE}=$((BATCH_SIZE * GRAD_ACC * GPUS_PER_NODE * NNODES))__lr=${LR}__proj^lr=${PROJECTOR_LR}

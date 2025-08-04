@@ -24,7 +24,7 @@ criterion_list = {
     "chunk_level_dskd": ChunkLevelDSKD,
     "chunk_level_dskd_plus_kq_matching": ChunkLevelDSKDPlusKQMatching,
     "chunk_level_dskd_with_cma": ChunkLevelDSKDWithCMA,
-    "chunk_level_dskd_with_cma_kq_matching": ChunkLevelDSKDWithCMAPlusKQMatching,
+    "chunk_level_dskd_with_cma_plus_kq_matching": ChunkLevelDSKDWithCMAPlusKQMatching,
     "chunk_level_dskd_with_cma_plus_alm": ChunkLevelDSKDWithCMAPlusALM,
     "alm": ApproximateLikelihoodMatchingKD,
     "universal_logit_distillation": UniversalLogitDistillation,
