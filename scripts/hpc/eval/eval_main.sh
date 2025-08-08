@@ -17,8 +17,8 @@ DISTRIBUTED_ARGS="--nproc_per_node $GPUS_PER_NODE \
 # model
 BASE_PATH=${4}
 CKPT_PATH=${5}
-CKPT_SETTING=$(echo ${CKPT_PATH} | awk -F'/' '{print $(NF-4)"/"$(NF-3)"/"$(NF-2)"/"$(NF-1)}')
-MODEL_TYPE=$(echo ${CKPT_PATH} | awk -F'/' '{print $(NF-4)}')
+# CKPT_SETTING=$(echo ${CKPT_PATH} | awk -F'/' '{print $(NF-4)"/"$(NF-3)"/"$(NF-2)"/"$(NF-1)}')
+MODEL_TYPE=$(echo ${CKPT_PATH} | awk -F'/' '{print $(NF-1)}')
 # task
 TASK="eval_main"
 # data
@@ -74,3 +74,4 @@ CMD="torchrun ${DISTRIBUTED_ARGS} ${BASE_PATH}/code/evaluate.py ${OPTS}"
 echo ${CMD}
 
 ${CMD}
+>> ${SAVE_PATH}/eval.log 2>&1
