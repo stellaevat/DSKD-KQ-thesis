@@ -72,5 +72,5 @@ export PYTHONPATH=${BASE_PATH}
 export TORCHELASTIC_ERROR_FILE=${SAVE_PATH}/error.log
 CMD="torchrun ${DISTRIBUTED_ARGS} ${BASE_PATH}/code/evaluate.py ${OPTS}"
 
-${CMD}
+${CMD} \
 >> ${SAVE_PATH}/eval.log 2>&1

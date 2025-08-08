@@ -77,5 +77,5 @@ export PYTHONPATH=${BASE_PATH}
 CMD="torchrun ${DISTRIBUTED_ARGS} ${BASE_PATH}/code/evaluate.py ${OPTS}"
 echo ${CMD}
 
-${CMD}
+${CMD} \
 >> ${SAVE_PATH}/eval.log 2>&1
