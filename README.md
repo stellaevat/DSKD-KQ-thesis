@@ -1,4 +1,4 @@
-# Current Fork
+# MPhil in MLMI Thesis Fork
 
 <small>Stella Eva Tsiapali</small>
 
@@ -82,6 +82,7 @@ where LOG_PATH is the path to the log.txt file.
 | For more details, what follows is the original README file.       |
 |-------------------------------------------------------------------|
 
+<br /><br /><br />
 
 # Dual-Space Knowledge Distillation for Large Language Models (EMNLP 2024)
 
