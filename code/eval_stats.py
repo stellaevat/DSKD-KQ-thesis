@@ -27,7 +27,7 @@ def extract_rougeL_scores(filepath):
 
 def compute_and_write_stats(rougeL_scores, output_path):
     means = []
-     ood_means = []
+    ood_means = []
     lines = []
 
     header = f"{'Dataset':12} | {'Mean':>8} | {'Std Dev':>8}"
@@ -46,14 +46,14 @@ def compute_and_write_stats(rougeL_scores, output_path):
         means.append(mean)
         if dataset != "dolly":
             ood_means.append(mean)
-        lines.append(f"{dataset:12} | {mean:8.4f} | {stdev:8.4f}")
+        lines.append(f"{dataset:12} | {mean:8.2f} | {stdev:8.2f}")
 
     avg_mean = statistics.mean(means)
     avg_ood_mean = statistics.mean(ood_means) if ood_means else 0
 
     lines.append("-" * len(header))
-    lines.append(f"{'OOD Average':12} | {avg_ood_mean:8.4f}")
-    lines.append(f"{'Average Mean':12} | {avg_mean:8.4f}")
+    lines.append(f"{'OOD Average':12} | {avg_ood_mean:8.2f}")
+    lines.append(f"{'Average Mean':12} | {avg_mean:8.2f}")
 
     with open(output_path, 'w') as f:
         f.write("\n".join(lines))
