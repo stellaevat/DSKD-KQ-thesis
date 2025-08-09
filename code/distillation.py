@@ -220,6 +220,7 @@ def finetune(
         ))
         if args.save_dir and (epoch + 1) % args.save_interval == 0:
             if (epoch + 1) % args.eval_interval == 0:
+                # To skip evaluation comment out from here...
                 log_rank("Evaluating before saving model...")
                 # Conduct evaluation before saving model
                 eval_loss, eval_results = evaluate(
@@ -255,7 +256,9 @@ def finetune(
                         eval_loss
                     )
                 save_dir_path = os.path.join(args.save_dir, ckpt_name)
-                
+                # ... to here. And uncomment:
+                # save_dir_path = os.path.join(args.save_dir, "testing")
+
                 if dist.get_rank() == 0:
                     os.makedirs(save_dir_path, exist_ok=True)
                     if not args.only_save_projector:
@@ -269,6 +272,8 @@ def finetune(
                             model.module.projectors.state_dict(), 
                             os.path.join(save_dir_path, "projector.pt")
                         )
+                        
+                    # If skipping evaluation also comment out from here...
                     # only keep best N checkpoints
                     if args.eval_gen:
                         model_list.append({
@@ -286,6 +291,7 @@ def finetune(
                     if len(model_list) > args.keep_best_n_checkpoints:
                         removed_model = model_list.pop(0)
                         shutil.rmtree(removed_model["path"])
+                    # ... to here
 
                     log_rank(f"Model has been saved to {save_dir_path}")
                 dist.barrier()

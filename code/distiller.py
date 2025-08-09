@@ -72,8 +72,9 @@ class Distiller(nn.Module):
         # ==========================================================================================================
         
         self.kq_adver_type = args.kq_adver_type
-        self.kq_hidden_size = args.kq_hidden_size
-        self.kq_attention_size = 2 * self.teacher_hidden_size
+        if self.kq_adver_type is not None:
+            self.kq_hidden_size = args.kq_hidden_size
+            self.kq_attention_size = 2 * self.teacher_hidden_size
 
         if self.kq_adver_type in ['gan', 'ct']:
             self.kq_dropout1 = nn.Dropout(0.1)
