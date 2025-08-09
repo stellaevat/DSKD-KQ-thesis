@@ -177,9 +177,7 @@ data/
 *.out
 *.pt
 *.bin
-*.bin.index.json
 *.safetensors
-*.safetensors.index.json
 *copy.*
 align.txt
 error.log
