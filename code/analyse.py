@@ -35,8 +35,8 @@ torch.set_printoptions(
 
 def heatmap(data, x_labels, y_labels, fname):
     plt.clf()
-    plt.xlabel("Student")
-    plt.ylabel("Teacher")
+    plt.xlabel("Teacher tokens")
+    plt.ylabel("Student tokens")
     im = plt.imshow(data.cpu(), cmap='hot', interpolation='nearest')
     plt.colorbar(im)
     plt.xticks(ticks=range(len(x_labels)), labels=x_labels, rotation="vertical")
@@ -134,10 +134,6 @@ def analyse_main(args, distiller, dataset: DistillDataset, device):
     teacher_tokenizer = distiller.teacher_tokenizers[distiller.teacher_model_type]
     student_tokens = [student_tokenizer.convert_ids_to_tokens(sequence) for sequence in student_ids]
     teacher_tokens = [teacher_tokenizer.convert_ids_to_tokens(sequence) for sequence in teacher_ids]
-
-    print_rank("############### Example ###############")
-    print_rank(student_tokenizer.decode(student_ids[0], skip_special_tokens=True))
-    print_rank("############### End ###############\n")
 
     jsonl_fname = os.path.join(args.save_dir, "align.jsonl")
     heatmap_dir = os.path.join(args.save_dir, "heatmaps")

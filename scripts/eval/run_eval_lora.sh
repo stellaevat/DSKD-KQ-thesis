@@ -7,7 +7,7 @@ DEVICE=$(IFS=,; echo "${GPUS[*]}")
 
 export CUDA_LAUNCH_BLOCKING=1
 
-MODEL_PATH=path_to_ori_model_ckpt
+MODEL_PATH="/home/set56/rds/hpc-work/DSKD/model_hub/tinyllama/tinyllama-1.1b-3T"
 CKPT_PATH=${1}
 BATCH_SIZE=${2-16}
 

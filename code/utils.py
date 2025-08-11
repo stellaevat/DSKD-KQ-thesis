@@ -128,6 +128,7 @@ def initialize(args):
 # Load and save model
 def get_model(args, device):
     config = AutoConfig.from_pretrained(args.model_path)
+    peft_config = LoraConfig.from_pretrained(args.peft_path)
     
     st_time = time.time()
     if args.model_parallel:
@@ -171,7 +172,7 @@ def get_model(args, device):
                         del _model
                         del state_dict
                     else:
-                        model = PeftModel.from_pretrained(model, args.peft_path)
+                        model = get_peft_model(model, peft_config)
                 else:
                     peft_config = LoraConfig(
                         task_type=TaskType.CAUSAL_LM, 
