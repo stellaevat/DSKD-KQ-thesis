@@ -20,9 +20,9 @@
 #SBATCH --ntasks=1
 #! Specify the number of GPUs per node (between 1 and 4; must be 4 if nodes>1).
 #! Note that the job submission script will enforce no more than 32 cpus per GPU.
-#SBATCH --gres=gpu:1
+#SBATCH --gres=gpu:4
 #! How much wallclock time will be required?
-#SBATCH --time=13:00:00
+#SBATCH --time=08:00:00
 #! What types of email messages do you wish to receive?
 #SBATCH --mail-type=NONE
 #! Uncomment this to prevent the job from being requeued (e.g. if
@@ -48,7 +48,7 @@ source /home/${USER}/miniforge3/bin/activate
 mamba activate "/home/${USER}/miniforge3/envs/dskd"
 
 
-GPUS=(0)
+GPUS=(0 1 2 3)
 export CUDA_VISIBLE_DEVICES=$(IFS=,; echo "${GPUS[*]}")
 export CUDA_LAUNCH_BLOCKING=1
 
@@ -146,7 +146,7 @@ export WANDB_DISABLED=True
 export TF_CPP_MIN_LOG_LEVEL=3
 export PYTHONPATH=${BASE_PATH}
 export TORCHELASTIC_ERROR_FILE=${SAVE_PATH}/error.log
-CMD="torchrun ${DISTRIBUTED_ARGS} ${BASE_PATH}/code/distillation.py ${OPTS}"
+CMD="torchrun ${DISTRIBUTED_ARGS} ${BASE_PATH}/code/distillation_no_eval.py ${OPTS}"
 
 # ${CMD}
 ${CMD} \

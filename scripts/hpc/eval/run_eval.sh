@@ -10,7 +10,7 @@
 
 #! sbatch directives begin here ###############################
 #! Name of the job:
-#SBATCH -J gpujob
+#SBATCH -J eval
 #! Which project should be charged (NB Wilkes2 projects end in '-GPU'):
 #SBATCH -A MLMI-set56-SL2-GPU
 #! How many whole nodes should be allocated?
