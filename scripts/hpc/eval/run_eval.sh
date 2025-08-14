@@ -22,7 +22,7 @@
 #! Note that the job submission script will enforce no more than 32 cpus per GPU.
 #SBATCH --gres=gpu:2
 #! How much wallclock time will be required?
-#SBATCH --time=02:30:00
+#SBATCH --time=03:30:00
 #! What types of email messages do you wish to receive?
 #SBATCH --mail-type=NONE
 #! Uncomment this to prevent the job from being requeued (e.g. if
@@ -48,7 +48,7 @@ source /home/${USER}/miniforge3/bin/activate
 mamba activate "/home/${USER}/miniforge3/envs/dskd"
 
 
-GPUS=(0)
+GPUS=(0 1)
 WORK_DIR=.
 MASTER_PORT=66$(($RANDOM%90+10))
 DEVICE=$(IFS=,; echo "${GPUS[*]}")
