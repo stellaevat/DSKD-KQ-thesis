@@ -1,31 +1,33 @@
+import sys
 import re
 import statistics
 from collections import defaultdict
 from pathlib import Path
 
-import argparse
-
-parser = argparse.ArgumentParser(description="Compute mean and std dev of rougeL scores from log file.")
-parser.add_argument("--fname", type=str, help="Path to input log file")
-args = parser.parse_args()
-
 DATASET_ORDER = ["dolly", "self-inst", "vicuna", "sinst/11_", "uinst/11_"]
 
-def extract_rougeL_scores(filepath):
+def extract_scores(filepath):
     rougeL_scores = defaultdict(list)
-    pattern = re.compile(r"name:\s*(.*?)\s*\|\s*{'exact_match':.*?'rougeL':\s*([\d.]+)}")
+    em_scores = defaultdict(list)
+
+    # Regex to capture dataset name, exact_match, and rougeL
+    pattern = re.compile(
+        r"name:\s*(.*?)\s*\|\s*{\s*'exact_match':\s*([\d.]+),\s*'rougeL':\s*([\d.]+)\s*}"
+    )
 
     with open(filepath, 'r', encoding='utf-8') as f:
         for line in f:
             match = pattern.search(line)
             if match:
                 dataset = match.group(1).strip()
-                rougeL = float(match.group(2))
+                em = float(match.group(2))
+                rougeL = float(match.group(3))
+                em_scores[dataset].append(em)
                 rougeL_scores[dataset].append(rougeL)
 
-    return rougeL_scores
+    return rougeL_scores, em_scores
 
-def compute_and_write_stats(rougeL_scores, output_path):
+def compute_stats(scores_dict, output_path):
     means = []
     ood_means = []
     lines = []
@@ -35,7 +37,7 @@ def compute_and_write_stats(rougeL_scores, output_path):
     lines.append("-" * len(header))
 
     for dataset in DATASET_ORDER:
-        scores = rougeL_scores.get(dataset, [])
+        scores = scores_dict.get(dataset, [])
         if not scores:
             print(f"Warning: Dataset '{dataset}' not found in log.")
             continue
@@ -55,20 +57,32 @@ def compute_and_write_stats(rougeL_scores, output_path):
     lines.append(f"{'OOD Average':12} | {avg_ood_mean:8.2f}")
     lines.append(f"{'Average Mean':12} | {avg_mean:8.2f}")
 
+    return lines
+
+def compute_and_write_stats(rougeL_scores, em_scores, output_path):
+    all_lines = []
+    
+    # Rouge-L table
+    all_lines.extend(compute_stats(rougeL_scores, "Rouge-L"))
+    all_lines.append("")  # blank line between tables
+
+    # Exact Match table
+    all_lines.extend(compute_stats(em_scores, "Exact Match"))
+
     with open(output_path, 'w') as f:
-        f.write("\n".join(lines))
+        f.write("\n".join(all_lines))
 
     print(f"Stats written to: {output_path}")
 
 def main():
-    input_path = Path(args.fname)
+    input_path = Path(sys.argv[1])
     if not input_path.is_file():
         print(f"Error: File not found: {input_path}")
         return
 
     output_path = input_path.parent / "stats.txt"
-    rougeL_scores = extract_rougeL_scores(input_path)
-    compute_and_write_stats(rougeL_scores, output_path)
+    rougeL_scores, em_scores = extract_scores(input_path)
+    compute_and_write_stats(rougeL_scores, em_scores, output_path)
 
 if __name__ == "__main__":
     main()
