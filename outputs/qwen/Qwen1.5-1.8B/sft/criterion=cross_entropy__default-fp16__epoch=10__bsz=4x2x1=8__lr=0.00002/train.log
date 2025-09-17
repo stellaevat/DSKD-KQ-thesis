@@ -1,284 +1,0 @@
-[2025-08-11 10:59:44,421] [INFO] [real_accelerator.py:254:get_accelerator] Setting ds_accelerator to cuda (auto detect)
-Warning: The cache directory for DeepSpeed Triton autotune, /home/set56/.triton/autotune, appears to be on an NFS system. While this is generally acceptable, if you experience slowdowns or hanging when DeepSpeed exits, it is recommended to set the TRITON_CACHE_DIR environment variable to a non-NFS path.
-[2025-08-11 11:00:00,458] [INFO] [logging.py:107:log_dist] [Rank -1] [TorchCheckpointEngine] Initialized with serialization = False
-[2025-08-11 11:00:03] [INFO]  Using default tokenizer.
-[2025-08-11 11:00:03] [INFO]  Using world size: 1
-[2025-08-11 11:00:03,896] [INFO] [comm.py:676:init_distributed] cdb=None
-[2025-08-11 11:00:03,896] [INFO] [comm.py:707:init_distributed] Initializing TorchBackend in DeepSpeed with backend nccl
-
-
-============================== EXP at 2025-08-11 11:00:04 ==============================
-[2025-08-11 11:00:04] [INFO]  Namespace(model_path='./model_hub/qwen/Qwen1.5-1.8B', ckpt_name=None, model_type='qwen', teacher_model_type=None, n_gpu=1, n_nodes=1, teacher_model_path=None, teacher_model_fp16=False, model_parallel=False, model_parallel_size=None, no_value=False, dropout_path_rate=None, fp32=False, model_dtype='fp16', task='sft', do_train=True, do_valid=True, do_eval=False, base_path='.', load=None, save_dir='./outputs/qwen/Qwen1.5-1.8B/sft/criterion=cross_entropy__default-fp16__epoch=10__bsz=4x2x1=8__lr=0.00002', log_interval=50, save_interval=1, eval_interval=1, local_rank=0, save_additional_suffix='', save_rollout=False, eb_sample_times=3, keep_best_n_checkpoints=1, criterion='cross_entropy', eval_tqdm=False, report_logits=False, only_save_projector=False, debug=False, data_dir='./data/dolly/', processed_data_dir=None, force_process=False, force_process_demo=False, data_process_workers=-1, train_num=-1, train_ratio=1, dev_num=1000, dev_ratio=1, gen_num=-1, data_names=None, prompt_type=None, num_workers=0, max_prompt_length=256, min_prompt_length=128, json_data=False, bin_data=False, txt_data=False, prompt_data_dir=None, pretrain_data_dir=None, eval_ppl=False, eval_rw=False, eval_gen=True, only_prompt=False, batch_size=4, eval_batch_size=8, eval_num_samples=None, clip_grad=1.0, total_iters=None, train_iters_per_epoch=-1, max_length=512, seed=10, seed_order=42, seed_data=42, seed_ppo=42, seed_lm=7, num_epochs=10, training_epochs=10000, gradient_accumulation_steps=2, gradient_checkpointing=False, attn_dtype=None, lr=2e-05, lr_min=1e-07, weight_decay=0.01, loss_scale=65536, alm_rate=0.5, alm_temperature=100.0, kq_rate=0.01, kq_adver_type=None, kq_hidden_size=768, kd_rate=0.5, kd_temperature=1.0, kd_objective='forward_kl', teacher_temperature=1.0, label_smoothing=0.0, adaptive_kl_alpha=0.5, skew_lambda=0.1, warmup_iters=0, lr_decay_iters=None, lr_decay_style='cosine', scheduler_name='constant_trm', top_k=0, top_p=1.0, do_sample=True, no_repeat_ngram_size=6, repetition_penalty=None, num_beams=1, temperature=1.0, eval_gen_repeat_times=3, peft=None, peft_lora_r=16, peft_lora_alpha=64, peft_lora_dropout=0.1, peft_name=None, peft_path=None, teacher_peft_name=None, teacher_peft_path=None, deepspeed=True, deepspeed_config='./configs/deepspeed/ds_config_zero2_offload.json', deepscale=False, deepscale_config=None, projector_config_path=None, projector_path=None, projector_lr=0.001, pretrained_projector=None, pretrained_projector_lr=0.001, vocab_alignment_path=None, teacher_to_student_token_mapping=None, teacher_to_student_id_mapping=None, student_to_teacher_token_mapping=None, student_to_teacher_id_mapping=None, rank=0, world_size=1)
-[2025-08-11 11:00:04] [INFO]  Initializing a distiller for knowledge distillation...
-[2025-08-11 11:00:04] [INFO]  Loading student model...
-[2025-08-11 11:00:38] [INFO]   > number of parameters: 1,836,828,672
-[2025-08-11 11:00:39] [INFO]  Processing dataset for student model (and all teacher models)...
-  0%|          | 0/11435 [00:00<?, ?it/s]  2%|▏         | 254/11435 [00:00<00:04, 2528.19it/s]  4%|▍         | 514/11435 [00:00<00:04, 2567.47it/s]  7%|▋         | 816/11435 [00:00<00:03, 2772.68it/s] 10%|▉         | 1102/11435 [00:00<00:03, 2805.90it/s] 12%|█▏        | 1395/11435 [00:00<00:03, 2847.47it/s] 15%|█▍        | 1680/11435 [00:00<00:03, 2798.31it/s] 17%|█▋        | 1962/11435 [00:00<00:03, 2803.17it/s] 20%|█▉        | 2243/11435 [00:00<00:03, 2786.00it/s] 22%|██▏       | 2545/11435 [00:00<00:03, 2840.58it/s] 25%|██▍       | 2830/11435 [00:01<00:03, 2792.64it/s] 27%|██▋       | 3124/11435 [00:01<00:02, 2836.60it/s] 30%|██▉       | 3408/11435 [00:01<00:02, 2821.43it/s] 32%|███▏      | 3694/11435 [00:01<00:02, 2827.52it/s] 35%|███▍      | 3988/11435 [00:01<00:02, 2861.00it/s] 37%|███▋      | 4275/11435 [00:01<00:02, 2832.46it/s] 40%|███▉      | 4559/11435 [00:01<00:02, 2792.88it/s] 42%|████▏     | 4839/11435 [00:01<00:02, 2767.10it/s] 45%|████▍     | 5116/11435 [00:01<00:03, 1993.94it/s] 47%|████▋     | 5372/11435 [00:02<00:02, 2124.26it/s] 49%|████▉     | 5654/11435 [00:02<00:02, 2295.12it/s] 52%|█████▏    | 5940/11435 [00:02<00:02, 2442.58it/s] 54%|█████▍    | 6218/11435 [00:02<00:02, 2534.39it/s] 57%|█████▋    | 6497/11435 [00:02<00:01, 2604.41it/s] 59%|█████▉    | 6767/11435 [00:02<00:01, 2631.05it/s] 62%|██████▏   | 7054/11435 [00:02<00:01, 2699.83it/s] 64%|██████▍   | 7329/11435 [00:02<00:01, 2700.08it/s] 67%|██████▋   | 7605/11435 [00:02<00:01, 2715.14it/s] 69%|██████▉   | 7885/11435 [00:02<00:01, 2738.24it/s] 71%|███████▏  | 8161/11435 [00:03<00:01, 2703.21it/s] 74%|███████▎  | 8433/11435 [00:03<00:01, 2705.10it/s] 76%|███████▋  | 8721/11435 [00:03<00:00, 2755.26it/s] 79%|███████▊  | 8998/11435 [00:03<00:00, 2740.67it/s] 81%|████████  | 9276/11435 [00:03<00:00, 2751.28it/s] 84%|████████▎ | 9552/11435 [00:03<00:00, 2715.10it/s] 86%|████████▌ | 9835/11435 [00:03<00:00, 2745.81it/s] 89%|████████▊ | 10125/11435 [00:03<00:00, 2790.40it/s] 91%|█████████ | 10416/11435 [00:03<00:00, 2825.59it/s] 94%|█████████▎| 10700/11435 [00:03<00:00, 2826.70it/s] 96%|█████████▌| 10983/11435 [00:04<00:00, 2775.47it/s] 99%|█████████▊| 11273/11435 [00:04<00:00, 2810.18it/s]100%|██████████| 11435/11435 [00:04<00:00, 2693.93it/s]
-[2025-08-11 11:00:43] [INFO]  Num of train data: 11435
-[2025-08-11 11:00:43] [INFO]  Processing dataset for student model (and all teacher models)...
-  0%|          | 0/1000 [00:00<?, ?it/s] 27%|██▋       | 271/1000 [00:00<00:00, 2698.86it/s] 54%|█████▍    | 541/1000 [00:00<00:00, 2692.85it/s] 82%|████████▏ | 815/1000 [00:00<00:00, 2713.03it/s]100%|██████████| 1000/1000 [00:00<00:00, 2769.02it/s]
-[2025-08-11 11:00:44] [INFO]  Num of dev data: 1000
-[2025-08-11 11:00:44] [INFO]  Processing dataset for student model (and all teacher models)...
-  0%|          | 0/500 [00:00<?, ?it/s] 50%|█████     | 251/500 [00:00<00:00, 2494.15it/s]100%|██████████| 500/500 [00:00<00:00, 2622.89it/s]
-[2025-08-11 11:00:44] [INFO]  Num of test data: 500
-[2025-08-11 11:00:44] [INFO]  Train iters per epoch = 1429
-[2025-08-11 11:00:44] [INFO]  Total_iters = 14290
-[2025-08-11 11:00:44] [INFO]  Optimizer = AdamW
-[2025-08-11 11:00:44,334] [INFO] [logging.py:107:log_dist] [Rank 0] DeepSpeed info: version=0.17.2, git-hash=3dcb7ee, git-branch=HEAD
-[2025-08-11 11:00:44,334] [INFO] [config.py:684:__init__] Config mesh_device None world_size = 1
-[2025-08-11 11:00:44,828] [INFO] [engine.py:1339:_configure_distributed_model] ********** distributed groups summary **********
-	 self.dp_world_size=1
-	 self.mp_world_size=1
-	 self.seq_dp_world_size=1
-	 self.sequence_parallel_size=1
-***********************************************
-[2025-08-11 11:00:45,288] [INFO] [logging.py:107:log_dist] [Rank 0] DeepSpeed Flops Profiler Enabled: False
-[2025-08-11 11:00:45,289] [INFO] [logging.py:107:log_dist] [Rank 0] Using client Optimizer as basic optimizer
-[2025-08-11 11:00:45,290] [INFO] [logging.py:107:log_dist] [Rank 0] Removing param_group that has no 'params' in the basic Optimizer
-[2025-08-11 11:00:45,296] [INFO] [logging.py:107:log_dist] [Rank 0] DeepSpeed Basic Optimizer = AdamW
-[2025-08-11 11:00:45,296] [INFO] [utils.py:59:is_zero_supported_optimizer] Checking ZeRO support for optimizer=AdamW type=<class 'torch.optim.adamw.AdamW'>
-[2025-08-11 11:00:45,297] [INFO] [logging.py:107:log_dist] [Rank 0] Creating torch.float16 ZeRO stage 2 optimizer
-[2025-08-11 11:00:45,297] [INFO] [stage_1_and_2.py:172:__init__] Reduce bucket size 200000000
-[2025-08-11 11:00:45,297] [INFO] [stage_1_and_2.py:173:__init__] Allgather bucket size 200000000
-[2025-08-11 11:00:45,297] [INFO] [stage_1_and_2.py:174:__init__] CPU Offload: True
-[2025-08-11 11:00:45,297] [INFO] [stage_1_and_2.py:175:__init__] Round robin gradient partitioning: False
-[2025-08-11 11:00:52,144] [INFO] [utils.py:781:see_memory_usage] Before initializing optimizer states
-[2025-08-11 11:00:52,145] [INFO] [utils.py:782:see_memory_usage] MA 4.0 GB         Max_MA 4.0 GB         CA 4.0 GB         Max_CA 4 GB 
-[2025-08-11 11:00:52,145] [INFO] [utils.py:789:see_memory_usage] CPU Virtual Memory:  used = 29.37 GB, percent = 2.9%
-[2025-08-11 11:00:52,603] [INFO] [utils.py:781:see_memory_usage] After initializing optimizer states
-[2025-08-11 11:00:52,604] [INFO] [utils.py:782:see_memory_usage] MA 4.0 GB         Max_MA 4.0 GB         CA 4.0 GB         Max_CA 4 GB 
-[2025-08-11 11:00:52,604] [INFO] [utils.py:789:see_memory_usage] CPU Virtual Memory:  used = 36.23 GB, percent = 3.6%
-[2025-08-11 11:00:52,604] [INFO] [stage_1_and_2.py:599:__init__] optimizer state initialized
-[2025-08-11 11:00:52,749] [INFO] [utils.py:781:see_memory_usage] After initializing ZeRO optimizer
-[2025-08-11 11:00:52,749] [INFO] [utils.py:782:see_memory_usage] MA 4.0 GB         Max_MA 4.0 GB         CA 4.0 GB         Max_CA 4 GB 
-[2025-08-11 11:00:52,750] [INFO] [utils.py:789:see_memory_usage] CPU Virtual Memory:  used = 36.23 GB, percent = 3.6%
-[2025-08-11 11:00:52,755] [INFO] [logging.py:107:log_dist] [Rank 0] DeepSpeed Final Optimizer = DeepSpeedZeroOptimizer
-[2025-08-11 11:00:52,755] [INFO] [logging.py:107:log_dist] [Rank 0] DeepSpeed using client LR scheduler
-[2025-08-11 11:00:52,755] [INFO] [logging.py:107:log_dist] [Rank 0] DeepSpeed LR Scheduler = <torch.optim.lr_scheduler.CosineAnnealingLR object at 0x7fc521340170>
-[2025-08-11 11:00:52,755] [INFO] [logging.py:107:log_dist] [Rank 0] step=0, skipped=0, lr=[2e-05, 2e-05], mom=[(0.9, 0.999), (0.9, 0.999)]
-[2025-08-11 11:00:52,755] [INFO] [logging.py:107:log_dist] [Rank 0] [TorchCheckpointEngine] Initialized with serialization = True
-[2025-08-11 11:00:52,756] [INFO] [config.py:954:print] DeepSpeedEngine configuration:
-[2025-08-11 11:00:52,756] [INFO] [config.py:958:print]   activation_checkpointing_config  {
-    "partition_activations": false, 
-    "contiguous_memory_optimization": false, 
-    "cpu_checkpointing": false, 
-    "number_checkpoints": null, 
-    "synchronize_checkpoint_boundary": false, 
-    "profile": false
-}
-[2025-08-11 11:00:52,756] [INFO] [config.py:958:print]   aio_config ................... {'block_size': 1048576, 'queue_depth': 8, 'intra_op_parallelism': 1, 'single_submit': False, 'overlap_events': True, 'use_gds': False}
-[2025-08-11 11:00:52,756] [INFO] [config.py:958:print]   amp_enabled .................. False
-[2025-08-11 11:00:52,756] [INFO] [config.py:958:print]   amp_params ................... False
-[2025-08-11 11:00:52,756] [INFO] [config.py:958:print]   autotuning_config ............ {
-    "enabled": false, 
-    "start_step": null, 
-    "end_step": null, 
-    "metric_path": null, 
-    "arg_mappings": null, 
-    "metric": "throughput", 
-    "model_info": null, 
-    "results_dir": "autotuning_results", 
-    "exps_dir": "autotuning_exps", 
-    "overwrite": true, 
-    "fast": true, 
-    "start_profile_step": 3, 
-    "end_profile_step": 5, 
-    "tuner_type": "gridsearch", 
-    "tuner_early_stopping": 5, 
-    "tuner_num_trials": 50, 
-    "model_info_path": null, 
-    "mp_size": 1, 
-    "max_train_batch_size": null, 
-    "min_train_batch_size": 1, 
-    "max_train_micro_batch_size_per_gpu": 1.024000e+03, 
-    "min_train_micro_batch_size_per_gpu": 1, 
-    "num_tuning_micro_batch_sizes": 3
-}
-[2025-08-11 11:00:52,756] [INFO] [config.py:958:print]   bfloat16_config .............. enabled=False immediate_grad_update=False check_grad_overflow=False
-[2025-08-11 11:00:52,756] [INFO] [config.py:958:print]   checkpoint_config ............ {'tag_validation': 'WARN', 'checkpoint_serialization': True, 'writer': None}
-[2025-08-11 11:00:52,756] [INFO] [config.py:958:print]   checkpoint_parallel_write_pipeline  False
-[2025-08-11 11:00:52,756] [INFO] [config.py:958:print]   checkpoint_tag_validation_enabled  True
-[2025-08-11 11:00:52,756] [INFO] [config.py:958:print]   checkpoint_tag_validation_fail  False
-[2025-08-11 11:00:52,756] [INFO] [config.py:958:print]   comms_config ................. <deepspeed.comm.config.DeepSpeedCommsConfig object at 0x7fc521340290>
-[2025-08-11 11:00:52,756] [INFO] [config.py:958:print]   communication_data_type ...... None
-[2025-08-11 11:00:52,756] [INFO] [config.py:958:print]   compile_config ............... deepcompile=False free_activation=False offload_activation=False offload_opt_states=False double_buffer=True symmetric_memory=False debug_log=False offload_parameters=False sync_before_reduce=False sync_after_reduce=False sync_before_allgather=False sync_after_allgather=False keep_int_input_tensors=True keep_all_input_tensors=False
-[2025-08-11 11:00:52,757] [INFO] [config.py:958:print]   compression_config ........... {'weight_quantization': {'shared_parameters': {'enabled': False, 'quantizer_kernel': False, 'schedule_offset': 0, 'quantize_groups': 1, 'quantize_verbose': False, 'quantization_type': 'symmetric', 'quantize_weight_in_forward': False, 'rounding': 'nearest', 'fp16_mixed_quantize': False, 'quantize_change_ratio': 0.001}, 'different_groups': {}}, 'activation_quantization': {'shared_parameters': {'enabled': False, 'quantization_type': 'symmetric', 'range_calibration': 'dynamic', 'schedule_offset': 1000}, 'different_groups': {}}, 'sparse_pruning': {'shared_parameters': {'enabled': False, 'method': 'l1', 'schedule_offset': 1000}, 'different_groups': {}}, 'row_pruning': {'shared_parameters': {'enabled': False, 'method': 'l1', 'schedule_offset': 1000}, 'different_groups': {}}, 'head_pruning': {'shared_parameters': {'enabled': False, 'method': 'topk', 'schedule_offset': 1000}, 'different_groups': {}}, 'channel_pruning': {'shared_parameters': {'enabled': False, 'method': 'l1', 'schedule_offset': 1000}, 'different_groups': {}}, 'layer_reduction': {'enabled': False}}
-[2025-08-11 11:00:52,757] [INFO] [config.py:958:print]   curriculum_enabled_legacy .... False
-[2025-08-11 11:00:52,757] [INFO] [config.py:958:print]   curriculum_params_legacy ..... False
-[2025-08-11 11:00:52,757] [INFO] [config.py:958:print]   data_efficiency_config ....... {'enabled': False, 'seed': 1234, 'data_sampling': {'enabled': False, 'num_epochs': 1000, 'num_workers': 0, 'pin_memory': False, 'curriculum_learning': {'enabled': False}, 'dynamic_batching': {'enabled': False, 'lr_scaling_method': 'linear', 'min_batch_size': 1, 'max_batch_size': None, 'sequence_picking_order': 'dataloader', 'verbose': False}}, 'data_routing': {'enabled': False, 'random_ltd': {'enabled': False, 'layer_token_lr_schedule': {'enabled': False}}}}
-[2025-08-11 11:00:52,757] [INFO] [config.py:958:print]   data_efficiency_enabled ...... False
-[2025-08-11 11:00:52,757] [INFO] [config.py:958:print]   dataloader_drop_last ......... False
-[2025-08-11 11:00:52,757] [INFO] [config.py:958:print]   disable_allgather ............ False
-[2025-08-11 11:00:52,757] [INFO] [config.py:958:print]   dump_state ................... False
-[2025-08-11 11:00:52,757] [INFO] [config.py:958:print]   eigenvalue_enabled ........... False
-[2025-08-11 11:00:52,757] [INFO] [config.py:958:print]   eigenvalue_gas_boundary_resolution  1
-[2025-08-11 11:00:52,757] [INFO] [config.py:958:print]   eigenvalue_layer_name ........ bert.encoder.layer
-[2025-08-11 11:00:52,757] [INFO] [config.py:958:print]   eigenvalue_layer_num ......... 0
-[2025-08-11 11:00:52,757] [INFO] [config.py:958:print]   eigenvalue_max_iter .......... 100
-[2025-08-11 11:00:52,757] [INFO] [config.py:958:print]   eigenvalue_stability ......... 1e-06
-[2025-08-11 11:00:52,757] [INFO] [config.py:958:print]   eigenvalue_tol ............... 0.01
-[2025-08-11 11:00:52,757] [INFO] [config.py:958:print]   eigenvalue_verbose ........... False
-[2025-08-11 11:00:52,757] [INFO] [config.py:958:print]   elasticity_enabled ........... False
-[2025-08-11 11:00:52,757] [INFO] [config.py:958:print]   float16_config ............... enabled=True auto_cast=False loss_scale=0.0 initial_scale_power=11 loss_scale_window=5000 hysteresis=4 consecutive_hysteresis=False min_loss_scale=1 fp16_master_weights_and_grads=False
-[2025-08-11 11:00:52,757] [INFO] [config.py:958:print]   flops_profiler_config ........ {
-    "enabled": false, 
-    "recompute_fwd_factor": 0.0, 
-    "profile_step": 1, 
-    "module_depth": -1, 
-    "top_modules": 1, 
-    "detailed": true, 
-    "output_file": null
-}
-[2025-08-11 11:00:52,757] [INFO] [config.py:958:print]   global_rank .................. 0
-[2025-08-11 11:00:52,757] [INFO] [config.py:958:print]   grad_accum_dtype ............. None
-[2025-08-11 11:00:52,757] [INFO] [config.py:958:print]   gradient_accumulation_steps .. 2
-[2025-08-11 11:00:52,757] [INFO] [config.py:958:print]   gradient_clipping ............ 1.0
-[2025-08-11 11:00:52,757] [INFO] [config.py:958:print]   gradient_predivide_factor .... 1.0
-[2025-08-11 11:00:52,757] [INFO] [config.py:958:print]   graph_harvesting ............. False
-[2025-08-11 11:00:52,757] [INFO] [config.py:958:print]   hybrid_engine ................ enabled=False max_out_tokens=512 inference_tp_size=1 release_inference_cache=False pin_parameters=True tp_gather_partition_size=8
-[2025-08-11 11:00:52,758] [INFO] [config.py:958:print]   load_universal_checkpoint .... False
-[2025-08-11 11:00:52,758] [INFO] [config.py:958:print]   memory_breakdown ............. False
-[2025-08-11 11:00:52,758] [INFO] [config.py:958:print]   mics_hierarchial_params_gather  False
-[2025-08-11 11:00:52,758] [INFO] [config.py:958:print]   mics_shard_size .............. -1
-[2025-08-11 11:00:52,758] [INFO] [config.py:958:print]   monitor_config ............... tensorboard=TensorBoardConfig(enabled=False, output_path='', job_name='DeepSpeedJobName') comet=CometConfig(enabled=False, samples_log_interval=100, project=None, workspace=None, api_key=None, experiment_name=None, experiment_key=None, online=None, mode=None) wandb=WandbConfig(enabled=False, group=None, team=None, project='deepspeed') csv_monitor=CSVConfig(enabled=False, output_path='', job_name='DeepSpeedJobName')
-[2025-08-11 11:00:52,758] [INFO] [config.py:958:print]   nebula_config ................ {
-    "enabled": false, 
-    "persistent_storage_path": null, 
-    "persistent_time_interval": 100, 
-    "num_of_version_in_retention": 2, 
-    "enable_nebula_load": true, 
-    "load_path": null
-}
-[2025-08-11 11:00:52,758] [INFO] [config.py:958:print]   optimizer_legacy_fusion ...... False
-[2025-08-11 11:00:52,758] [INFO] [config.py:958:print]   optimizer_name ............... None
-[2025-08-11 11:00:52,758] [INFO] [config.py:958:print]   optimizer_params ............. None
-[2025-08-11 11:00:52,758] [INFO] [config.py:958:print]   pipeline ..................... {'stages': 'auto', 'partition': 'best', 'seed_layers': False, 'activation_checkpoint_interval': 0, 'pipe_partitioned': True, 'grad_partitioned': True}
-[2025-08-11 11:00:52,758] [INFO] [config.py:958:print]   pld_enabled .................. False
-[2025-08-11 11:00:52,758] [INFO] [config.py:958:print]   pld_params ................... False
-[2025-08-11 11:00:52,758] [INFO] [config.py:958:print]   prescale_gradients ........... False
-[2025-08-11 11:00:52,758] [INFO] [config.py:958:print]   scheduler_name ............... None
-[2025-08-11 11:00:52,758] [INFO] [config.py:958:print]   scheduler_params ............. None
-[2025-08-11 11:00:52,758] [INFO] [config.py:958:print]   seq_parallel_communication_data_type  torch.float32
-[2025-08-11 11:00:52,758] [INFO] [config.py:958:print]   sparse_attention ............. None
-[2025-08-11 11:00:52,758] [INFO] [config.py:958:print]   sparse_gradients_enabled ..... False
-[2025-08-11 11:00:52,758] [INFO] [config.py:958:print]   steps_per_print .............. 10000000
-[2025-08-11 11:00:52,758] [INFO] [config.py:958:print]   tensor_parallel_config ....... dtype=torch.float16 autotp_size=0 tp_overlap_comm=False tensor_parallel=TPConfig(tp_size=1, tp_grain_size=1, mpu=None, tp_group=None) injection_policy_tuple=None keep_module_on_host=False replace_with_kernel_inject=False
-[2025-08-11 11:00:52,758] [INFO] [config.py:958:print]   timers_config ................ enabled=True synchronized=True
-[2025-08-11 11:00:52,758] [INFO] [config.py:958:print]   torch_autocast_dtype ......... None
-[2025-08-11 11:00:52,758] [INFO] [config.py:958:print]   torch_autocast_enabled ....... False
-[2025-08-11 11:00:52,758] [INFO] [config.py:958:print]   torch_autocast_lower_precision_safe_modules  None
-[2025-08-11 11:00:52,758] [INFO] [config.py:958:print]   train_batch_size ............. 8
-[2025-08-11 11:00:52,758] [INFO] [config.py:958:print]   train_micro_batch_size_per_gpu  4
-[2025-08-11 11:00:52,759] [INFO] [config.py:958:print]   use_data_before_expert_parallel_  False
-[2025-08-11 11:00:52,759] [INFO] [config.py:958:print]   use_node_local_storage ....... False
-[2025-08-11 11:00:52,759] [INFO] [config.py:958:print]   wall_clock_breakdown ......... False
-[2025-08-11 11:00:52,759] [INFO] [config.py:958:print]   weight_quantization_config ... None
-[2025-08-11 11:00:52,759] [INFO] [config.py:958:print]   world_size ................... 1
-[2025-08-11 11:00:52,759] [INFO] [config.py:958:print]   zero_allow_untested_optimizer  True
-[2025-08-11 11:00:52,759] [INFO] [config.py:958:print]   zero_config .................. stage=2 contiguous_gradients=True reduce_scatter=True reduce_bucket_size=200000000 use_multi_rank_bucket_allreduce=True allgather_partitions=True allgather_bucket_size=200000000 overlap_comm=True load_from_fp32_weights=True elastic_checkpoint=False offload_param=None offload_optimizer=DeepSpeedZeroOffloadOptimizerConfig(device='cpu', nvme_path=None, buffer_count=4, pin_memory=False, pipeline_read=False, pipeline_write=False, fast_init=False, ratio=1.0) sub_group_size=1000000000 cpu_offload_param=None cpu_offload_use_pin_memory=None cpu_offload=None prefetch_bucket_size=50000000 param_persistence_threshold=100000 model_persistence_threshold=9223372036854775807 max_live_parameters=1000000000 max_reuse_distance=1000000000 gather_16bit_weights_on_model_save=False module_granularity_threshold=0 use_all_reduce_for_fetch_params=False stage3_gather_fp16_weights_on_model_save=False ignore_unused_parameters=True legacy_stage1=False round_robin_gradients=False zero_hpz_partition_size=1 zero_quantized_weights=False zero_quantized_nontrainable_weights=False zero_quantized_gradients=False zeropp_loco_param=None mics_shard_size=-1 mics_hierarchical_params_gather=False memory_efficient_linear=True pipeline_loading_checkpoint=False override_module_apply=True log_trace_cache_warnings=False
-[2025-08-11 11:00:52,759] [INFO] [config.py:958:print]   zero_enabled ................. True
-[2025-08-11 11:00:52,759] [INFO] [config.py:958:print]   zero_force_ds_cpu_optimizer .. False
-[2025-08-11 11:00:52,759] [INFO] [config.py:958:print]   zero_optimization_stage ...... 2
-[2025-08-11 11:00:52,759] [INFO] [config.py:944:print_user_config]   json = {
-    "train_micro_batch_size_per_gpu": 4, 
-    "gradient_accumulation_steps": 2, 
-    "zero_optimization": {
-        "stage": 2, 
-        "offload_optimizer": {
-            "device": "cpu"
-        }, 
-        "allgather_partitions": true, 
-        "allgather_bucket_size": 2.000000e+08, 
-        "overlap_comm": true, 
-        "reduce_scatter": true, 
-        "reduce_bucket_size": 2.000000e+08, 
-        "contiguous_gradients": true
-    }, 
-    "zero_force_ds_cpu_optimizer": false, 
-    "zero_allow_untested_optimizer": true, 
-    "fp16": {
-        "enabled": true, 
-        "loss_scale": 0, 
-        "initial_scale_power": 11, 
-        "loss_scale_window": 5.000000e+03, 
-        "hysteresis": 4
-    }, 
-    "wall_clock_breakdown": false, 
-    "gradient_clipping": 1.0, 
-    "steps_per_print": 1.000000e+07
-}
-[2025-08-11 11:00:52] [INFO]  Start Fine-tuning
-[2025-08-11 11:00:52] [INFO]  Start iterations of epoch 1
-[2025-08-11 11:06:13] [INFO]  train | epoch 001:      50 /  1429  global_step=50, loss=1.9887, nll_loss=1.9887, accuracy=0.5557, micro_step_time=3.1996, step_time=6.4053, lr=1.9999e-05, scale=2048.0000
-[2025-08-11 11:11:27] [INFO]  train | epoch 001:     100 /  1429  global_step=100, loss=1.9520, nll_loss=1.9520, accuracy=0.5621, micro_step_time=3.1415, step_time=6.2848, lr=1.9998e-05, scale=2048.0000
-W0811 11:11:48.914000 140220830637056 torch/distributed/elastic/agent/server/api.py:688] Received 2 death signal, shutting down workers
-W0811 11:11:48.916000 140220830637056 torch/distributed/elastic/multiprocessing/api.py:858] Sending process 363025 closing signal SIGINT
-W0811 11:11:49.070000 140220830637056 torch/distributed/elastic/multiprocessing/api.py:858] Sending process 363025 closing signal SIGTERM
-Traceback (most recent call last):
-  File "/home/set56/miniforge3/envs/dskd/lib/python3.12/site-packages/torch/distributed/elastic/agent/server/api.py", line 680, in run
-    result = self._invoke_run(role)
-             ^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/set56/miniforge3/envs/dskd/lib/python3.12/site-packages/torch/distributed/elastic/agent/server/api.py", line 835, in _invoke_run
-    time.sleep(monitor_interval)
-  File "/home/set56/miniforge3/envs/dskd/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/api.py", line 79, in _terminate_process_handler
-    raise SignalException(f"Process {os.getpid()} got signal: {sigval}", sigval=sigval)
-torch.distributed.elastic.multiprocessing.api.SignalException: Process 363023 got signal: 2
-
-During handling of the above exception, another exception occurred:
-
-Traceback (most recent call last):
-  File "/home/set56/miniforge3/envs/dskd/lib/python3.12/site-packages/torch/distributed/elastic/agent/server/api.py", line 689, in run
-    self._shutdown(e.sigval)
-  File "/home/set56/miniforge3/envs/dskd/lib/python3.12/site-packages/torch/distributed/elastic/agent/server/local_elastic_agent.py", line 347, in _shutdown
-    self._pcontext.close(death_sig)
-  File "/home/set56/miniforge3/envs/dskd/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/api.py", line 544, in close
-    self._close(death_sig=death_sig, timeout=timeout)
-  File "/home/set56/miniforge3/envs/dskd/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/api.py", line 868, in _close
-    handler.proc.wait(time_to_wait)
-  File "/home/set56/miniforge3/envs/dskd/lib/python3.12/subprocess.py", line 1264, in wait
-    return self._wait(timeout=timeout)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/set56/miniforge3/envs/dskd/lib/python3.12/subprocess.py", line 2047, in _wait
-    time.sleep(delay)
-  File "/home/set56/miniforge3/envs/dskd/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/api.py", line 79, in _terminate_process_handler
-    raise SignalException(f"Process {os.getpid()} got signal: {sigval}", sigval=sigval)
-torch.distributed.elastic.multiprocessing.api.SignalException: Process 363023 got signal: 2
-
-During handling of the above exception, another exception occurred:
-
-Traceback (most recent call last):
-  File "/home/set56/miniforge3/envs/dskd/bin/torchrun", line 33, in <module>
-    sys.exit(load_entry_point('torch==2.4.1', 'console_scripts', 'torchrun')())
-             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/set56/miniforge3/envs/dskd/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 348, in wrapper
-    return f(*args, **kwargs)
-           ^^^^^^^^^^^^^^^^^^
-  File "/home/set56/miniforge3/envs/dskd/lib/python3.12/site-packages/torch/distributed/run.py", line 901, in main
-    run(args)
-  File "/home/set56/miniforge3/envs/dskd/lib/python3.12/site-packages/torch/distributed/run.py", line 892, in run
-    elastic_launch(
-  File "/home/set56/miniforge3/envs/dskd/lib/python3.12/site-packages/torch/distributed/launcher/api.py", line 133, in __call__
-    return launch_agent(self._config, self._entrypoint, list(args))
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/set56/miniforge3/envs/dskd/lib/python3.12/site-packages/torch/distributed/launcher/api.py", line 255, in launch_agent
-    result = agent.run()
-             ^^^^^^^^^^^
-  File "/home/set56/miniforge3/envs/dskd/lib/python3.12/site-packages/torch/distributed/elastic/metrics/api.py", line 124, in wrapper
-    result = f(*args, **kwargs)
-             ^^^^^^^^^^^^^^^^^^
-  File "/home/set56/miniforge3/envs/dskd/lib/python3.12/site-packages/torch/distributed/elastic/agent/server/api.py", line 694, in run
-    self._shutdown()
-  File "/home/set56/miniforge3/envs/dskd/lib/python3.12/site-packages/torch/distributed/elastic/agent/server/local_elastic_agent.py", line 347, in _shutdown
-    self._pcontext.close(death_sig)
-  File "/home/set56/miniforge3/envs/dskd/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/api.py", line 544, in close
-    self._close(death_sig=death_sig, timeout=timeout)
-  File "/home/set56/miniforge3/envs/dskd/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/api.py", line 868, in _close
-    handler.proc.wait(time_to_wait)
-  File "/home/set56/miniforge3/envs/dskd/lib/python3.12/subprocess.py", line 1264, in wait
-    return self._wait(timeout=timeout)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/set56/miniforge3/envs/dskd/lib/python3.12/subprocess.py", line 2047, in _wait
-    time.sleep(delay)
-  File "/home/set56/miniforge3/envs/dskd/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/api.py", line 79, in _terminate_process_handler
-    raise SignalException(f"Process {os.getpid()} got signal: {sigval}", sigval=sigval)
-torch.distributed.elastic.multiprocessing.api.SignalException: Process 363023 got signal: 2
